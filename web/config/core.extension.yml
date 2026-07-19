@@ -9,7 +9,6 @@ module:
   bootstrap_layout_builder: 0
   bootstrap_styles: 0
   breakpoint: 0
-  chosen: 0
   chosen_lib: 0
   ckeditor5: 0
   ckeditor5_paste_filter: 0
@@ -24,7 +23,6 @@ module:
   datetime: 0
   datetime_range: 0
   dblog: 0
-  devel: 0
   domain: 0
   dynamic_page_cache: 0
   easy_breadcrumb: 0
@@ -44,7 +42,6 @@ module:
   google_tag: 0
   group: 0
   gsap: 0
-  help: 0
   history: 0
   honeypot: 0
   image: 0
@@ -55,11 +52,8 @@ module:
   ixm_blocks_carousel: 0
   ixm_blocks_cta_icons: 0
   ixm_blocks_hero: 0
-  ixm_blocks_modal: 0
   ixm_blocks_ping_pong: 0
   ixm_blocks_statistics: 0
-  ixm_blocks_table: 0
-  ixm_blocks_tabs: 0
   jquery_ui: 0
   jsonapi: 0
   jsonapi_extras: 0
@@ -75,6 +69,7 @@ module:
   link: 0
   linkit: 0
   locale: 0
+  mailer_transport: 0
   material_icons: 0
   media: 0
   media_entity_file_replace: 0
@@ -109,6 +104,7 @@ module:
   smart_date: 0
   smart_trim: 0
   svg_image: 0
+  symfony_mailer: 0
   system: 0
   tagify: 0
   taxonomy: 0
@@ -123,7 +119,6 @@ module:
   update: 0
   user: 0
   views_bootstrap: 0
-  views_ui: 0
   webform: 0
   webform_submission_log: 0
   webform_ui: 0
