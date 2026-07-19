@@ -1,0 +1,17 @@
+uuid: 8e09160f-1bb7-45bb-8a54-39a2bd9fba93
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: RTTnjTVJ_DU1j2fGaq1IDhM5n2UYrV28VSF54sCb1CY
+name: hero_banner_mobile
+label: 'Hero Banner - Mobile (992 x 1354)'
+effects:
+  1503a47e-d18c-4f20-989c-c780275f11e2:
+    uuid: 1503a47e-d18c-4f20-989c-c780275f11e2
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 992
+      height: 1354
+      anchor: center-center

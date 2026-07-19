@@ -1,0 +1,23 @@
+uuid: 21429dea-9994-49b0-aaa8-2741620c8ef4
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:84c5b90f-554e-4b82-8372-255337cc57d3'
+  module:
+    - block_content
+  theme:
+    - rpistacchio
+id: rpistacchio_addressphone
+theme: rpistacchio
+region: footer_second
+weight: 0
+provider: null
+plugin: 'block_content:84c5b90f-554e-4b82-8372-255337cc57d3'
+settings:
+  id: 'block_content:84c5b90f-554e-4b82-8372-255337cc57d3'
+  label: 'Lo Studio'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }

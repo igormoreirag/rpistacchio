@@ -1,0 +1,36 @@
+uuid: e9081068-bdfa-4a9a-be36-326f33da054f
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_carousel
+    - field.storage.block_content.field_entity_reference_paragraph
+    - paragraphs.paragraphs_type.ixm_blocks_carousel_item
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: AkOUfqHjOdLN4aqIGLPIANY9m0Iq2igJFShFFuS9s9s
+id: block_content.ixm_blocks_carousel.field_entity_reference_paragraph
+field_name: field_entity_reference_paragraph
+entity_type: block_content
+bundle: ixm_blocks_carousel
+label: 'Carousel Item'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    negate: 0
+    target_bundles:
+      ixm_blocks_carousel_item: ixm_blocks_carousel_item
+    target_bundles_drag_drop:
+      ixm_blocks_accordion_item:
+        weight: 3
+        enabled: false
+      ixm_blocks_carousel_item:
+        enabled: true
+        weight: 4
+field_type: entity_reference_revisions

@@ -1,0 +1,21 @@
+uuid: 4d284a82-0706-4d84-ac7f-96606d291f44
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_suffix_text
+    - paragraphs.paragraphs_type.ixm_blocks_statistics_item
+_core:
+  default_config_hash: G8KUrCQamVshr8xejrNZCpI9NpnqC96ys7gK7zVIyOk
+id: paragraph.ixm_blocks_statistics_item.field_suffix_text
+field_name: field_suffix_text
+entity_type: paragraph
+bundle: ixm_blocks_statistics_item
+label: Suffix
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

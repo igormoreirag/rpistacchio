@@ -1,0 +1,15 @@
+uuid: 13bb1480-4e11-4156-b3be-34a56db0cf2c
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_library
+third_party_settings:
+  block_library:
+    icon_path: modules/contrib/ixm_blocks/modules/ixm_blocks_hero/images/ixm_blocks_hero.svg
+_core:
+  default_config_hash: 5ZL90uD614bcUrPgmpdXljLnWU-9lOafpQXUglT-_mo
+id: ixm_blocks_hero
+label: 'Hero Banner'
+revision: false
+description: 'A component for adding hero banners.'

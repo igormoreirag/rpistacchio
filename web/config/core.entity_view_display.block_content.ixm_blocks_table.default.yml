@@ -1,0 +1,26 @@
+uuid: 3f8cff3d-44a5-427e-96f0-5ab7c7b85b93
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_table
+    - field.field.block_content.ixm_blocks_table.body
+  module:
+    - text
+_core:
+  default_config_hash: uB4qVN6HoVfsVsxxCayHjV9NqyypowRD4YoGXz8ilAA
+id: block_content.ixm_blocks_table.default
+targetEntityType: block_content
+bundle: ixm_blocks_table
+mode: default
+content:
+  body:
+    label: hidden
+    type: text_default
+    weight: 0
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

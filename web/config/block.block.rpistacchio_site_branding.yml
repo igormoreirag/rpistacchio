@@ -1,0 +1,25 @@
+uuid: 90cff4b2-ae46-4e45-b55b-5ce7fcf025c7
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - rpistacchio
+_core:
+  default_config_hash: LgCfheWjr-0Ma4LW9KZTLjGElDBTLLlqW3KzCBy5HF8
+id: rpistacchio_site_branding
+theme: rpistacchio
+region: header
+weight: -7
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: true
+  use_site_name: true
+  use_site_slogan: false
+visibility: {  }

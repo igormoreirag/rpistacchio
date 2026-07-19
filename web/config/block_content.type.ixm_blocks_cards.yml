@@ -1,0 +1,15 @@
+uuid: ae0e61fb-9e0f-4590-8455-06933ca1790c
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_library
+third_party_settings:
+  block_library:
+    icon_path: modules/contrib/ixm_blocks/modules/ixm_blocks_cards/images/ixm_blocks_cards.svg
+_core:
+  default_config_hash: A6hGFTv69FBDjJNXqzIVH7m7M6b0RN6Gp_RXSDF-wo4
+id: ixm_blocks_cards
+label: Cards
+revision: 0
+description: 'A component for adding custom cards.'

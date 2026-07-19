@@ -1,0 +1,12 @@
+uuid: 99e8ab63-21dc-4fe0-8dba-7605b49318e6
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: _irAK46n4qqZ8V5GSdLpWbOiJ2lspLZs6dGvBtZ75RA
+id: ixm_blocks_carousel_item
+label: 'Carousel Item'
+icon_uuid: null
+icon_default: null
+description: 'Subcomponent for the Carousel block.'
+behavior_plugins: {  }

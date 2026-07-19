@@ -1,0 +1,28 @@
+uuid: adc0b535-74d3-4c30-a846-965ccef8766a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_cta_icons
+    - field.field.block_content.ixm_blocks_cta_icons.field_entity_reference_paragraph
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: Q9bpIFtoQuu7gEpoXyrWNuWhLwH5g5078sMZpqsMu-c
+id: block_content.ixm_blocks_cta_icons.default
+targetEntityType: block_content
+bundle: ixm_blocks_cta_icons
+mode: default
+content:
+  field_entity_reference_paragraph:
+    weight: 0
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    type: entity_reference_revisions_entity_view
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

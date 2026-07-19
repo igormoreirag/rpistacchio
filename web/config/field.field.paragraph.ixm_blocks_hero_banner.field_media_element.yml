@@ -1,0 +1,44 @@
+uuid: f51ccce9-6dc3-408a-b378-66f47b8d7a12
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_media_element
+    - media.type.image
+    - media.type.remote_video
+    - media.type.video
+    - paragraphs.paragraphs_type.ixm_blocks_hero_banner
+  module:
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    cardinality_config: '1'
+    cardinality_label_config: false
+    unlimited_not_required: ''
+    limited_not_required: ''
+    limited_required: ''
+_core:
+  default_config_hash: h33KxKbpyAyjYpDaqErQeSDb7b6_rH-5vzKWvI5jrwk
+id: paragraph.ixm_blocks_hero_banner.field_media_element
+field_name: field_media_element
+entity_type: paragraph
+bundle: ixm_blocks_hero_banner
+label: 'Media '
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+      remote_video: remote_video
+      video: video
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: image
+field_type: entity_reference

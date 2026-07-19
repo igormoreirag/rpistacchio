@@ -1,0 +1,72 @@
+uuid: 94576ff4-cb71-4706-af74-2b88d014e1eb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.ixm_blocks_statistics_item.field_body
+    - field.field.paragraph.ixm_blocks_statistics_item.field_media_element
+    - field.field.paragraph.ixm_blocks_statistics_item.field_number_integer
+    - field.field.paragraph.ixm_blocks_statistics_item.field_prefix_text
+    - field.field.paragraph.ixm_blocks_statistics_item.field_suffix_text
+    - field.field.paragraph.ixm_blocks_statistics_item.field_title
+    - paragraphs.paragraphs_type.ixm_blocks_statistics_item
+  module:
+    - text
+_core:
+  default_config_hash: kSCDyTAICgXXV1YhbOCkni5f52r0_hADCCjDdyjW6pc
+id: paragraph.ixm_blocks_statistics_item.default
+targetEntityType: paragraph
+bundle: ixm_blocks_statistics_item
+mode: default
+content:
+  field_body:
+    weight: 5
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    type: text_default
+    region: content
+  field_media_element:
+    weight: 0
+    label: hidden
+    settings:
+      link: true
+      view_mode: default
+    third_party_settings: {  }
+    type: entity_reference_entity_view
+    region: content
+  field_number_integer:
+    weight: 3
+    label: hidden
+    settings:
+      thousand_separator: ','
+      prefix_suffix: true
+    third_party_settings: {  }
+    type: number_integer
+    region: content
+  field_prefix_text:
+    weight: 2
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
+    region: content
+  field_suffix_text:
+    weight: 4
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
+    region: content
+  field_title:
+    weight: 1
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
+    region: content
+hidden:
+  search_api_excerpt: true

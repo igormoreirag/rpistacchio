@@ -1,0 +1,67 @@
+uuid: 053392b8-427c-4ad3-b702-2ce65e0936d1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.ixm_blocks_ping_pong_item.field_body
+    - field.field.paragraph.ixm_blocks_ping_pong_item.field_links
+    - field.field.paragraph.ixm_blocks_ping_pong_item.field_media_element
+    - field.field.paragraph.ixm_blocks_ping_pong_item.field_ping_pong_options
+    - field.field.paragraph.ixm_blocks_ping_pong_item.field_title
+    - paragraphs.paragraphs_type.ixm_blocks_ping_pong_item
+  module:
+    - link
+    - options
+    - text
+_core:
+  default_config_hash: 1cLU8tpTzIDUSEHc7RuM9rhi6FgssRIsHyt5L6WZlhY
+id: paragraph.ixm_blocks_ping_pong_item.default
+targetEntityType: paragraph
+bundle: ixm_blocks_ping_pong_item
+mode: default
+content:
+  field_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_links:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_media_element:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: media_library
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_ping_pong_options:
+    type: list_key
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

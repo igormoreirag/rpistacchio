@@ -1,0 +1,26 @@
+uuid: 6fc5852f-d07e-49c1-9860-0779ee8ee8ab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_body
+    - paragraphs.paragraphs_type.ixm_blocks_card
+  module:
+    - text
+_core:
+  default_config_hash: MRMdExT6HIzG71aAY_ZfTL_hEeVXCLXVZLAuTY7tIWQ
+id: paragraph.ixm_blocks_card.field_body
+field_name: field_body
+entity_type: paragraph
+bundle: ixm_blocks_card
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

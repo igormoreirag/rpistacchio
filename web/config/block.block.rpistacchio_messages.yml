@@ -1,0 +1,22 @@
+uuid: db24e2dc-bb30-4a98-b34a-be03bd738b15
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - rpistacchio
+_core:
+  default_config_hash: 658b0dwbDZqUOH2rI7p3kc_eSMSh-S15v6gn456EQDM
+id: rpistacchio_messages
+theme: rpistacchio
+region: highlighted
+weight: -6
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

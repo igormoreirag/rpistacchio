@@ -1,0 +1,23 @@
+uuid: 89c3ca70-722d-4fac-b3ae-a1b6c4572be0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_ping_pong_options
+    - paragraphs.paragraphs_type.ixm_blocks_ping_pong_item
+  module:
+    - options
+_core:
+  default_config_hash: XrKVhaU3SIMJkDo9BRNij35hu_cDJI8Ou7pj6_prRPM
+id: paragraph.ixm_blocks_ping_pong_item.field_ping_pong_options
+field_name: field_ping_pong_options
+entity_type: paragraph
+bundle: ixm_blocks_ping_pong_item
+label: Options
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

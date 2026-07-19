@@ -1,0 +1,15 @@
+uuid: 3f57cdf7-297f-4f5a-b3de-653432ae8b51
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_library
+third_party_settings:
+  block_library:
+    icon_path: modules/contrib/ixm_blocks/modules/ixm_blocks_tabs/images/ixm_blocks_tabs.svg
+_core:
+  default_config_hash: 6ao9jVh7Yp3RCOvoHKrMNZwwceRnrgmiaAeY7mcODCY
+id: ixm_blocks_tabs
+label: Tabs
+revision: 0
+description: 'A component for adding custom Tabs.'

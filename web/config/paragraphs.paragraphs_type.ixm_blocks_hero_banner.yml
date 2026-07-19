@@ -1,0 +1,12 @@
+uuid: 6099765a-5b78-444c-aa57-bb82513844d2
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: '-BoACcElv8IRuLdtRU56X4yKYRFJTd_zMXECv1cpdhQ'
+id: ixm_blocks_hero_banner
+label: 'Hero Banner'
+icon_uuid: null
+icon_default: null
+description: 'Subcomponent for the Hero block.'
+behavior_plugins: {  }

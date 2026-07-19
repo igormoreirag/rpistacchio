@@ -1,0 +1,47 @@
+uuid: da4f161d-678e-462d-a6ea-b86c578fc131
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.ixm_blocks_carousel_item.field_body
+    - field.field.paragraph.ixm_blocks_carousel_item.field_media_element
+    - field.field.paragraph.ixm_blocks_carousel_item.field_title
+    - paragraphs.paragraphs_type.ixm_blocks_carousel_item
+  module:
+    - media_library
+    - text
+_core:
+  default_config_hash: oUUg7gtwhlDGDfPJb0mp9SCmynJkh9MpCLnvpKpL8Ms
+id: paragraph.ixm_blocks_carousel_item.default
+targetEntityType: paragraph
+bundle: ixm_blocks_carousel_item
+mode: default
+content:
+  field_body:
+    weight: 2
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+    type: text_textarea_with_summary
+    region: content
+  field_media_element:
+    weight: 1
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+    type: media_library_widget
+    region: content
+  field_title:
+    weight: 0
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+    type: string_textfield
+    region: content
+hidden:
+  created: true
+  status: true

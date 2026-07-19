@@ -1,0 +1,26 @@
+uuid: 62e13de4-627b-4efd-bf11-2b83a8db0c5c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_modal
+    - field.storage.block_content.body
+  module:
+    - text
+_core:
+  default_config_hash: 9NX83fo3Muv92RwnPbGNTC3Wynd0awS-qIpSSj3Ki6Y
+id: block_content.ixm_blocks_modal.body
+field_name: body
+entity_type: block_content
+bundle: ixm_blocks_modal
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

@@ -1,0 +1,28 @@
+uuid: fe6fcf88-1ac6-4ae9-adc7-4aa32ae76daa
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_tabs
+    - field.field.block_content.ixm_blocks_tabs.field_entity_reference_paragraph
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: PdwogjED_eMzYTNzO1kSjeIN531ia-8JFrNq9HvVE_U
+id: block_content.ixm_blocks_tabs.default
+targetEntityType: block_content
+bundle: ixm_blocks_tabs
+mode: default
+content:
+  field_entity_reference_paragraph:
+    weight: 0
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    type: entity_reference_revisions_entity_view
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

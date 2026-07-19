@@ -1,0 +1,58 @@
+uuid: b82190d2-da32-49c9-9ae0-fc6d222e3095
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.ixm_blocks_cta_icon_item.field_body
+    - field.field.paragraph.ixm_blocks_cta_icon_item.field_link
+    - field.field.paragraph.ixm_blocks_cta_icon_item.field_media_element
+    - field.field.paragraph.ixm_blocks_cta_icon_item.field_title
+    - paragraphs.paragraphs_type.ixm_blocks_cta_icon_item
+  module:
+    - link
+    - text
+_core:
+  default_config_hash: iqsCNU0BRIOTo68d2OUxM_FH4NvvZf_z5xLGc_ZvGgM
+id: paragraph.ixm_blocks_cta_icon_item.default
+targetEntityType: paragraph
+bundle: ixm_blocks_cta_icon_item
+mode: default
+content:
+  field_body:
+    weight: 2
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    type: text_default
+    region: content
+  field_link:
+    weight: 3
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    type: link
+    region: content
+  field_media_element:
+    weight: 0
+    label: hidden
+    settings:
+      link: true
+      view_mode: default
+    third_party_settings: {  }
+    type: entity_reference_entity_view
+    region: content
+  field_title:
+    weight: 1
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
+    region: content
+hidden:
+  search_api_excerpt: true

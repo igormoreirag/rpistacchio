@@ -1,0 +1,21 @@
+uuid: 559944e1-c641-4a33-8bec-a74473d9aef1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.ixm_blocks_statistics_item
+_core:
+  default_config_hash: sfEPpHMt1LwZoNdPzL8JqjAaNoZnfgDYPnWSNPQFl_I
+id: paragraph.ixm_blocks_statistics_item.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: ixm_blocks_statistics_item
+label: Title
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

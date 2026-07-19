@@ -1,0 +1,27 @@
+uuid: 691e39f0-33ed-417c-81fa-3869853059db
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.account
+  module:
+    - system
+  theme:
+    - rpistacchio
+_core:
+  default_config_hash: RFHY02dD51dk1EcKfMVZ-BqDdZY4rDy7AIUKdCLQY10
+id: rpistacchio_account_menu
+theme: rpistacchio
+region: secondary_menu
+weight: -7
+provider: null
+plugin: 'system_menu_block:account'
+settings:
+  id: 'system_menu_block:account'
+  label: 'User account menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 1
+  expand_all_items: false
+visibility: {  }

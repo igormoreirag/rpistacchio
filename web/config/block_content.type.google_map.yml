@@ -1,0 +1,8 @@
+uuid: d8e8c733-0202-4107-85dc-4c23ada5dbae
+langcode: en
+status: true
+dependencies: {  }
+id: google_map
+label: 'Google Map'
+revision: false
+description: null

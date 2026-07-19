@@ -1,0 +1,26 @@
+uuid: 35ffc5ab-cd39-43ac-a90e-8af13e271f88
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_body
+    - paragraphs.paragraphs_type.ixm_blocks_hero_banner
+  module:
+    - text
+_core:
+  default_config_hash: PnIMeL9trPn15F3L3Vpgb3lTK6RX6M5dXcM78XCV0Pw
+id: paragraph.ixm_blocks_hero_banner.field_body
+field_name: field_body
+entity_type: paragraph
+bundle: ixm_blocks_hero_banner
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

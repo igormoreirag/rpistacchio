@@ -1,0 +1,25 @@
+uuid: a0a2a05d-6e0b-4bc0-8a68-b024aa4ae049
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_number_integer
+    - paragraphs.paragraphs_type.ixm_blocks_statistics_item
+_core:
+  default_config_hash: TmcFatOJzh9z5W91DzguCwfkxwmVh83AoIFPQh2IYDA
+id: paragraph.ixm_blocks_statistics_item.field_number_integer
+field_name: field_number_integer
+entity_type: paragraph
+bundle: ixm_blocks_statistics_item
+label: Number
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

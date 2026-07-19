@@ -1,0 +1,35 @@
+uuid: 11792811-e741-4c59-846a-5d970c0aa29b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_modal
+    - field.field.block_content.ixm_blocks_modal.body
+    - field.field.block_content.ixm_blocks_modal.field_modal_trigger
+  module:
+    - text
+_core:
+  default_config_hash: gY6Skp51A7a8wExKfRZPsEXaXaKIZJBJZdVRhBT_DR4
+id: block_content.ixm_blocks_modal.default
+targetEntityType: block_content
+bundle: ixm_blocks_modal
+mode: default
+content:
+  body:
+    label: hidden
+    type: text_default
+    weight: 1
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+  field_modal_trigger:
+    weight: 2
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

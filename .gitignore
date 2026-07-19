@@ -1,0 +1,11 @@
+.ddev/
+vendor/
+web/sites/default/files/
+web/sites/default/settings.php
+web/sites/default/services.yml
+.env
+.idea/
+node_modules/
+original-html/
+recipes/
+web/modules/contrib/*

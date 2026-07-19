@@ -1,0 +1,36 @@
+uuid: e53119b6-1115-4346-bc5d-997f8fec2870
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_hero
+    - field.storage.block_content.field_entity_reference_paragraph
+    - paragraphs.paragraphs_type.ixm_blocks_hero_banner
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: 7kvkMPboHCXTUFTNG_Q_x_4qlqXb-r6EvioEcL1m87s
+id: block_content.ixm_blocks_hero.field_entity_reference_paragraph
+field_name: field_entity_reference_paragraph
+entity_type: block_content
+bundle: ixm_blocks_hero
+label: Banner
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      ixm_blocks_hero_banner: ixm_blocks_hero_banner
+    negate: 0
+    target_bundles_drag_drop:
+      ixm_blocks_accordion_item:
+        weight: 3
+        enabled: false
+      ixm_blocks_hero_banner:
+        weight: 4
+        enabled: true
+field_type: entity_reference_revisions

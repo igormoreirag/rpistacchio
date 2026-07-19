@@ -1,0 +1,60 @@
+{#
+/**
+ * @file
+ * Massively theme - page template.
+ *
+ * Hardcoded structure from the Massively HTML5 UP template.
+ * The #main div content is the Drupal content region (Layout Builder).
+ * The #intro block only shows on the front page.
+ */
+#}
+{{ attach_library('rpistacchio/custom-animations') }}
+
+{# Wrapper #}
+<div id="wrapper" class="fade-in">
+
+  {# Intro - front page only #}
+  {% if is_front %}
+    <div id="intro">
+      <h1>Tuo sorriso,<br />nostra priorità.</h1>
+      <H3><span class="dotssa">Dott.ssa</span> Raffaela Pistacchio</H3>
+      <p>Dal nostro studio ci prendiamo cura della tua salute con professionalità per offrirti un’esperienza di qualità.</p>
+      <div class="d-flex justify-content-center">
+        <a href="#header" class="btn btn-outline-light rounded-circle px-3 py-2 scrolly" aria-label="{{ 'Continue to site content'|t }}">↓</a>
+      </div>
+    </div>
+  {% endif %}
+
+  {# Header #}
+  <header id="header">
+    <a href="{{ path('<front>') }}" class="logo"><span class="dotssa">Dott.ssa</span> Pistacchio</a>
+  </header>
+
+  {# Nav #}
+  {{ page.primary_menu }}
+
+  {# Main - Drupal content region #}
+  <div id="main">
+    {{ page.content }}
+  </div>
+
+  {# Footer #}
+  <footer id="footer">
+    <section>
+      {{ page.footer_first }}
+    </section>
+    <section class="contact">
+      {{ page.footer_second }}
+    </section>
+  </footer>
+
+  {# Copyright #}
+  <div id="copyright">
+    <ul>
+      <li>&copy; {{ 'now'|date('Y') }} Studio Dentistico Dott.ssa Raffaela Pistacchio</li>
+      <li>Design &amp; development by <a href="https://www.drupal.org/u/igorgoncalves" target="_blank">igorgoncalves</a></li>
+      <li>built with <a href="https://www.drupal.org/" target="_blank">Drupal</a> and starting from <a href="https://html5up.net/" target="_blank">HTML5 UP</a></li>
+    </ul>
+  </div>
+
+</div>

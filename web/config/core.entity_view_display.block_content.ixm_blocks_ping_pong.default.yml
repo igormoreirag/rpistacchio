@@ -1,0 +1,28 @@
+uuid: ff5c9954-e007-4a44-afaa-65a02232bf85
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_ping_pong
+    - field.field.block_content.ixm_blocks_ping_pong.field_entity_reference_paragraph
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: xcntvUWsi6Qn3vaL5sKrtPfJg9eBLJCyURAhP825qqU
+id: block_content.ixm_blocks_ping_pong.default
+targetEntityType: block_content
+bundle: ixm_blocks_ping_pong
+mode: default
+content:
+  field_entity_reference_paragraph:
+    weight: 0
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    type: entity_reference_revisions_entity_view
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

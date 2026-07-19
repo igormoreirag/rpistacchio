@@ -1,0 +1,23 @@
+uuid: 573fb17c-71c2-4944-abb3-4a31dfa1117d
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - rpistacchio
+_core:
+  default_config_hash: XkOx9m2vgxFYvPn9DEqhBlwliXV6ebDg8DPFMVHSEgk
+id: rpistacchio_search_form_wide
+theme: rpistacchio
+region: top_header_form
+weight: -7
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form (wide)'
+  label_display: '0'
+  provider: search
+  page_id: null
+visibility: {  }

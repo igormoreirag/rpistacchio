@@ -1,0 +1,15 @@
+uuid: ee25ef5f-7c7f-4993-94a7-5edbaa8114b8
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_library
+third_party_settings:
+  block_library:
+    icon_path: modules/contrib/ixm_blocks/modules/ixm_blocks_statistics/images/ixm_blocks_statistics.svg
+_core:
+  default_config_hash: ndywoBvczHsnH0RlG9nPxWvXdTPci3wx9gWKPSoIVkE
+id: ixm_blocks_statistics
+label: Statistics
+revision: 0
+description: 'A component for adding custom Statistics.'

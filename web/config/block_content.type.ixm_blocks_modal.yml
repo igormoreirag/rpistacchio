@@ -1,0 +1,15 @@
+uuid: 344f29ab-ca04-4996-96cb-ea21aeeb676e
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_library
+third_party_settings:
+  block_library:
+    icon_path: modules/contrib/ixm_blocks/modules/ixm_blocks_modal/images/ixm_blocks_modal.svg
+_core:
+  default_config_hash: Z3gs9c2n3J20lXYUk36fQxSiiC4SjcrQwNebI_0E1YE
+id: ixm_blocks_modal
+label: Modal
+revision: 0
+description: 'A component for adding custom Modals.'

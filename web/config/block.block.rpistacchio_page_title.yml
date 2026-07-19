@@ -1,0 +1,26 @@
+uuid: 696c4b9f-2f39-4f05-af17-f24048705a20
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - rpistacchio
+_core:
+  default_config_hash: UevQzwOVoPbyky2AJ_PZ-MpWpMS1KU8TZTVGvX28FPc
+id: rpistacchio_page_title
+theme: rpistacchio
+region: content
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /home

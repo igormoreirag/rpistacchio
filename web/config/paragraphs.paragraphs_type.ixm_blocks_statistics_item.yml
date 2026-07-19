@@ -1,0 +1,12 @@
+uuid: bc48ec5a-9ed6-41e6-afc6-eed65439d400
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: avLz4ktMNqdHsyvOOigH4GuuKObNMa-7iwK0rwBZHYM
+id: ixm_blocks_statistics_item
+label: 'Statistics Item'
+icon_uuid: null
+icon_default: null
+description: 'Subcomponent for the Statistics block.'
+behavior_plugins: {  }

@@ -1,0 +1,28 @@
+uuid: 200da9ab-b05e-4277-84f0-219f731edb57
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_cards
+    - field.storage.block_content.field_content_reference
+_core:
+  default_config_hash: zhznz-wpmlHmX8x5KMJNcPT21xEaI9SN5RUUXoxbN_8
+id: block_content.ixm_blocks_cards.field_content_reference
+field_name: field_content_reference
+entity_type: block_content
+bundle: ixm_blocks_cards
+label: 'Card from Node'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles: {  }
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

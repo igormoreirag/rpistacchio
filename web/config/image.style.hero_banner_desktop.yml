@@ -1,0 +1,17 @@
+uuid: 454b33c7-95cd-47d0-a243-65e36c092cf0
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: WP4S3jfWgPC02nhBv6eV9FES8bAPKAF7nHExOG6SQxs
+name: hero_banner_desktop
+label: 'Hero Banner - Desktop (1920 x 800)'
+effects:
+  f24029f7-30d8-45a5-b060-2cc1354cc31e:
+    uuid: f24029f7-30d8-45a5-b060-2cc1354cc31e
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1920
+      height: 800
+      anchor: center-center

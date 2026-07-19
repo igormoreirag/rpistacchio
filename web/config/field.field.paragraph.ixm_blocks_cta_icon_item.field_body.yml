@@ -1,0 +1,26 @@
+uuid: e29ebddd-0fb7-40cb-b771-c7e3098b75d6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_body
+    - paragraphs.paragraphs_type.ixm_blocks_cta_icon_item
+  module:
+    - text
+_core:
+  default_config_hash: rN5kQWfBHH89rw4OjYgiSdnS9z59QoTZJko9-YptmqA
+id: paragraph.ixm_blocks_cta_icon_item.field_body
+field_name: field_body
+entity_type: paragraph
+bundle: ixm_blocks_cta_icon_item
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

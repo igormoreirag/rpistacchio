@@ -1,0 +1,12 @@
+uuid: 3798810c-eead-4318-90e6-dff13e049db2
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: qKv9zk4Epc4lzIFiA2GIlbLm8HanQ-jvqm_FgKtwZ1k
+id: ixm_blocks_tab_item
+label: 'Tab Item'
+icon_uuid: null
+icon_default: null
+description: 'Subcomponent for the Tabs block.'
+behavior_plugins: {  }

@@ -1,0 +1,239 @@
+/**
+ * Status Colors
+ */
+/**
+ * Bootstrap Color Overrides
+ */
+:root {
+  --bs-primary-light: #fdbaee;
+  --bs-primary-rgb: 178, 67, 153;
+  --bs-primary-dark: #8a4179;
+  --bs-secondary-rgb: 56, 126, 151;
+  --bs-secondary-light: #d9f7ff;
+  --bs-secondary-light-blue-rgb: 122, 188, 206;
+  --bs-secondary-light-10: rgba(103, 183, 190, 0.1);
+  --bs-tertiary: #91b9aa;
+  --bs-pink: #b14398;
+  --bs-cream: #f9eede;
+  --bs-cream-rgb: 249, 238, 222;
+  --bs-gray-900: #dbdbdb;
+  --bs-gray-800: #4d4d4d;
+  --bs-gray-700: #f4f4f4;
+  --bs-gray-650: #666;
+  --bs-gray-600: #808080;
+  --bs-gray-400: #adadad;
+  --bs-gray-300: #ebebeb;
+  --bs-gray-200: #f2f2f2;
+  --bs-body-color: #1e282c;
+  --bs-border-color: #ebebeb;
+  --gin-color-warning: #d8b234;
+  --gin-color-warning-light: #efcf64;
+  --gin-bg-warning: rgb(71.7, 62.1, 30);
+  --gin-bg-warning-light: rgb(226 151 0 / 8%);
+  --gin-color-danger: #cc3d3d;
+  --gin-color-danger-lightest: #fdd9d9;
+  --gin-color-danger-light: #f39b9d;
+  --gin-bg-danger: rgb(88, 50.8, 50.8);
+  --gin-bg-danger-light: rgb(222 117 96 / 10%);
+  --gin-color-green: #058260;
+  --gin-color-green-light: #32cea4;
+  --gin-color-green-lightest: rgb(173, 235.4, 218.6);
+  --gin-bg-green: rgb(20, 82.4, 65.6);
+  --gin-bg-green-light: rgb(72 171 123 / 10%);
+  --gin-color-info: #082538;
+  --gin-color-info-light: #589ac5;
+  --gin-bg-info: rgb(18, 43.2, 60);
+  --gin-status-text: #626262;
+  --gin-status-bg: #eee;
+  --gin-status-success-text: #1d6844;
+  --gin-status-success-bg: #26a76930;
+  --gin-status-warning-text: rgb(129.6, 106.8, 31.2);
+  --gin-status-warning-bg: rgb(226 151 0 / 15%);
+  --gin-status-danger-text: #cc3d3d;
+  --gin-status-danger-bg: rgb(222 117 96 / 15%);
+}
+
+/**
+ * Spacing
+ */
+/**
+ * Typography
+ */
+/**
+ * Links
+ */
+/**
+ * Forms
+ */
+/**
+ * Cards
+ */
+/**
+ * Z-Index Levels
+ */
+/**
+ * Border Radiuses
+ */
+/**
+ * Grid breakpoints should only be added as needed.
+ * Most sites only require mobile/desktop.
+ */
+/**
+ * @file
+ * Styles for jQuery UI dialog.
+ */
+.ui-dialog-quick-links.ui-dialog form button.qls-subgroup-toggle i.material-icons.qls-group-caret, .ui-dialog-quick-links.ui-dialog .qls-group-toggle i.material-icons.qls-group-caret {
+  transition: transform 0.2s ease;
+  color: #b24399;
+}
+
+.ui-dialog-quick-links.ui-dialog {
+  z-index: 1260;
+  border-radius: 0.5rem;
+  width: 90vw !important;
+  left: 5% !important;
+}
+.ui-dialog-quick-links.ui-dialog .form-item-description {
+  font-family: "Instrument Sans", arial, sans-serif;
+  font-weight: 400;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+.ui-dialog-quick-links.ui-dialog .qls-group-toggle {
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+  border: 0;
+  background-color: #ebebeb;
+}
+.ui-dialog-quick-links.ui-dialog .qls-group-toggle span {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e282c;
+}
+@media (min-width: 768px) {
+  .ui-dialog-quick-links.ui-dialog .qls-group-toggle span {
+    line-height: 2.0625rem;
+    font-size: 1.5rem;
+  }
+}
+.ui-dialog-quick-links.ui-dialog .qls-group-toggle span div {
+  display: flex;
+}
+.ui-dialog-quick-links.ui-dialog .qls-group-toggle span div span i.material-icons {
+  color: #1e282c;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-titlebar {
+  border: none;
+  background: transparent;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-titlebar h1 {
+  font-size: 2rem;
+  font-family: "Urbanist", arial, sans-serif;
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: auto;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-titlebar span.ui-icon {
+  background: none;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-titlebar button.ui-dialog-titlebar-close {
+  border: none;
+  background-color: transparent;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-titlebar-close {
+  margin-right: 1rem;
+  background-image: url("data:image/svg+xml,%3Csvg width=%2726%27 height=%2726%27 viewBox=%270 0 26 26%27 fill=%27none%27 xmlns=%27http://www.w3.org/2000/svg%27%3E%3Cpath d=%27M25.6667 2.585L23.0817 0L12.8333 10.2483L2.585 0L0 2.585L10.2483 12.8333L0 23.0817L2.585 25.6667L12.8333 15.4183L23.0817 25.6667L25.6667 23.0817L15.4183 12.8333L25.6667 2.585Z%27 fill=%27%231E282C%27/%3E%3C/svg%3E%0A");
+  background-position: center;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-content {
+  overflow: auto;
+}
+.ui-dialog-quick-links.ui-dialog form .form-actions {
+  display: none;
+}
+.ui-dialog-quick-links.ui-dialog form p.text-muted {
+  margin-top: 0.25rem;
+  color: #6c757d;
+  font-size: 0.875rem;
+}
+.ui-dialog-quick-links.ui-dialog form button.qls-subgroup-toggle {
+  padding-top: 1.2rem;
+  padding-bottom: 1.2rem;
+  border: 0;
+  background-color: #f2f2f2;
+}
+.ui-dialog-quick-links.ui-dialog form button.qls-subgroup-toggle span {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e282c;
+}
+@media (min-width: 768px) {
+  .ui-dialog-quick-links.ui-dialog form button.qls-subgroup-toggle span {
+    line-height: 2.0625rem;
+    font-size: 1.25rem;
+  }
+}
+.ui-dialog-quick-links.ui-dialog form button.qls-subgroup-toggle.collapsed i.material-icons.qls-group-caret {
+  transform: rotate(-90deg);
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-buttonpane {
+  border: none;
+  padding-top: 0;
+  margin-top: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset.form-actions {
+  padding-left: 0.625rem;
+  border: none;
+  margin-top: 0;
+  padding-top: 0;
+  float: unset;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset.form-actions .btn-qls-submit {
+  display: inline-block;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.2s ease-in-out;
+  padding: 0.875rem 1.875rem;
+  color: #fff;
+  border: 2px solid #b24399;
+  border-radius: 2.5rem;
+  background-color: #b24399 !important;
+  box-shadow: none;
+  font-family: "Urbanist", arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  vertical-align: middle;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset.form-actions .btn-qls-submit:hover {
+  color: #fff;
+  border-color: #8a4179;
+  background-color: #8a4179 !important;
+  text-decoration: none;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset.form-actions .btn-qls-submit:focus {
+  box-shadow: none;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset.form-actions .btn-qls-submit:active {
+  color: #fff;
+}
+.ui-dialog-quick-links.ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset.form-actions .btn-qls-submit:disabled, .ui-dialog-quick-links.ui-dialog .ui-dialog-buttonpane .ui-dialog-buttonset.form-actions .btn-qls-submit.disabled {
+  color: #fff;
+  border-color: #b24399;
+  background-color: #b24399;
+  opacity: 0.65;
+}
+@media (min-width: 768px) {
+  .ui-dialog-quick-links.ui-dialog {
+    width: 60vw !important;
+    left: 20% !important;
+  }
+}
+
+.ui-widget-overlay {
+  z-index: 1259;
+}

@@ -1,0 +1,21 @@
+uuid: 01db340f-d6f6-4016-a06b-28a4bbe31e40
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.ixm_blocks_carousel_item
+_core:
+  default_config_hash: Oa_q35q2OGnV2Lmj33FGWovcu1VxlUQtrcFwD9iqtr8
+id: paragraph.ixm_blocks_carousel_item.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: ixm_blocks_carousel_item
+label: Title
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

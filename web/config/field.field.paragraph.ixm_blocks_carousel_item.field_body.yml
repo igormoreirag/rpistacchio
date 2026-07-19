@@ -1,0 +1,26 @@
+uuid: 21953769-56ad-425a-9cbe-900967ec2578
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_body
+    - paragraphs.paragraphs_type.ixm_blocks_carousel_item
+  module:
+    - text
+_core:
+  default_config_hash: 76d7Ia8Isx7DQqXNZ-jfO9Uz41WVza6VMpOR5CNtJwE
+id: paragraph.ixm_blocks_carousel_item.field_body
+field_name: field_body
+entity_type: paragraph
+bundle: ixm_blocks_carousel_item
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

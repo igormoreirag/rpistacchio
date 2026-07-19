@@ -1,0 +1,14 @@
+uuid: 6e3138ad-7d09-490d-9b23-ece8773455a2
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - media_folders
+_core:
+  default_config_hash: wjbs1sN5RrmlbGPl6ehwGatNNne2vHpBy0G-Dxzjhuc
+id: media_add_to_folder_action
+label: 'Add media to folder'
+type: media
+plugin: 'media_add_to_folder_action:media'
+configuration: {  }

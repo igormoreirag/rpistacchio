@@ -1,0 +1,12 @@
+uuid: f2e31285-f60d-4b65-8ea3-a05a116fc5cb
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: nQ3pL6j_sJZUahDvJc-SzAj5iTMa2ZDlHLR9ihz45VM
+id: ixm_blocks_accordion_item
+label: 'Accordion Item'
+icon_uuid: null
+icon_default: null
+description: 'Subcomponent for the Accordion block.'
+behavior_plugins: {  }

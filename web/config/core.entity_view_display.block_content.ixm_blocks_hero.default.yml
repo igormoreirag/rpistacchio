@@ -1,0 +1,28 @@
+uuid: 82b08d01-5df6-4965-a514-b95e3a747090
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_hero
+    - field.field.block_content.ixm_blocks_hero.field_entity_reference_paragraph
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: '-1WqcbnkrBx9sF6W4mx-hlkc_eyLqwFzTxxEg7rhz4s'
+id: block_content.ixm_blocks_hero.default
+targetEntityType: block_content
+bundle: ixm_blocks_hero
+mode: default
+content:
+  field_entity_reference_paragraph:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

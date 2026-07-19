@@ -1,0 +1,15 @@
+uuid: 0e95bdeb-4af0-4825-bb53-cfe3240c1988
+langcode: en
+status: true
+dependencies: {  }
+name: image_carousel
+label: 'Image Carousel'
+effects:
+  a1e6e298-680d-4ece-bf62-7c2c36af61db:
+    uuid: a1e6e298-680d-4ece-bf62-7c2c36af61db
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 488
+      height: 280
+      anchor: center-center

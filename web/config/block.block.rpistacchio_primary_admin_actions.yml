@@ -1,0 +1,20 @@
+uuid: f7d4111f-b614-4cdb-b066-27035cc30020
+langcode: en
+status: true
+dependencies:
+  theme:
+    - rpistacchio
+_core:
+  default_config_hash: QWiRgm7C0uzL84tEx4GvIcsws-CyKMATenj_I3P-qcc
+id: rpistacchio_primary_admin_actions
+theme: rpistacchio
+region: content
+weight: -6
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

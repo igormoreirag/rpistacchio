@@ -1,0 +1,13 @@
+uuid: 520e221a-7f6c-4c50-ba31-750fbb04d186
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: AK5Z_ZWEgYv7x0Ku2-jKqEPitGUoVqD8-7BXD2t6suA
+id: media.cke_media_resize_medium
+label: 'CKE Media Resize Medium'
+description: null
+targetEntityType: media
+cache: true

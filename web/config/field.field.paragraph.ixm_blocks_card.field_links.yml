@@ -1,0 +1,25 @@
+uuid: 9cbc38ed-ef1f-4ba8-813c-f40b1195cc2d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_links
+    - paragraphs.paragraphs_type.ixm_blocks_card
+  module:
+    - link
+_core:
+  default_config_hash: YGTg2c1jzdP0ZocF_aTAtGSy9B_3CREQcyLVvIIFgpc
+id: paragraph.ixm_blocks_card.field_links
+field_name: field_links
+entity_type: paragraph
+bundle: ixm_blocks_card
+label: Links
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  link_type: 17
+  title: 1
+field_type: link

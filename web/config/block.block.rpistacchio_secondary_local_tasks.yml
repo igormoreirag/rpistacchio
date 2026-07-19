@@ -1,0 +1,22 @@
+uuid: db5f2164-fe73-46cb-b4c5-99e556e8dd7c
+langcode: en
+status: true
+dependencies:
+  theme:
+    - rpistacchio
+_core:
+  default_config_hash: kFAXqhhL0BgufyWL59YSyIze-8MFXoI0hFcwO0Zb8i8
+id: rpistacchio_secondary_local_tasks
+theme: rpistacchio
+region: content
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Secondary tabs'
+  label_display: '0'
+  provider: core
+  primary: false
+  secondary: true
+visibility: {  }

@@ -1,0 +1,22 @@
+uuid: 22ce6620-0085-4039-a3f6-2f0f36a48d63
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - rpistacchio
+_core:
+  default_config_hash: jNfNhO0DdWvQJxypgF0m0HaIoWZMTy5qOkexDZZNzSM
+id: rpistacchio_content
+theme: rpistacchio
+region: content
+weight: -3
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -1,0 +1,26 @@
+uuid: 6c18c7e2-9af1-4677-a94b-87324440e14a
+langcode: en
+status: true
+dependencies:
+  config:
+    - webform.webform.contact
+  module:
+    - webform
+  theme:
+    - rpistacchio
+id: rpistacchio_webform
+theme: rpistacchio
+region: footer_first
+weight: 0
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'PRENOTA LA TUA VISITA'
+  label_display: visible
+  provider: webform
+  webform_id: contact
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility: {  }
