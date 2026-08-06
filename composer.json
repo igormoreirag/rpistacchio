@@ -16,6 +16,7 @@
     ],
     "require": {
         "composer/installers": "^2.3",
+        "cweagans/composer-patches": "^2.0",
         "drupal/bg_image_formatter": "^1.18",
         "drupal/block_library": "^1.0",
         "drupal/bootstrap": "^5.0",
@@ -64,9 +65,11 @@
         "drupal/menu_block": "^1.14",
         "drupal/menu_item_extras": "^3.1",
         "drupal/menu_link_attributes": "^1.7",
+        "drupal/metatag": "^2.2",
         "drupal/multiple_fields_remove_button": "^2.3",
         "drupal/obfuscate_email": "^2.1",
         "drupal/oembed_lazyload": "^2.0",
+        "drupal/page_manager": "^4.0",
         "drupal/paragraphs": "^1.20",
         "drupal/pathauto": "^1.15",
         "drupal/section_library": "^2.0",
@@ -75,6 +78,7 @@
         "drupal/smart_date": "^4.2",
         "drupal/smart_trim": "^2.3",
         "drupal/svg_image": "^3.2",
+        "drupal/symfony_mailer": "^2.0",
         "drupal/tagify": "^2.0",
         "drupal/taxonomy_manager": "^2.0",
         "drupal/telephone_validation": "^2.6",
@@ -108,7 +112,8 @@
             "phpstan/extension-installer": true,
             "dealerdirect/phpcodesniffer-composer-installer": true,
             "php-http/discovery": true,
-            "php-tuf/composer-integration": true
+            "php-tuf/composer-integration": true,
+            "cweagans/composer-patches": true
         },
         "sort-packages": true
     },
@@ -118,6 +123,11 @@
                 "web-root": "web/"
             }
         },
+	"patches": {
+		"drupal/symfony_mailer": {
+			"CommentLinkBuilderInterface not found": "https://www.drupal.org/files/issues/2026-05-13/symfony_mailer-3589038-mailerpass-class-exists-guard.patch"
+		}
+	},
         "installer-paths": {
             "web/core": [
                 "type:drupal-core"

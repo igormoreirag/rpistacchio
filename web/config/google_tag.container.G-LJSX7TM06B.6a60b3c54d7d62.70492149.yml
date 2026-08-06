@@ -1,0 +1,22 @@
+uuid: f8c53164-0af9-4259-a553-210c81126f60
+langcode: en
+status: true
+dependencies: {  }
+id: G-LJSX7TM06B.6a60b3c54d7d62.70492149
+label: G-LJSX7TM06B
+weight: 0
+tag_container_ids:
+  - G-LJSX7TM06B
+advanced_settings:
+  consent_mode: false
+dimensions_metrics: {  }
+conditions: {  }
+events:
+  webform_purchase: {  }
+  login:
+    method: CMS
+  custom: {  }
+  search: {  }
+  generate_lead:
+    value: ''
+    currency: ''

@@ -4,12 +4,14 @@ status: true
 dependencies:
   config:
     - field.field.node.page.body
+    - field.field.node.page.field_metatags
     - field.field.node.page.layout_builder__layout
     - node.type.page
   module:
     - layout_builder
     - layout_builder_restrictions
     - layout_discovery
+    - metatag
     - user
 third_party_settings:
   layout_builder:
@@ -46,6 +48,21 @@ third_party_settings:
                 entity: layout_builder.entity
             weight: 1
             additional: {  }
+          a1a4153d-bf8b-4ad5-84fc-176251eef7f6:
+            uuid: a1a4153d-bf8b-4ad5-84fc-176251eef7f6
+            region: content
+            configuration:
+              id: 'field_block:node:page:field_metatags'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: metatag_empty_formatter
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
         third_party_settings: {  }
   layout_builder_restrictions:
     allowed_block_categories: {  }
@@ -63,7 +80,14 @@ id: node.page.default
 targetEntityType: node
 bundle: page
 mode: default
-content: {  }
+content:
+  field_metatags:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
 hidden:
   body: true
   langcode: true

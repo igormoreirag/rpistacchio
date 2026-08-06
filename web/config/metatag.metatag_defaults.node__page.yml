@@ -1,0 +1,17 @@
+uuid: 80cbf5f8-343a-47b6-a5ec-05e605f13005
+langcode: en
+status: true
+dependencies: {  }
+id: node__page
+label: 'Content: Basic page'
+tags:
+  og_country_name: ITALIA
+  og_email: rcpistacchio@gmail.com
+  og_image_secure_url: 'https://www.raffaelapistacchio.it/sites/default/files/2026-07/2026-07-28_23-08.png'
+  og_image_url: 'https://www.raffaelapistacchio.it/sites/default/files/2026-07/2026-07-28_23-08.png'
+  og_locality: 'Napoli, NA'
+  og_phone_number: '+39 081 549 5158'
+  og_postal_code: '80135'
+  og_region: Campania
+  og_site_name: 'Studio Dentistico Dott ssa. Raffaela Pistacchio - Napoli'
+  og_street_address: 'Corso Vittorio Emanuele, 481'
