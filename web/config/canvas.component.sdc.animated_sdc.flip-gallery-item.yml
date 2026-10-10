@@ -1,0 +1,33 @@
+uuid: e30145ee-4e05-43fa-b39c-36ac1f518d30
+langcode: en
+status: true
+dependencies:
+  module:
+    - animated_sdc
+active_version: 9c38d6ef182bcaf4
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        tags:
+          required: true
+          field_type: string
+          cardinality: -1
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: blue
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions:
+        content:
+          title: Content
+label: 'Flip Gallery Item'
+id: sdc.animated_sdc.flip-gallery-item
+provider: animated_sdc
+source: sdc
+source_local_id: 'animated_sdc:flip-gallery-item'

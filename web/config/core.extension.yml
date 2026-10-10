@@ -23,6 +23,7 @@ module:
   config_translation: 0
   contextual: 0
   ctools: 0
+  cva: 0
   datetime: 0
   datetime_range: 0
   dblog: 0

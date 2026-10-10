@@ -1,0 +1,42 @@
+uuid: 213bddac-43be-4e0a-b0fd-1317e115d315
+langcode: en
+status: true
+dependencies:
+  module:
+    - animated_sdc
+active_version: 1835fc09be8841d0
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        label:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Item
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: /user
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'UI Interaction Dropdown Item'
+id: sdc.animated_sdc.ui-interaction-dropdown-item
+provider: animated_sdc
+source: sdc
+source_local_id: 'animated_sdc:ui-interaction-dropdown-item'

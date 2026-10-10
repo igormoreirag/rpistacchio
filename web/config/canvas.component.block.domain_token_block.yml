@@ -4,9 +4,18 @@ status: true
 dependencies:
   module:
     - domain
-active_version: d57de39b368910ec
+active_version: da4f2ccb5734790e
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: domain_token_block
+        label: 'Domain token information'
+        label_display: '0'
+        provider: domain
+    fallback_metadata:
+      slot_definitions: null
+  d57de39b368910ec:
     settings:
       default_settings:
         id: domain_token_block

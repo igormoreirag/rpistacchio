@@ -1,0 +1,11 @@
+uuid: 51f1987a-432d-4430-aa22-18305912fc84
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.rpistacchio.cta
+name: Hero
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.rpistacchio.cta

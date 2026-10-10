@@ -1,0 +1,29 @@
+uuid: bce39e59-ecf4-40b7-9140-984d4803ea5e
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.animated_sdc.faq-bubble
+    - canvas.component.sdc.animated_sdc.faq-bubble-item
+    - canvas.component.sdc.animated_sdc.flip-gallery
+    - canvas.component.sdc.animated_sdc.flip-gallery-item
+    - canvas.component.sdc.animated_sdc.flip-gallery-tag
+    - canvas.component.sdc.animated_sdc.heading
+    - canvas.component.sdc.animated_sdc.logo-marquee
+    - canvas.component.sdc.animated_sdc.ui-interaction
+    - canvas.component.sdc.animated_sdc.ui-interaction-dropdown-item
+    - canvas.component.sdc.rpistacchio.split-text
+name: Animated
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.animated_sdc.faq-bubble
+  - sdc.animated_sdc.faq-bubble-item
+  - sdc.animated_sdc.flip-gallery
+  - sdc.animated_sdc.flip-gallery-item
+  - sdc.animated_sdc.flip-gallery-tag
+  - sdc.animated_sdc.heading
+  - sdc.animated_sdc.logo-marquee
+  - sdc.animated_sdc.ui-interaction
+  - sdc.animated_sdc.ui-interaction-dropdown-item
+  - sdc.rpistacchio.split-text
