@@ -1,0 +1,29 @@
+{#
+/**
+ * @file
+ * Split Text — text animated line-by-line with GSAP SplitText.
+ *
+ * The theme's `custom-animations` library (attached in page.html.twig) finds
+ * every `.split` element inside #main and animates its lines on scroll into
+ * view. This component only needs to output an element carrying the `split`
+ * class; the animation itself is handled globally by the theme.
+ *
+ * Props:
+ * - text: The text to display and animate.
+ * - tag: HTML tag to render ('p', 'h1'..'h6', 'span', 'div').
+ * - text_color: 'default' | 'inverted' | 'primary'.
+ * - align: 'start' | 'center' | 'end'.
+ */
+#}
+
+{% set tag = tag|default('p') %}
+{% set align_classes = {'start': 'text-start', 'center': 'text-center', 'end': 'text-end'} %}
+{% set color_classes = {'default': '', 'inverted': 'text-white', 'primary': 'text-primary'} %}
+
+{% set classes = [
+  'split',
+  align_classes[align|default('center')],
+  color_classes[text_color|default('default')],
+]|filter(value => value is not empty) %}
+
+<{{ tag }} class="{{ classes|join(' ') }}">{{ text }}</{{ tag }}>

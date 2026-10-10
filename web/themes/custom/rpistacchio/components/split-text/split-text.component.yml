@@ -1,0 +1,62 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Split Text
+description: A text block revealed line-by-line with GSAP SplitText as it scrolls into view.
+status: stable
+group: Animated
+props:
+  type: object
+  properties:
+    text:
+      type: string
+      title: Text
+      default: Dalla prevenzione ai trattamenti specialistici, offriamo soluzioni odontoiatriche moderne e sicure, mettendo sempre al centro il benessere e le esigenze di ogni paziente.
+      examples:
+        - Your animated text goes here.
+    tag:
+      type: string
+      title: HTML tag
+      enum:
+        - p
+        - h1
+        - h2
+        - h3
+        - h4
+        - h5
+        - h6
+        - span
+        - div
+      default: p
+      examples:
+        - p
+    text_color:
+      type: string
+      title: Text color
+      enum:
+        - default
+        - inverted
+        - primary
+      meta:enum:
+        default: Default
+        inverted: Inverted (white)
+        primary: Primary
+      default: default
+      examples:
+        - default
+    align:
+      type: string
+      title: Alignment
+      enum:
+        - start
+        - center
+        - end
+      meta:enum:
+        start: Start
+        center: Center
+        end: End
+      default: center
+      examples:
+        - center
+
+libraryOverrides:
+  dependencies:
+    - rpistacchio/custom-animations

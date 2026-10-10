@@ -1,0 +1,102 @@
+{#
+/**
+ * @file
+ * Hero CTA — call to action with heading, description, background media and a
+ * buttons slot.
+ *
+ * Props:
+ * - eyebrow_text: Small label displayed above the heading.
+ * - heading: Heading HTML.
+ * - text: Description HTML.
+ * - background_color: 'primary' | 'muted' (empty = transparent).
+ * - media: Background image { src, alt, width, height }.
+ * - background_video: Background video { src, poster }. Takes priority over
+ *   the background image when set.
+ * - size: Aspect ratio of the background media (e.g. '16:9', '4:3').
+ *
+ * Slot:
+ * - actions: Buttons/links area.
+ */
+#}
+
+{% set has_image = media is not empty and media.src is not empty %}
+{% set has_video = background_video is not empty and background_video.src is not empty %}
+{% set has_media = has_video or has_image %}
+
+{# Aspect ratio class, e.g. '16:9' -> 'cta__ratio-16-9'. #}
+{% set size = size|default('4:3') %}
+{% set ratio_class = 'cta__ratio-' ~ size|replace({':': '-'}) %}
+
+{# Section classes: background + text color. #}
+{% set section_classes = ['cta', 'position-relative', 'overflow-hidden'] %}
+{% if background_color == 'primary' %}
+  {% set section_classes = section_classes|merge(['bg-primary', 'text-white']) %}
+{% elseif background_color == 'muted' %}
+  {% set section_classes = section_classes|merge(['bg-light', 'text-dark']) %}
+{% else %}
+  {% set section_classes = section_classes|merge(['text-body']) %}
+{% endif %}
+
+{# Content overlays the media box when a background is present. #}
+{% set content_classes = ['cta__content', 'container', 'text-center'] %}
+{% if has_media %}
+  {% set content_classes = content_classes|merge(['cta__content--overlay']) %}
+{% endif %}
+
+<section class="{{ section_classes|join(' ') }}">
+  {% if has_media %}
+    <div class="cta__media w-100 {{ ratio_class }}">
+      {% if has_video %}
+        <video
+          class="cta__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          {% if background_video.poster is not empty %}poster="{{ background_video.poster }}"{% endif %}
+        >
+          <source src="{{ background_video.src }}" type="video/mp4">
+        </video>
+      {% else %}
+        <img
+          class="cta__image"
+          src="{{ media.src }}"
+          alt="{{ media.alt|default('') }}"
+          {% if media.width is not empty %}width="{{ media.width }}"{% endif %}
+          {% if media.height is not empty %}height="{{ media.height }}"{% endif %}
+          loading="lazy"
+        >
+      {% endif %}
+      <div class="cta__overlay"></div>
+    </div>
+  {% endif %}
+
+  <div class="{{ content_classes|join(' ') }}">
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-9">
+        {% if eyebrow_text is not empty %}
+          <p class="cta__eyebrow text-uppercase fw-semibold small mb-0">{{ eyebrow_text }}</p>
+        {% endif %}
+
+        {% if heading is not empty %}
+          <div class="cta__heading mt-3">
+            {% block heading %}{{ heading|raw }}{% endblock %}
+          </div>
+        {% endif %}
+
+        {% if text is not empty %}
+          <div class="cta__text lead mt-3 mb-0">
+            {% block text %}{{ text|raw }}{% endblock %}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+    {% set actions_content %}{% block actions %}{% endblock %}{% endset %}
+    {% if actions_content|trim is not empty %}
+      <div class="cta__actions d-flex flex-column justify-content-center gap-3 border-top pt-4 mt-5 mx-auto">
+        {{ actions_content }}
+      </div>
+    {% endif %}
+  </div>
+</section>
