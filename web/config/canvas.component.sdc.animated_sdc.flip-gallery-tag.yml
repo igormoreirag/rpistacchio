@@ -1,0 +1,103 @@
+uuid: cc74a5be-93eb-4511-9447-2e2e4ef96c91
+langcode: en
+status: true
+dependencies:
+  module:
+    - animated_sdc
+    - options
+active_version: bd0519542af57882
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        filter_id:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: blue
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        label:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Blue
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        border_color:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: '#ffffff'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        background_color_checked:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: '#ffffff'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        background_color_unchecked:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: '#ffffff'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        text_color_checked:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: inverted
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+        text_color_unchecked:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: default
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Flip Gallery Tag'
+id: sdc.animated_sdc.flip-gallery-tag
+provider: animated_sdc
+source: sdc
+source_local_id: 'animated_sdc:flip-gallery-tag'

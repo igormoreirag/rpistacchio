@@ -1,0 +1,26 @@
+uuid: 23220fee-9406-4f49-916b-8417e35c7515
+langcode: en
+status: true
+dependencies: {  }
+id: canvas_page
+label: Page
+tags:
+  title: '[current-page:title] | Dentista - Studio Odontoiatrico | Dott.ssa Raffaela Pistacchio – Napoli'
+  description: 'Studio dentistico a Napoli della Dott.ssa Raffaela Pistacchio. Igiene, implantologia, ortodonzia, sbiancamento, protesi e urgenze odontoiatriche. Prenota una visita.'
+  keywords: 'dentista Napoli, studio dentistico Napoli, trattamenti odontoiatrici Napoli, implantologia, ortodonzia, igiene orale, urgenze odontoiatriche'
+  canonical_url: '[current-page:url]'
+  robots: 'index, follow'
+  og_title: '[canvas_page:title]'
+  og_description: 'Studio dentistico a Napoli della Dott.ssa Raffaela Pistacchio. Igiene, implantologia, ortodonzia, sbiancamento, protesi e urgenze odontoiatriche. Prenota una visita.'
+  og_type: website
+  og_locale: it_IT
+  og_site_name: 'Studio Dentistico Dott.ssa Raffaela Pistacchio'
+  og_image_url: 'https://www.raffaelapistacchio.it/sites/default/files/2026-07/2026-07-28_23-08.png'
+  og_image_secure_url: 'https://www.raffaelapistacchio.it/sites/default/files/2026-07/2026-07-28_23-08.png'
+  og_street_address: 'Corso Vittorio Emanuele, 481'
+  og_locality: 'Napoli, NA'
+  og_region: Campania
+  og_postal_code: '80135'
+  og_country_name: ITALIA
+  og_phone_number: '+39 352 256 6610'
+  og_email: rcpistacchio@gmail.com

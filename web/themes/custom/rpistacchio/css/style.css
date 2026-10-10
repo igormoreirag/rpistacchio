@@ -2,3 +2,54 @@
  * @file
  * Subtheme specific CSS.
  */
+
+/**
+ * Icon links (call / WhatsApp).
+ * Icons are added via CSS pseudo-elements so they survive text-format
+ * filtering (which strips inline <i> tags). Usage:
+ *   <a href="tel:+393522566610" class="btn btn-outline-dark btn-call">...</a>
+ *   <a href="https://wa.me/393522566610" class="btn btn-success btn-whatsapp">...</a>
+ */
+
+.btn-call::before,
+.btn-whatsapp::before {
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+  margin-right: 0.5em;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+}
+
+.btn-call::before {
+  content: "\f095";
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+}
+
+.btn-whatsapp::before {
+  content: "\f232";
+  font-family: "Font Awesome 5 Brands";
+  font-weight: 400;
+}
+
+.btn-call.btn-icon-only::before,
+.btn-whatsapp.btn-icon-only::before {
+  margin-right: 0;
+}
+
+/* Call button: no border. */
+.btn-call,
+.btn-call:hover,
+.btn-call:focus,
+.btn-call:active {
+  border: 0;
+  box-shadow: none;
+}
+
+/* WhatsApp button: white text, unchanged on hover/focus/active. */
+.btn-whatsapp {
+  color: #fff !important;
+}

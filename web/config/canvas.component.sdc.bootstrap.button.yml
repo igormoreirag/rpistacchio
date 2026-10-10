@@ -1,0 +1,38 @@
+uuid: f08cfb5f-842a-4490-9580-da193beafe5b
+langcode: en
+status: true
+dependencies:
+  theme:
+    - bootstrap
+active_version: 423fc3f3df206914
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        text:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value: null
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value: null
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: Button
+id: sdc.bootstrap.button
+provider: bootstrap
+source: sdc
+source_local_id: 'bootstrap:button'

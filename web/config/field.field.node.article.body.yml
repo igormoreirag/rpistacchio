@@ -6,7 +6,11 @@ dependencies:
     - field.storage.node.body
     - node.type.article
   module:
+    - field_config_cardinality
     - text
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: 4Wxs1LseZ8JsNwD9uJVIbzZqG35yQXN8Eo1Hub6NMuI
 id: node.article.body

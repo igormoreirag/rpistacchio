@@ -8,6 +8,10 @@ dependencies:
     - paragraphs.paragraphs_type.ixm_blocks_card
   module:
     - entity_reference_revisions
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: zpHXxvZXhx6WxGSZHiyGAnG1oYkGMepSOfbk2apEIKE
 id: block_content.ixm_blocks_cards.field_entity_reference_paragraph
@@ -23,16 +27,16 @@ default_value_callback: ''
 settings:
   handler: 'default:paragraph'
   handler_settings:
-    negate: 0
     target_bundles:
       ixm_blocks_card: ixm_blocks_card
+    negate: 0
     target_bundles_drag_drop:
       ixm_blocks_accordion_item:
         weight: 4
         enabled: false
       ixm_blocks_card:
-        enabled: true
         weight: 5
+        enabled: true
       ixm_blocks_hero_banner:
         weight: 6
         enabled: false

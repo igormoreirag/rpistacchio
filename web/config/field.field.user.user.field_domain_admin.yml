@@ -5,7 +5,11 @@ dependencies:
   config:
     - field.storage.user.field_domain_admin
   module:
+    - field_config_cardinality
     - user
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: O1bkeSylaQchUvPswMEFgiZMEDYzlvPHNw-duly8s1E
 id: user.user.field_domain_admin

@@ -6,6 +6,11 @@ dependencies:
     - field.storage.paragraph.field_media_element
     - media.type.image
     - paragraphs.paragraphs_type.ixm_blocks_ping_pong_item
+  module:
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: 8CLl63DEQp0Bu33MMMTByC-EahGzbai0_x6zMoo7gLA
 id: paragraph.ixm_blocks_ping_pong_item.field_media_element

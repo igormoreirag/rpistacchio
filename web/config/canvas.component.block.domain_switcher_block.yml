@@ -4,9 +4,18 @@ status: true
 dependencies:
   module:
     - domain
-active_version: 7f4447af7c0ece5a
+active_version: e32c82b9035e1171
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: domain_switcher_block
+        label: 'Domain switcher (for admins and testing)'
+        label_display: '0'
+        provider: domain
+    fallback_metadata:
+      slot_definitions: null
+  7f4447af7c0ece5a:
     settings:
       default_settings:
         id: domain_switcher_block

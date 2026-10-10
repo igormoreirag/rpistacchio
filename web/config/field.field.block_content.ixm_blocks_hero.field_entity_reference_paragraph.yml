@@ -8,6 +8,10 @@ dependencies:
     - paragraphs.paragraphs_type.ixm_blocks_hero_banner
   module:
     - entity_reference_revisions
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: 7kvkMPboHCXTUFTNG_Q_x_4qlqXb-r6EvioEcL1m87s
 id: block_content.ixm_blocks_hero.field_entity_reference_paragraph

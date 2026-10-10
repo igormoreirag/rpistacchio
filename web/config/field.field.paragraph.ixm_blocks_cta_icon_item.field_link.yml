@@ -6,7 +6,11 @@ dependencies:
     - field.storage.paragraph.field_link
     - paragraphs.paragraphs_type.ixm_blocks_cta_icon_item
   module:
+    - field_config_cardinality
     - link
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: nREBl4l0BH0cI-6z3PgAkidDwJteaF0FUtZhpyELtbg
 id: paragraph.ixm_blocks_cta_icon_item.field_link

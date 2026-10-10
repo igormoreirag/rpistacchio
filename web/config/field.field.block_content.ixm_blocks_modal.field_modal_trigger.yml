@@ -5,6 +5,11 @@ dependencies:
   config:
     - block_content.type.ixm_blocks_modal
     - field.storage.block_content.field_modal_trigger
+  module:
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: vfkUD0jotsj6hyFJdRcZEeFblVeFdXMy2mFS9WVqBug
 id: block_content.ixm_blocks_modal.field_modal_trigger

@@ -4,9 +4,19 @@ status: false
 dependencies:
   module:
     - search
-active_version: 69c3ad62145a85d9
+active_version: 67e777891e0d3abf
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: search_form_block
+        label: 'Search form'
+        label_display: '0'
+        provider: search
+        page_id: null
+    fallback_metadata:
+      slot_definitions: null
+  69c3ad62145a85d9:
     settings:
       default_settings:
         id: search_form_block

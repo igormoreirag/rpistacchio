@@ -6,7 +6,11 @@ dependencies:
     - block_content.type.ixm_blocks_modal
     - field.storage.block_content.body
   module:
+    - field_config_cardinality
     - text
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: 9NX83fo3Muv92RwnPbGNTC3Wynd0awS-qIpSSj3Ki6Y
 id: block_content.ixm_blocks_modal.body

@@ -1,0 +1,35 @@
+uuid: d0fc8656-f633-4434-8d6e-e1bbbf9a82f4
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.marker.page_content
+    - canvas.component.sdc.bootstrap.badge
+    - canvas.component.sdc.bootstrap.button
+    - canvas.component.sdc.bootstrap.card
+    - canvas.component.sdc.bootstrap.container
+    - canvas.component.sdc.bootstrap.div
+    - canvas.component.sdc.bootstrap.figure
+    - canvas.component.sdc.bootstrap.modal
+    - canvas.component.sdc.bootstrap.teaser
+    - canvas.component.sdc.bootstrap.toasts
+    - canvas.component.sdc.navigation.message
+    - canvas.component.sdc.navigation.title
+    - canvas.component.sdc.olivero.teaser
+name: Other
+configEntityTypeId: component
+weight: 0
+items:
+  - marker.page_content
+  - sdc.bootstrap.badge
+  - sdc.bootstrap.button
+  - sdc.bootstrap.card
+  - sdc.bootstrap.container
+  - sdc.bootstrap.div
+  - sdc.bootstrap.figure
+  - sdc.bootstrap.modal
+  - sdc.bootstrap.teaser
+  - sdc.bootstrap.toasts
+  - sdc.navigation.message
+  - sdc.navigation.title
+  - sdc.olivero.teaser

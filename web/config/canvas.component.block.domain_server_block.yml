@@ -4,9 +4,18 @@ status: true
 dependencies:
   module:
     - domain
-active_version: 8a16e99433e9a8c1
+active_version: 1c966d4b8fd1e723
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: domain_server_block
+        label: 'Domain server information'
+        label_display: '0'
+        provider: domain
+    fallback_metadata:
+      slot_definitions: null
+  8a16e99433e9a8c1:
     settings:
       default_settings:
         id: domain_server_block

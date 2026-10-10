@@ -6,7 +6,11 @@ dependencies:
     - field.storage.paragraph.field_body
     - paragraphs.paragraphs_type.ixm_blocks_hero_banner
   module:
+    - field_config_cardinality
     - text
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: PnIMeL9trPn15F3L3Vpgb3lTK6RX6M5dXcM78XCV0Pw
 id: paragraph.ixm_blocks_hero_banner.field_body

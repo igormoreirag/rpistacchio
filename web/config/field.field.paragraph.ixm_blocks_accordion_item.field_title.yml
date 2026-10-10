@@ -5,6 +5,11 @@ dependencies:
   config:
     - field.storage.paragraph.field_title
     - paragraphs.paragraphs_type.ixm_blocks_accordion_item
+  module:
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: yYsPGbH1fgw-yka9xh3FlN5LDrElCLutpuI6GX4Fltg
 id: paragraph.ixm_blocks_accordion_item.field_title

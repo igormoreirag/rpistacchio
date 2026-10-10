@@ -6,7 +6,11 @@ dependencies:
     - field.storage.paragraph.field_ping_pong_options
     - paragraphs.paragraphs_type.ixm_blocks_ping_pong_item
   module:
+    - field_config_cardinality
     - options
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: XrKVhaU3SIMJkDo9BRNij35hu_cDJI8Ou7pj6_prRPM
 id: paragraph.ixm_blocks_ping_pong_item.field_ping_pong_options

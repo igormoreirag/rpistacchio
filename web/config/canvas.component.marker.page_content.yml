@@ -1,0 +1,15 @@
+uuid: b261aa32-37f5-4a98-a94a-4531157e474b
+langcode: en
+status: true
+dependencies: {  }
+active_version: 3b12c0b99a6caecc
+versioned_properties:
+  active:
+    settings: {  }
+    fallback_metadata:
+      slot_definitions: null
+label: 'Page content'
+id: marker.page_content
+provider: canvas
+source: marker
+source_local_id: page_content

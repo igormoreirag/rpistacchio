@@ -5,6 +5,11 @@ dependencies:
   config:
     - block_content.type.ixm_blocks_cards
     - field.storage.block_content.field_content_reference
+  module:
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: zhznz-wpmlHmX8x5KMJNcPT21xEaI9SN5RUUXoxbN_8
 id: block_content.ixm_blocks_cards.field_content_reference

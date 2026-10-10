@@ -1,0 +1,71 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Hero CTA
+description: A call to action with a heading, description, background media and a slot for buttons.
+status: stable
+group: Hero
+props:
+  type: object
+  properties:
+    eyebrow_text:
+      type: string
+      title: Eyebrow
+    heading:
+      type: string
+      title: Heading
+      contentMediaType: text/html
+      x-formatting-context: block
+      examples:
+        - <h2>Your heading goes here</h2>
+    text:
+      type: string
+      title: Text
+      contentMediaType: text/html
+      x-formatting-context: block
+      examples:
+        - <p>Lorem ipsum dolor sit amet.</p>
+    background_color:
+      type: string
+      title: Background color
+      enum:
+        - primary
+        - muted
+      meta:enum:
+        primary: Primary
+        muted: Muted
+    media:
+      $ref: json-schema-definitions://canvas.module/image
+      title: Background image
+      type: object
+    background_video:
+      $ref: json-schema-definitions://canvas.module/video
+      title: Background video
+      type: object
+    size:
+      title: Aspect ratio
+      type: string
+      enum:
+        - "4:1"
+        - "3:1"
+        - "2:1"
+        - "16:9"
+        - "3:2"
+        - "4:3"
+        - "1:1"
+        - "3:4"
+        - "2:3"
+      meta:enum:
+        "4:1": "4×1"
+        "3:1": "3×1"
+        "2:1": "2×1"
+        "16:9": "16×9"
+        "3:2": "3×2"
+        "4:3": "4×3"
+        "1:1": Square
+        "3:4": 3x4
+        "2:3": 2x3
+      default: "4:3"
+      examples:
+        - "4:3"
+slots:
+  actions:
+    title: Buttons

@@ -6,7 +6,11 @@ dependencies:
     - block_content.type.ixm_blocks_table
     - field.storage.block_content.body
   module:
+    - field_config_cardinality
     - text
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: hpwtOcSCVKkf9Hp-9z-PB9Z00W6hRSTTTGRlJu4sSc0
 id: block_content.ixm_blocks_table.body
@@ -19,8 +23,8 @@ required: true
 translatable: true
 default_value:
   -
-    summary: ''
     value: "<table class=\"table table-bordered table-hover tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\">\r\n\t<thead>\r\n\t\t<tr>\r\n      <th scope=\"col\">#</th>\r\n      <th scope=\"col\">First</th>\r\n      <th scope=\"col\">Last</th>\r\n      <th scope=\"col\">Handle</th>\r\n    </tr>\r\n\t</thead>\r\n\t<tbody>\r\n\t\t<tr>\r\n      <th scope=\"row\">1</th>\r\n      <td>Mark</td>\r\n      <td>Otto</td>\r\n      <td>@mdo</td>\r\n    </tr>\r\n    <tr>\r\n      <th scope=\"row\">2</th>\r\n      <td>Jacob</td>\r\n      <td>Thornton</td>\r\n      <td>@fat</td>\r\n    </tr>\r\n    <tr>\r\n      <th scope=\"row\">3</th>\r\n      <td colspan=\"2\">Larry the Bird</td>\r\n      <td>@twitter</td>\r\n    </tr>\r\n\t</tbody>\r\n</table>\r\n"
+    summary: ''
     format: full_html
 default_value_callback: ''
 settings:

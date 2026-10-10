@@ -1,0 +1,55 @@
+uuid: 44d7b8f7-d08b-44c3-ad03-84dab2f8a70e
+langcode: en
+status: true
+dependencies:
+  module:
+    - animated_sdc
+active_version: 1974ae9de98f2790
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        question_color:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: '#0d6efd'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        answer_color:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: '#20c997'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        show_avatars:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions:
+        bubbles:
+          title: 'FAQ Bubble Item(s)'
+label: 'FAQ Bubble'
+id: sdc.animated_sdc.faq-bubble
+provider: animated_sdc
+source: sdc
+source_local_id: 'animated_sdc:faq-bubble'

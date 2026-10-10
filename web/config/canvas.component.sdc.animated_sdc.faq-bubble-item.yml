@@ -1,0 +1,42 @@
+uuid: b0f57d70-98ff-4023-ae0a-13a1697f03ee
+langcode: en
+status: true
+dependencies:
+  module:
+    - animated_sdc
+active_version: dd877aec8bf69b02
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        question:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'What is Drupal Canvas?'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        answer:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Canvas is a drag-and-drop page builder for Drupal that lets editors compose pages from components like this one.'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'FAQ Bubble Item'
+id: sdc.animated_sdc.faq-bubble-item
+provider: animated_sdc
+source: sdc
+source_local_id: 'animated_sdc:faq-bubble-item'

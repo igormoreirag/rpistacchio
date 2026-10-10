@@ -4,9 +4,18 @@ status: true
 dependencies:
   module:
     - system
-active_version: a8c238d8945ee74a
+active_version: 212ffd475dd83684
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: system_messages_block
+        label: Messages
+        label_display: '0'
+        provider: system
+    fallback_metadata:
+      slot_definitions: null
+  a8c238d8945ee74a:
     settings:
       default_settings:
         id: system_messages_block

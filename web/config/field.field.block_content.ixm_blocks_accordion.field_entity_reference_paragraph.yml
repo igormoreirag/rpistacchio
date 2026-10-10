@@ -8,6 +8,10 @@ dependencies:
     - paragraphs.paragraphs_type.ixm_blocks_accordion_item
   module:
     - entity_reference_revisions
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: FoXJmnM_Te5iksc50y_BSWaw6lzRq8JEJQLDx9wEt-c
 id: block_content.ixm_blocks_accordion.field_entity_reference_paragraph
@@ -23,11 +27,11 @@ default_value_callback: ''
 settings:
   handler: 'default:paragraph'
   handler_settings:
-    negate: 0
     target_bundles:
       ixm_blocks_accordion_item: ixm_blocks_accordion_item
+    negate: 0
     target_bundles_drag_drop:
       ixm_blocks_accordion_item:
-        enabled: true
         weight: 2
+        enabled: true
 field_type: entity_reference_revisions

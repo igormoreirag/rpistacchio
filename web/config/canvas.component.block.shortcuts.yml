@@ -4,9 +4,18 @@ status: false
 dependencies:
   module:
     - shortcut
-active_version: 5bc2059066c16230
+active_version: 3b7ac0f230e0e909
 versioned_properties:
   active:
+    settings:
+      default_settings:
+        id: shortcuts
+        label: Shortcuts
+        label_display: '0'
+        provider: shortcut
+    fallback_metadata:
+      slot_definitions: null
+  5bc2059066c16230:
     settings:
       default_settings:
         id: shortcuts

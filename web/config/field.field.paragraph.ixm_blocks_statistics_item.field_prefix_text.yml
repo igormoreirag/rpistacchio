@@ -5,6 +5,11 @@ dependencies:
   config:
     - field.storage.paragraph.field_prefix_text
     - paragraphs.paragraphs_type.ixm_blocks_statistics_item
+  module:
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: 2yTyX7GJz1ariVmPJ4Z8O-SFXOp-FQyzQ_jy6_AHhbQ
 id: paragraph.ixm_blocks_statistics_item.field_prefix_text
