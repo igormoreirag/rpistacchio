@@ -1,11 +1,26 @@
+# Composer-managed dependencies (installed via `composer install`).
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+
+# Site-specific / generated files.
+/web/sites/*/files/
+/web/sites/*/private/
+/web/sites/*/settings*.php
+!/web/sites/*/default.settings.php
+/web/sites/*/services*.yml
+!/web/sites/*/default.services.yml
+/web/sites/simpletest/
+
+# Local tooling / environment.
 .ddev/
-vendor/
-web/sites/default/files/
-web/sites/default/settings.php
-web/sites/default/services.yml
 .env
 .idea/
 node_modules/
+
+# Project-specific (not part of the codebase).
 original-html/
 recipes/
-web/modules/contrib/*
