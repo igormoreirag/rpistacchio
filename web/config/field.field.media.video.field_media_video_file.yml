@@ -6,7 +6,11 @@ dependencies:
     - field.storage.media.field_media_video_file
     - media.type.video
   module:
+    - field_config_cardinality
     - file
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: 6kMMjmk2r_csGQ52qI9BUaO8r_oAzNLbxlclaj-JlDQ
 id: media.video.field_media_video_file

@@ -6,7 +6,11 @@ dependencies:
     - field.storage.paragraph.field_body
     - paragraphs.paragraphs_type.ixm_blocks_accordion_item
   module:
+    - field_config_cardinality
     - text
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: XDBsE1fN78f1nKkkTR9SKcJj7AGNnBpwHEwATi5JbzY
 id: paragraph.ixm_blocks_accordion_item.field_body

@@ -8,6 +8,10 @@ dependencies:
     - paragraphs.paragraphs_type.ixm_blocks_carousel_item
   module:
     - entity_reference_revisions
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: AkOUfqHjOdLN4aqIGLPIANY9m0Iq2igJFShFFuS9s9s
 id: block_content.ixm_blocks_carousel.field_entity_reference_paragraph
@@ -23,14 +27,14 @@ default_value_callback: ''
 settings:
   handler: 'default:paragraph'
   handler_settings:
-    negate: 0
     target_bundles:
       ixm_blocks_carousel_item: ixm_blocks_carousel_item
+    negate: 0
     target_bundles_drag_drop:
       ixm_blocks_accordion_item:
         weight: 3
         enabled: false
       ixm_blocks_carousel_item:
-        enabled: true
         weight: 4
+        enabled: true
 field_type: entity_reference_revisions

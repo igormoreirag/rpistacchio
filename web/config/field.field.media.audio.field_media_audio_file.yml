@@ -6,7 +6,11 @@ dependencies:
     - field.storage.media.field_media_audio_file
     - media.type.audio
   module:
+    - field_config_cardinality
     - file
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: UlZPIbHcLyNqGY5bvydCTijGcKDmwn4Fo8oYZT85wlk
 id: media.audio.field_media_audio_file

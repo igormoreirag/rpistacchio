@@ -6,6 +6,11 @@ dependencies:
     - field.storage.paragraph.field_media_element
     - media.type.image
     - paragraphs.paragraphs_type.ixm_blocks_carousel_item
+  module:
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: HUZ42W_ZCyjTPDz7_DfyZFJaUe8DH2iBKUcr41KMwF0
 id: paragraph.ixm_blocks_carousel_item.field_media_element

@@ -5,8 +5,12 @@ dependencies:
   config:
     - field.storage.user.user_picture
   module:
+    - field_config_cardinality
     - image
     - user
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: TE3gYVzd6g0deXqUl8SEu2azHwVG-SdXm3kwbrz0kHw
 id: user.user.user_picture

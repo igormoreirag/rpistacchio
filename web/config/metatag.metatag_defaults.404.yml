@@ -1,0 +1,9 @@
+uuid: bdfb9e8c-7740-4c93-8f45-ab7020300c4f
+langcode: en
+status: true
+dependencies: {  }
+id: '404'
+label: '404 page not found'
+tags:
+  canonical_url: '[site:url]'
+  shortlink: '[site:url]'

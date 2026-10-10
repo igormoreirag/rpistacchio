@@ -6,10 +6,14 @@ dependencies:
     - field.storage.media.field_media_image
     - media.type.image
   module:
+    - field_config_cardinality
     - image
   enforced:
     module:
       - media
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: P7CkVOgjDXiN26Fm2hniNei-XPK3iuZTlcBGqreTbJ0
 id: media.image.field_media_image

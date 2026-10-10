@@ -6,7 +6,11 @@ dependencies:
     - field.storage.paragraph.field_links
     - paragraphs.paragraphs_type.ixm_blocks_card
   module:
+    - field_config_cardinality
     - link
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: YGTg2c1jzdP0ZocF_aTAtGSy9B_3CREQcyLVvIIFgpc
 id: paragraph.ixm_blocks_card.field_links
@@ -20,6 +24,6 @@ translatable: true
 default_value: {  }
 default_value_callback: ''
 settings:
-  link_type: 17
   title: 1
+  link_type: 17
 field_type: link

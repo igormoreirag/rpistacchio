@@ -6,7 +6,11 @@ dependencies:
     - field.storage.node.layout_builder__layout
     - node.type.page
   module:
+    - field_config_cardinality
     - layout_builder
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 id: node.page.layout_builder__layout
 field_name: layout_builder__layout
 entity_type: node

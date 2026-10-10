@@ -16,6 +16,12 @@ entity_type_groups:
       open_graph: open_graph
       facebook: facebook
       google_cse: google_cse
+  canvas_page:
+    canvas_page:
+      basic: basic
+      advanced: advanced
+      open_graph: open_graph
+      metatag_custom_tags: metatag_custom_tags
 separator: ','
 tag_trim_method: beforeValue
 use_maxlength: true

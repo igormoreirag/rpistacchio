@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - canvas.component.marker.page_content
     - canvas.component.sdc.bootstrap.badge
     - canvas.component.sdc.bootstrap.button
     - canvas.component.sdc.bootstrap.card
@@ -19,6 +20,7 @@ name: Other
 configEntityTypeId: component
 weight: 0
 items:
+  - marker.page_content
   - sdc.bootstrap.badge
   - sdc.bootstrap.button
   - sdc.bootstrap.card

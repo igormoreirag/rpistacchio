@@ -1,0 +1,25 @@
+uuid: 1535d253-7694-494a-8699-7c763001dff3
+langcode: en
+status: true
+dependencies: {  }
+id: global
+label: Global
+tags:
+  title: '[current-page:title] | Dentista - Studio Odontoiatrico | Dott.ssa Raffaela Pistacchio – Napoli'
+  description: 'Studio dentistico a Napoli della Dott.ssa Raffaela Pistacchio: igiene, implantologia, ortodonzia, sbiancamento e urgenze odontoiatriche. Prenota una visita.'
+  keywords: 'dentista Napoli, studio dentistico Napoli, odontoiatra Napoli, implantologia Napoli, igiene orale Napoli, sbiancamento dentale Napoli, urgenze odontoiatriche Napoli'
+  canonical_url: '[current-page:url]'
+  robots: 'index, follow'
+  og_site_name: 'Studio Dentistico Dott.ssa Raffaela Pistacchio'
+  og_type: website
+  og_locale: it_IT
+  og_locale_alternative: en_US
+  og_url: '[current-page:url]'
+  og_title: '[current-page:title]'
+  og_description: 'Studio dentistico a Napoli della Dott.ssa Raffaela Pistacchio: igiene, implantologia, ortodonzia, sbiancamento e urgenze odontoiatriche. Prenota una visita.'
+  og_image_url: 'https://www.raffaelapistacchio.it/sites/default/files/2026-07/2026-07-28_23-08.png'
+  og_image_secure_url: 'https://www.raffaelapistacchio.it/sites/default/files/2026-07/2026-07-28_23-08.png'
+  geo_region: IT-NA
+  geo_placename: Napoli
+  geo_position: 40.8511;14.2395
+  icbm: '40.8511, 14.2395'

@@ -6,6 +6,11 @@ dependencies:
     - field.storage.paragraph.field_media_element
     - media.type.image
     - paragraphs.paragraphs_type.ixm_blocks_cta_icon_item
+  module:
+    - field_config_cardinality
+third_party_settings:
+  field_config_cardinality:
+    display_all_field_instances: false
 _core:
   default_config_hash: 1MZVWnljm4CGe-uYqHTtK2tc8psE4XrWp--zjm7hwik
 id: paragraph.ixm_blocks_cta_icon_item.field_media_element
