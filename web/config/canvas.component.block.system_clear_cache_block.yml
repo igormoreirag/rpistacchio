@@ -1,0 +1,22 @@
+uuid: bb203980-732c-4ee4-abb9-0d68f6e434cf
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+active_version: 1100aebfb8d1fbbc
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: system_clear_cache_block
+        label: 'Clear cache'
+        label_display: '0'
+        provider: system
+    fallback_metadata:
+      slot_definitions: null
+label: 'Clear cache'
+id: block.system_clear_cache_block
+provider: system
+source: block
+source_local_id: system_clear_cache_block

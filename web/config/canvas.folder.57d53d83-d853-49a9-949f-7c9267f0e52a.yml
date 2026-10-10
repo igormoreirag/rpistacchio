@@ -1,0 +1,15 @@
+uuid: 57d53d83-d853-49a9-949f-7c9267f0e52a
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.views_block.content_recent-block_1
+    - canvas.component.block.views_block.test-block_1
+    - canvas.component.block.views_block.who_s_online-who_s_online_block
+name: 'Lists (Views)'
+configEntityTypeId: component
+weight: 0
+items:
+  - block.views_block.content_recent-block_1
+  - block.views_block.test-block_1
+  - block.views_block.who_s_online-who_s_online_block

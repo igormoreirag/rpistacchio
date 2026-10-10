@@ -17,6 +17,7 @@
     "require": {
         "composer/installers": "^2.3",
         "cweagans/composer-patches": "^2.0",
+        "drupal/animated_sdc": "^1.0",
         "drupal/bg_image_formatter": "^1.18",
         "drupal/block_library": "^1.0",
         "drupal/bootstrap": "^5.0",

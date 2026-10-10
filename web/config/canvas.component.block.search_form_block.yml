@@ -1,0 +1,23 @@
+uuid: f22b7e85-f242-487c-92a0-f3d367cd8f6d
+langcode: en
+status: false
+dependencies:
+  module:
+    - search
+active_version: 69c3ad62145a85d9
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: search_form_block
+        label: 'Search form'
+        label_display: '0'
+        provider: search
+        page_id: null
+    fallback_metadata:
+      slot_definitions: null
+label: 'Search form'
+id: block.search_form_block
+provider: search
+source: block
+source_local_id: search_form_block

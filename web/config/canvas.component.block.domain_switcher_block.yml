@@ -1,0 +1,22 @@
+uuid: d5aaa4b9-def4-46a6-911d-85ad6918334e
+langcode: en
+status: true
+dependencies:
+  module:
+    - domain
+active_version: 7f4447af7c0ece5a
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: domain_switcher_block
+        label: 'Domain switcher (for admins and testing)'
+        label_display: '0'
+        provider: domain
+    fallback_metadata:
+      slot_definitions: null
+label: 'Domain switcher (for admins and testing)'
+id: block.domain_switcher_block
+provider: domain
+source: block
+source_local_id: domain_switcher_block

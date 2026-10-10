@@ -1,0 +1,22 @@
+uuid: e976047f-a9e1-401c-a1c6-ed28c65699f1
+langcode: en
+status: false
+dependencies:
+  module:
+    - user
+active_version: 08dd0ee1c03bc1fd
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: user_login_block
+        label: 'User login'
+        label_display: '0'
+        provider: user
+    fallback_metadata:
+      slot_definitions: null
+label: 'User login'
+id: block.user_login_block
+provider: user
+source: block
+source_local_id: user_login_block

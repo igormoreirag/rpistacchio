@@ -1,0 +1,22 @@
+uuid: 9d48a2fb-1198-4a02-9e26-cf50b24d659e
+langcode: en
+status: true
+dependencies:
+  module:
+    - domain
+active_version: d57de39b368910ec
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: domain_token_block
+        label: 'Domain token information'
+        label_display: '0'
+        provider: domain
+    fallback_metadata:
+      slot_definitions: null
+label: 'Domain token information'
+id: block.domain_token_block
+provider: domain
+source: block
+source_local_id: domain_token_block

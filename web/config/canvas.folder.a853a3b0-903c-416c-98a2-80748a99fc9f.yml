@@ -1,0 +1,15 @@
+uuid: a853a3b0-903c-416c-98a2-80748a99fc9f
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.domain_server_block
+    - canvas.component.block.domain_switcher_block
+    - canvas.component.block.domain_token_block
+name: Domain
+configEntityTypeId: component
+weight: 0
+items:
+  - block.domain_server_block
+  - block.domain_switcher_block
+  - block.domain_token_block

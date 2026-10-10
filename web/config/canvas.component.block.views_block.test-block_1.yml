@@ -1,0 +1,26 @@
+uuid: 1074197b-227a-43c2-932e-e2c4d176298b
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.test
+  module:
+    - views
+active_version: e777f92a717aac8b
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'views_block:test-block_1'
+        label: Test
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+label: Test
+id: block.views_block.test-block_1
+provider: views
+source: block
+source_local_id: 'views_block:test-block_1'

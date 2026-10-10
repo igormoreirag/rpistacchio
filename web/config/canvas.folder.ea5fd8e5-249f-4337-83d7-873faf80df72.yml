@@ -1,0 +1,11 @@
+uuid: ea5fd8e5-249f-4337-83d7-873faf80df72
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.webform_block
+name: Webform
+configEntityTypeId: component
+weight: 0
+items:
+  - block.webform_block

@@ -1,0 +1,17 @@
+{
+    "_hash": "49c3623b1d1d65322ffa18b0cd250fdbdd937b1d7877512f14c7d500be973449",
+    "patches": {
+        "drupal/symfony_mailer": [
+            {
+                "package": "drupal/symfony_mailer",
+                "description": "CommentLinkBuilderInterface not found",
+                "url": "https://www.drupal.org/files/issues/2026-05-13/symfony_mailer-3589038-mailerpass-class-exists-guard.patch",
+                "sha256": "1cd52a9fea8672fa52de797bf5797c710087ff787c1904542d4d4f3de21c8b68",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,25 @@
+uuid: 209fdd67-e68f-4dbf-8e86-65701641f0d6
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:84c5b90f-554e-4b82-8372-255337cc57d3'
+  module:
+    - block_content
+active_version: 1bc077d6214ce4ff
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'block_content:84c5b90f-554e-4b82-8372-255337cc57d3'
+        label: 'Address - Phone'
+        label_display: '0'
+        provider: block_content
+        view_mode: full
+    fallback_metadata:
+      slot_definitions: null
+label: 'Address - Phone'
+id: block.block_content.84c5b90f-554e-4b82-8372-255337cc57d3
+provider: block_content
+source: block
+source_local_id: 'block_content:84c5b90f-554e-4b82-8372-255337cc57d3'

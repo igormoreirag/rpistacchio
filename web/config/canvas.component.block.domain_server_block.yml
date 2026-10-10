@@ -1,0 +1,22 @@
+uuid: c20c5528-2872-464e-8a43-8cbad0da1645
+langcode: en
+status: true
+dependencies:
+  module:
+    - domain
+active_version: 8a16e99433e9a8c1
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: domain_server_block
+        label: 'Domain server information'
+        label_display: '0'
+        provider: domain
+    fallback_metadata:
+      slot_definitions: null
+label: 'Domain server information'
+id: block.domain_server_block
+provider: domain
+source: block
+source_local_id: domain_server_block

@@ -1,0 +1,20 @@
+uuid: f8bc7a41-5db9-4ff1-ad94-9b235cac5e47
+langcode: en
+status: false
+dependencies: {  }
+active_version: 474d93e6cd156fc9
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: local_actions_block
+        label: 'Primary admin actions'
+        label_display: '0'
+        provider: core
+    fallback_metadata:
+      slot_definitions: null
+label: 'Primary admin actions'
+id: block.local_actions_block
+provider: core
+source: block
+source_local_id: local_actions_block
