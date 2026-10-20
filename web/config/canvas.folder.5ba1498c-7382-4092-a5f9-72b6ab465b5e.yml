@@ -1,0 +1,13 @@
+uuid: 5ba1498c-7382-4092-a5f9-72b6ab465b5e
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.cgs.column
+    - canvas.component.sdc.cgs.section
+name: Layout
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.cgs.column
+  - sdc.cgs.section

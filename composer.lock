@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "41d39dd8c9f831ad1c7e06f63367aa9c",
+    "content-hash": "8a8de6b60836b5dade9b55e798156b4d",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -2058,6 +2058,51 @@
             "homepage": "https://www.drupal.org/project/canvas",
             "support": {
                 "source": "https://git.drupalcode.org/project/canvas"
+            }
+        },
+        {
+            "name": "drupal/cgs",
+            "version": "1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/cgs.git",
+                "reference": "1.1.0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/cgs-1.1.0.zip",
+                "reference": "1.1.0",
+                "shasum": "e5f8719c8328b1c39d45892dc44a2579daeecab8"
+            },
+            "require": {
+                "drupal/canvas": "^1.11.0",
+                "drupal/core": "^11.3"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "1.1.0",
+                    "datestamp": "1792251292",
+                    "security-coverage": {
+                        "status": "not-covered",
+                        "message": "Project has not opted into security advisory coverage!"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "cassioalmeida",
+                    "homepage": "https://www.drupal.org/user/3668620"
+                }
+            ],
+            "description": "Provides standalone Section and Column components for Drupal Canvas, built on native CSS Grid with no framework dependency.",
+            "homepage": "https://www.drupal.org/project/cgs",
+            "support": {
+                "source": "https://git.drupalcode.org/project/cgs"
             }
         },
         {

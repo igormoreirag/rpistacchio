@@ -11,6 +11,7 @@ module:
   bootstrap_styles: 0
   breakpoint: 0
   canvas: 0
+  cgs: 0
   chosen_lib: 0
   ckeditor5: 0
   ckeditor5_paste_filter: 0
@@ -73,6 +74,8 @@ module:
   link: 0
   linkit: 0
   locale: 0
+  mailer_override: 0
+  mailer_policy: 0
   mailer_transport: 0
   material_icons: 0
   media: 0

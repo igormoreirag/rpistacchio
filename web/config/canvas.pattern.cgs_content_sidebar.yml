@@ -1,0 +1,48 @@
+uuid: e3fd9d93-0682-496f-a7e4-3a9c28730a72
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.cgs.column
+    - canvas.component.sdc.cgs.section
+  module:
+    - options
+id: cgs_content_sidebar
+label: 'Content and Sidebar'
+component_tree:
+  '0:c9dc6da8-881d-4f9d-b06f-b053e146f21d':
+    uuid: c9dc6da8-881d-4f9d-b06f-b053e146f21d
+    component_id: sdc.cgs.section
+    component_version: 1519d8d50ae92ff2
+    inputs:
+      type: boxed
+  '0:columns:0:909f5a8f-33ec-4778-ba8d-7138fb6dfff3':
+    parent_uuid: c9dc6da8-881d-4f9d-b06f-b053e146f21d
+    slot: columns
+    uuid: 909f5a8f-33ec-4778-ba8d-7138fb6dfff3
+    component_id: sdc.cgs.column
+    component_version: ede2bf4eb770e442
+    inputs:
+      start_mobile: 1
+      span_mobile: 12
+      start_tablet: 1
+      span_tablet: 12
+      start_desktop: 1
+      span_desktop: 8
+      start_large_desktop: 1
+      span_large_desktop: 8
+  '0:columns:1:32b6136b-71d1-4cc2-9c15-ff4387965789':
+    parent_uuid: c9dc6da8-881d-4f9d-b06f-b053e146f21d
+    slot: columns
+    uuid: 32b6136b-71d1-4cc2-9c15-ff4387965789
+    component_id: sdc.cgs.column
+    component_version: ede2bf4eb770e442
+    inputs:
+      start_mobile: 1
+      span_mobile: 12
+      start_tablet: 1
+      span_tablet: 12
+      start_desktop: 9
+      span_desktop: 4
+      start_large_desktop: 9
+      span_large_desktop: 4

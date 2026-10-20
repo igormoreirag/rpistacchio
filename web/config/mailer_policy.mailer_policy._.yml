@@ -1,0 +1,14 @@
+uuid: 24bfb886-d4ad-40ac-b6ca-a28c0b626240
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: hGo6PUp6_bg_m9CxTnF16v3ScW3qx6EZZytG-n0-KU0
+id: _
+configuration:
+  mailer_url_to_absolute: {  }
+  mailer_inline_css: {  }
+  mailer_wrap_and_convert:
+    plain: false
+  email_theme:
+    theme: _active_fallback
