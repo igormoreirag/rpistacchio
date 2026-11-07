@@ -63,6 +63,7 @@ module:
   jsonapi: 0
   jsonapi_extras: 0
   jsonapi_image_styles: 0
+  klaro: 0
   language: 0
   layout_builder: 0
   layout_builder_blocks: 0
@@ -144,7 +145,6 @@ module:
   paragraphs: 11
   standard: 1000
 theme:
-  olivero: 0
   claro: 0
   gin: 0
   bootstrap: 0
