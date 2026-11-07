@@ -1,0 +1,124 @@
+uuid: eab66837-4801-4852-8e3a-069ad188781a
+langcode: en
+status: true
+dependencies:
+  module:
+    - cgs
+active_version: ede2bf4eb770e442
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        start_mobile:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings:
+            min: 1
+            max: null
+          field_widget: number
+          default_value:
+            -
+              value: 1
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        span_mobile:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings:
+            min: 1
+            max: null
+          field_widget: number
+          default_value:
+            -
+              value: 6
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        start_tablet:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings:
+            min: 1
+            max: null
+          field_widget: number
+          default_value:
+            -
+              value: 1
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        span_tablet:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings:
+            min: 1
+            max: null
+          field_widget: number
+          default_value:
+            -
+              value: 6
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        start_desktop:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings:
+            min: 1
+            max: null
+          field_widget: number
+          default_value:
+            -
+              value: 1
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        span_desktop:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings:
+            min: 1
+            max: null
+          field_widget: number
+          default_value:
+            -
+              value: 6
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        start_large_desktop:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings:
+            min: 1
+            max: null
+          field_widget: number
+          default_value:
+            -
+              value: 1
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        span_large_desktop:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings:
+            min: 1
+            max: null
+          field_widget: number
+          default_value:
+            -
+              value: 6
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions:
+        content:
+          title: Content
+label: Column
+id: sdc.cgs.column
+provider: cgs
+source: sdc
+source_local_id: 'cgs:column'

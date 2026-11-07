@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "41d39dd8c9f831ad1c7e06f63367aa9c",
+    "content-hash": "d0956b340bde417231d12e0b05c212b8",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -2061,6 +2061,51 @@
             }
         },
         {
+            "name": "drupal/cgs",
+            "version": "1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/cgs.git",
+                "reference": "1.1.0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/cgs-1.1.0.zip",
+                "reference": "1.1.0",
+                "shasum": "e5f8719c8328b1c39d45892dc44a2579daeecab8"
+            },
+            "require": {
+                "drupal/canvas": "^1.11.0",
+                "drupal/core": "^11.3"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "1.1.0",
+                    "datestamp": "1792251292",
+                    "security-coverage": {
+                        "status": "not-covered",
+                        "message": "Project has not opted into security advisory coverage!"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "cassioalmeida",
+                    "homepage": "https://www.drupal.org/user/3668620"
+                }
+            ],
+            "description": "Provides standalone Section and Column components for Drupal Canvas, built on native CSS Grid with no framework dependency.",
+            "homepage": "https://www.drupal.org/project/cgs",
+            "support": {
+                "source": "https://git.drupalcode.org/project/cgs"
+            }
+        },
+        {
             "name": "drupal/chosen",
             "version": "5.0.7",
             "source": {
@@ -3249,17 +3294,17 @@
         },
         {
             "name": "drupal/domain",
-            "version": "3.0.1",
+            "version": "3.0.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/domain.git",
-                "reference": "3.0.1"
+                "reference": "3.0.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/domain-3.0.1.zip",
-                "reference": "3.0.1",
-                "shasum": "3b2619d738ed01f0979c0a21a693d00dd0c2295d"
+                "url": "https://ftp.drupal.org/files/projects/domain-3.0.2.zip",
+                "reference": "3.0.2",
+                "shasum": "560696ce81d8f4295bc5b2a8183cb34b7fd4a1fd"
             },
             "require": {
                 "drupal/core": "^10.2 || ^11"
@@ -3271,8 +3316,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.1",
-                    "datestamp": "1778231514",
+                    "version": "3.0.2",
+                    "datestamp": "1792605761",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -4744,6 +4789,102 @@
                 "source": "https://git.drupalcode.org/project/jsonapi_image_styles",
                 "issues": "https://www.drupal.org/project/issues/jsonapi_image_styles"
             }
+        },
+        {
+            "name": "drupal/klaro",
+            "version": "3.1.2",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/klaro.git",
+                "reference": "3.1.2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/klaro-3.1.2.zip",
+                "reference": "3.1.2",
+                "shasum": "a7c65a7c9ffb4ccc232d5e1180b7eab0ab1d6db8"
+            },
+            "require": {
+                "drupal/core": "^10.2 || ^11",
+                "drupal/klaro_js": "~3.1.0",
+                "masterminds/html5": "^2.8"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "3.1.2",
+                    "datestamp": "1791367970",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "jan kellermann",
+                    "homepage": "https://www.drupal.org/user/371731"
+                },
+                {
+                    "name": "jurgenhaas",
+                    "homepage": "https://www.drupal.org/user/168924"
+                },
+                {
+                    "name": "kulmjens",
+                    "homepage": "https://www.drupal.org/user/3595515"
+                },
+                {
+                    "name": "metalbote",
+                    "homepage": "https://www.drupal.org/user/2809357"
+                },
+                {
+                    "name": "sascha_meissner",
+                    "homepage": "https://www.drupal.org/user/3678470"
+                }
+            ],
+            "description": "Implements the Klaro! consent manager utility into Drupal.",
+            "homepage": "https://www.drupal.org/project/klaro",
+            "keywords": [
+                "Drupal"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/klaro",
+                "issues": "https://www.drupal.org/project/issues/klaro"
+            }
+        },
+        {
+            "name": "drupal/klaro_js",
+            "version": "3.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/klaro_js.git",
+                "reference": "ae838c1c20e4cc6f8681a7920cc462f0f1332ad6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fklaro_js/repository/archive.zip?sha=ae838c1c20e4cc6f8681a7920cc462f0f1332ad6",
+                "reference": "ae838c1c20e4cc6f8681a7920cc462f0f1332ad6",
+                "shasum": ""
+            },
+            "type": "drupal-library",
+            "extra": {
+                "installer-name": "klaro",
+                "upstream-version": "v0.7.22"
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "description": "Mirror of the Klaro consent manager javascript library tagged as a Drupal library.",
+            "homepage": "https://github.com/klaro-org/klaro-js/",
+            "support": {
+                "source": "https://git.drupalcode.org/project/klaro_js/-/tree/3.1.0"
+            },
+            "time": "2026-04-10T18:49:54+00:00"
         },
         {
             "name": "drupal/layout_builder_blocks",
