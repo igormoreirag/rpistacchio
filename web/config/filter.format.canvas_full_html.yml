@@ -1,0 +1,45 @@
+uuid: 288809ce-0d33-4785-992d-ac53c0a140ef
+langcode: en
+status: true
+dependencies:
+  module:
+    - ckeditor_insert_blocks
+    - obfuscate_email
+  enforced:
+    module:
+      - canvas_full_html
+_core:
+  default_config_hash: NznzlyeNd9LlopdqUHSmY42ufpSYuQdFuRRyIijppek
+name: 'Canvas Full HTML'
+format: canvas_full_html
+weight: 1
+filters:
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: false
+    weight: -10
+    settings:
+      allowed_html: ''
+      filter_html_help: true
+      filter_html_nofollow: false
+  filter_htmlcorrector:
+    id: filter_htmlcorrector
+    provider: filter
+    status: true
+    weight: 10
+    settings: {  }
+  insert_block:
+    id: insert_block
+    provider: ckeditor_insert_blocks
+    status: true
+    weight: 0
+    settings: {  }
+  obfuscate_email:
+    id: obfuscate_email
+    provider: obfuscate_email
+    status: false
+    weight: 0
+    settings:
+      click: false
+      click_label: 'Click here to show mail address'

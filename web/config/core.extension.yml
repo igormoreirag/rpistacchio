@@ -11,6 +11,7 @@ module:
   bootstrap_styles: 0
   breakpoint: 0
   canvas: 0
+  canvas_full_html: 0
   cgs: 0
   chosen_lib: 0
   ckeditor5: 0
@@ -18,6 +19,7 @@ module:
   ckeditor5_plugin_pack: 0
   ckeditor_bs_grid: 0
   ckeditor_html_embed: 0
+  ckeditor_insert_blocks: 0
   ckeditor_link_styles: 0
   ckeditor_media_resize: 0
   config: 0
@@ -45,6 +47,7 @@ module:
   flexible_permissions: 0
   gin_toolbar: 0
   google_tag: 0
+  googlereviews: 0
   group: 0
   gsap: 0
   history: 0

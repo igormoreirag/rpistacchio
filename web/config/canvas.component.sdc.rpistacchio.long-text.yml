@@ -1,0 +1,39 @@
+uuid: 4f4fd650-3119-4897-bfd8-b81210f4b696
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.canvas_full_html
+  module:
+    - text
+  theme:
+    - rpistacchio
+active_version: 1aa1a431c90b749c
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        full_text:
+          required: true
+          field_type: text_long
+          field_storage_settings: {  }
+          field_instance_settings:
+            allowed_formats:
+              - canvas_full_html
+          field_widget: text_textarea
+          default_value:
+            -
+              value: '<p>Write your long text here.</p>'
+              format: canvas_full_html
+          expression: ℹ︎text_long␟processed
+          derived_schema_metadata:
+            string_shape:
+              contentMediaType: text/html
+              x-formatting-context: block
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Long text'
+id: sdc.rpistacchio.long-text
+provider: rpistacchio
+source: sdc
+source_local_id: 'rpistacchio:long-text'

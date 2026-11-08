@@ -1,0 +1,79 @@
+// Hero Slide Component
+// ====================
+//
+// Slide-level presentation for the Hero Slider block. The block chrome
+// (navigation, controls, height presets) is owned by the
+// hero-slider-container component.
+
+@import "global";
+
+// Slide item.
+.hero-slider__item {
+  position: relative;
+  inline-size: 100%;
+}
+
+// Media fit/position helpers.
+.hero-slider__img-pos-center {
+  object-position: center;
+}
+
+.hero-slider__img-fit-cover {
+  object-fit: cover;
+}
+
+// Video media (Canvas video shape).
+.hero-slider__video {
+  object-fit: cover;
+}
+
+// Keep the content layer above the media and overlay layers.
+.hero-slider__content-wrap {
+  z-index: 2;
+}
+
+// Caption color on layouts without media.
+[data-hero-layout='none'] .hero-slider__caption {
+  color: var(--beo-body-color, var(--bs-body-color, #212529));
+}
+
+// Gradient overlay used by overlay slides.
+.hero-slider__overlay-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgb(0 0 0 / 75%) 0%,
+    rgb(0 0 0 / 45%) 42%,
+    rgb(0 0 0 / 0%) 75%
+  );
+  pointer-events: none;
+}
+
+// Responsive: let slides grow with their content on small screens.
+@include media-breakpoint-down(lg) {
+  .hero-slider__item {
+    min-height: auto;
+    height: auto;
+  }
+
+  .hero-slider__item > .h-100,
+  .hero-slider__item .container.h-100,
+  .hero-slider__item .row.h-100,
+  .hero-slider__img {
+    height: auto;
+  }
+
+  [data-hero-active-layout='start'] .hero-slider__item .container,
+  [data-hero-active-layout='end'] .hero-slider__item .container {
+    padding-block: 2rem;
+  }
+}
+
+// Mobile only: give images and videos the same fixed height.
+@include media-breakpoint-down(md) {
+  .hero-slider__item .hero-slider__img,
+  .hero-slider__item .hero-slider__video {
+    height: 50vw !important;
+  }
+}

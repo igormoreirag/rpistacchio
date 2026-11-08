@@ -7,6 +7,7 @@ global-styling:
       css/main.css: { weight: -10 }
       css/noscript.css: { weight: -5, attributes: { media: all } }
       css/style.css: { weight: -1 }
+      css/googlereviews.css: { weight: 0 }
   js:
     https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js: { type: external, minified: true, attributes: { crossorigin: anonymous } }
     js/browser.min.js: { weight: -20 }
@@ -30,6 +31,12 @@ custom-animations:
     - gsap/gsap
     - gsap/splittext
     - gsap/scrolltrigger
+
+google-reviews:
+  version: VERSION
+  css:
+    component:
+      css/googlereviews.css: {}
 
 drupal.dialog:
   css:

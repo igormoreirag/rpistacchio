@@ -1,0 +1,58 @@
+{#
+/**
+ * @file
+ * Twig macros for the rpistacchio theme.
+ */
+#}
+
+{#
+/**
+ * Renders a Font Awesome icon.
+ *
+ * @param string $name
+ *   The icon name, with or without the "fa-" prefix (e.g. "credit-card").
+ * @param int $width
+ *   Reserved for API compatibility; Font Awesome icons are font based.
+ * @param int $height
+ *   Reserved for API compatibility; Font Awesome icons are font based.
+ */
+#}
+{% macro getIcon(name, width = null, height = null) %}
+  {% if name %}
+    {% set icon = name|trim|replace({'fa-': ''}) %}
+    <i class="fas fa-{{ icon }}" aria-hidden="true"></i>
+  {% endif %}
+{% endmacro %}
+
+{#
+/**
+ * Renders a five-star Google rating row.
+ *
+ * @param string|float $rating
+ *   The rating value (e.g. 4 or 4.5).
+ * @param float|null $percentage
+ *   Optional fill percentage. When omitted it is calculated from the rating.
+ */
+#}
+{% macro googleReviewsStars(rating, percentage = null) %}
+  {% import _self as macros %}
+  {% set rating = rating|default(0) %}
+  {% if percentage is null %}
+    {% set percentage = (rating / 5) * 100 %}
+  {% endif %}
+  <span class="google-reviews__stars" role="img" aria-label="{{ rating }} {{ 'su 5 stelle'|t }}">
+    <span class="google-reviews__stars-bg">{{ macros.googleReviewsStarRow() }}</span>
+    <span class="google-reviews__stars-fg" style="width: {{ percentage|round(2) }}%">{{ macros.googleReviewsStarRow() }}</span>
+  </span>
+{% endmacro %}
+
+{#
+/**
+ * Renders five star icons.
+ */
+#}
+{% macro googleReviewsStarRow() %}
+  {%- for i in 1..5 -%}
+    <svg class="google-reviews__star" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"/></svg>
+  {%- endfor -%}
+{% endmacro %}

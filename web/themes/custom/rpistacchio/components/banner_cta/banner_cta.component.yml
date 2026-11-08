@@ -1,0 +1,86 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+
+name: Banner CTA
+description: A hero-style banner with text, benefits, two calls to action, an image and a Google rating.
+status: stable
+group: Hero
+
+props:
+  type: object
+  properties:
+    top_title:
+      type: string
+      title: Top title
+      description: Small label displayed above the title.
+      examples:
+        - 'Dentista a Napoli'
+
+    title:
+      type: string
+      title: Title
+      examples:
+        - 'Il tuo sorriso in mani attente'
+
+    long_text:
+      type: string
+      title: Long text
+      description: Rich text content for the banner.
+      contentMediaType: text/html
+      x-formatting-context: block
+      examples:
+        - '<p>Nello studio della Dott.ssa Raffaela Pistacchio, nel centro di Napoli, ogni visita è pensata per farti sentire a tuo agio.</p>'
+
+    benefits:
+      type: array
+      title: Benefits
+      description: List of benefit items. Add as many as needed.
+      items:
+        type: string
+      examples:
+        - - 'Spiegazioni chiare a ogni passaggio'
+          - 'Attenzione e tempo per ogni paziente'
+          - 'Studio in Corso Vittorio Emanuele, 481'
+
+    image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Image
+      examples:
+        - src: /sites/default/files/banner-cta.jpg
+          alt: 'La Dott.ssa Raffaela Pistacchio nel suo studio dentistico a Napoli'
+          width: 900
+          height: 1000
+
+    button_text:
+      type: string
+      title: Button text
+      examples:
+        - 'Prenota una visita'
+
+    button_url:
+      type: string
+      title: Button URL
+      examples:
+        - '/contatti'
+
+    link_text:
+      type: string
+      title: Link text
+      examples:
+        - 'Scopri lo studio'
+
+    link_url:
+      type: string
+      title: Link URL
+      examples:
+        - '/studio'
+
+    rating:
+      type: integer
+      title: Google rating
+      description: Rating from 1 to 5 stars.
+      minimum: 1
+      maximum: 5
+      default: 5
+      examples:
+        - 5

@@ -1,0 +1,27 @@
+--- a/cgs.info.yml
++++ b/cgs.info.yml
+@@ -6,6 +6,7 @@
+ php: 8.3
+ dependencies:
+   - canvas:canvas (>=1.11.0)
++  - twig_tweak
+ 
+ # Information added by Drupal.org packaging script on 2026-10-17
+ version: '1.1.0'
+--- a/components/section/section.twig
++++ b/components/section/section.twig
+@@ -49,9 +49,13 @@
+ #}
+ <{{ tag }}{{ attributes }} style="{{ styles|join('; ') }}{% if caller_style %}; {{ caller_style|raw }}{% endif %}">
+   {% if has_background_image %}
++    {% set background_src = background_media.src|split('?')|first %}
++    {% if background_src starts with '/sites/default/files/' %}
++      {% set background_src = background_src|replace({'/sites/default/files/': ''})|image_style('light') %}
++    {% endif %}
+     <div class="cgs-section__background"{% if background_media.alt is empty %} aria-hidden="true"{% endif %}>
+       {% include 'canvas:image' ignore missing with {
+-        src: background_media.src,
++        src: background_src,
+         alt: background_media.alt,
+         class: 'cgs-section__image',
+         width: background_media.width,

@@ -1,0 +1,11 @@
+--- a/src/GetGoogleData.php
++++ b/src/GetGoogleData.php
+@@ -185,7 +185,7 @@
+                 'profile_photo_url' => $review['authorAttribution']['photoUri'],
+                 'rating' => $review['rating'],
+                 'relative_time_description' => $review['relativePublishTimeDescription'],
+-                'text' => $review['text']['text'],
++                'text' => $review['originalText']['text'] ?? $review['text']['text'],
+               ];
+             }
+             $result['reviews'] = $this->filterReviews($result['reviews'], $minimum_rating, $filtered_words);

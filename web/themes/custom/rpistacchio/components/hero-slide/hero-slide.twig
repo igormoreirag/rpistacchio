@@ -1,0 +1,345 @@
+{#
+/**
+ * @file
+ * Rpistacchio Hero Slide component.
+ *
+ * A single slide intended to be placed inside the "Hero Slider Container"
+ * component. Add unlimited slides to the container slot and reorder them.
+ *
+ * Bootstrap 5 based: uses the standard carousel-item markup and Bootstrap
+ * utility classes only. No theme- or module-specific dependencies.
+ *
+ * Container context variables (optional, defaults provided):
+ * - hero_slider_media_position: default media position (overlay).
+ * - hero_slider_container_type: content width (container|container-fluid|none).
+ */
+#}
+
+{% macro media_src(media) %}
+  {% if media is iterable %}
+    {% if media.src is defined and media.src %}
+      {{ media.src }}
+    {% elseif media.url is defined and media.url %}
+      {{ media.url }}
+    {% elseif media.uri is defined and media.uri %}
+      {{ media.uri }}
+    {% endif %}
+  {% endif %}
+{% endmacro %}
+
+{% set enabled = enabled ?? true %}
+{% set active = active ?? false %}
+
+{% if enabled %}
+  {% set title_tag = title_tag|default('h2') %}
+  {% set title_size = title_size|default('display-5') %}
+  {% set content_max_width = content_max_width|default('normal') %}
+  {% set vertical_alignment = vertical_alignment|default('center') %}
+  {% set text_align = text_align|default('text-start') %}
+  {% set split_gap = split_gap|default('md') %}
+  {% set overlay_bg = overlay_bg|default('bg-dark') %}
+  {% set overlay_opacity = overlay_opacity|default('opacity-50') %}
+  {% set button_variant = button_variant|default('btn-primary') %}
+
+  {# Resolve media position from per-slide override or container default. #}
+  {% set media_position_from_container = hero_slider_media_position|default('overlay') %}
+  {% set resolved_media_position = media_position_from_container|trim|lower %}
+  {% if media_position is defined and media_position and media_position != 'inherit' %}
+    {% set resolved_media_position = media_position|trim|lower %}
+  {% endif %}
+  {% if resolved_media_position in ['no_media', 'no-media', 'nomedia'] %}
+    {% set resolved_media_position = 'none' %}
+  {% endif %}
+
+  {% set bg_color = background_color|default(resolved_media_position == 'overlay' ? 'bg-transparent' : 'bg-white') %}
+  {% set gap = split_gap %}
+  {% set container_type = hero_slider_container_type|default('none') %}
+  {% set pad_x = 'px-0' %}
+  {% set pad_y = 'py-0' %}
+  {% if resolved_media_position == 'overlay' %}
+    {% set pad_y = 'pt-4 pt-lg-0 pb-4 pb-lg-0' %}
+  {% elseif resolved_media_position == 'none' %}
+    {% set pad_y = 'py-4' %}
+  {% endif %}
+  {% if resolved_media_position == 'start' and pad_x == 'px-0' %}
+    {% set pad_x = 'px-0 px-lg-4' %}
+  {% endif %}
+  {% if resolved_media_position != 'overlay' and pad_y == 'py-0' %}
+    {% set pad_y = 'py-3 py-lg-5' %}
+  {% endif %}
+
+  {% set object_pos = 'center' %}
+  {% set img_fit = 'cover' %}
+  {% set horizontal_align = 'start' %}
+  {% set vertical_align = vertical_alignment %}
+  {% set text_align_resolved = text_align %}
+  {% set text_color_resolved = text_color|default(resolved_media_position == 'overlay' ? 'text-white' : 'text-dark') %}
+  {% set max_width = content_max_width %}
+
+  {% set title_final = (title is defined ? title : '')|trim %}
+  {% set button_text_final = (button_text is defined ? button_text : '')|trim %}
+  {% set button_url_final = (button_url is defined ? button_url : '')|trim %}
+
+  {% set justify_map = {
+    start: 'justify-content-start',
+    center: 'justify-content-center',
+    end: 'justify-content-end',
+  } %}
+  {% set align_map = {
+    start: 'align-items-start',
+    center: 'align-items-center',
+    end: 'align-items-end',
+  } %}
+  {% set width_map = {
+    narrow: 'col-lg-5',
+    normal: 'col-lg-6',
+    wide: 'col-lg-7',
+  } %}
+  {% set gap_map = {
+    none: 'g-0',
+    sm: 'g-2',
+    md: 'g-3',
+    lg: 'g-4',
+  } %}
+
+  {% set content_wrap_class = resolved_media_position == 'none' ? 'position-relative w-100 h-100' : 'position-absolute top-0 start-0 w-100 h-100' %}
+
+  {% set content_container_class = '' %}
+  {% if resolved_media_position == 'overlay' or resolved_media_position == 'none' %}
+    {% if container_type == 'container-fluid' %}
+      {% set content_container_class = 'container-fluid' %}
+    {% else %}
+      {% set content_container_class = 'container' %}
+    {% endif %}
+  {% endif %}
+
+  {% set overlay_classes = [] %}
+  {% if resolved_media_position == 'overlay' and overlay_bg != 'none' %}
+    {% set overlay_classes = [overlay_bg, overlay_opacity] %}
+  {% endif %}
+
+  {% set src_final = _self.media_src(media)|trim %}
+  {% if resolved_media_position == 'none' %}
+    {% set src_final = '' %}
+  {% endif %}
+
+  {# Optional video (Canvas video shape: src + optional poster). Takes
+   # precedence over the image when provided. #}
+  {% set video_src_final = (video is defined and video.src is defined) ? video.src|trim : '' %}
+  {% if resolved_media_position == 'none' %}
+    {% set video_src_final = '' %}
+  {% endif %}
+  {% set video_poster_final = (video is defined and video.poster is defined) ? video.poster|trim : '' %}
+
+  {% set has_image = src_final != '' %}
+  {% set has_video = video_src_final != '' %}
+  {% set has_media = has_image or has_video %}
+  {% set alt_final = (media.alt is defined and media.alt) ? media.alt : (title_final ? title_final : 'Slide image') %}
+  {% set has_cta = button_text_final and button_url_final %}
+
+  {% set attributes = attributes.addClass('carousel-item') %}
+  {% if active %}
+    {% set attributes = attributes.addClass('active') %}
+  {% endif %}
+  {% set attributes = attributes
+    .setAttribute('data-hero-slide', true)
+    .setAttribute('data-hero-layout', resolved_media_position) %}
+
+  {% set slide_item_attributes = create_attribute({
+    class: ['hero-slider__item', 'position-relative', 'w-100'],
+  }) %}
+  {% if resolved_media_position != 'overlay' and bg_color %}
+    {% set slide_item_attributes = slide_item_attributes.addClass(bg_color) %}
+  {% endif %}
+
+  {% set image_classes = [
+    'd-block',
+    'hero-slider__img',
+    'hero-slider__img-fit-' ~ img_fit,
+    'hero-slider__img-pos-' ~ object_pos,
+    'h-100',
+    'w-100',
+  ] %}
+
+  {% set video_classes = [
+    'd-block',
+    'hero-slider__video',
+    'hero-slider__img-fit-' ~ img_fit,
+    'h-100',
+    'w-100',
+  ] %}
+
+  {# Shared media markup: video takes precedence over the image. #}
+  {% set media_markup %}
+    {% if has_video %}
+      <video class="{{ video_classes|join(' ') }}"{% if video_poster_final %} poster="{{ video_poster_final }}"{% endif %} autoplay muted loop playsinline>
+        <source src="{{ video_src_final }}" type="video/mp4">
+      </video>
+    {% elseif has_image %}
+      <img class="{{ image_classes|join(' ') }}" src="{{ src_final }}" alt="{{ alt_final }}" loading="lazy" decoding="async">
+    {% endif %}
+  {% endset %}
+
+  {% set overlay_gradient_attributes = create_attribute({
+    class: ['hero-slider__overlay-gradient'],
+    'aria-hidden': 'true',
+  }) %}
+
+  {% set overlay_layer_attributes = create_attribute({
+    class: ['position-absolute', 'top-0', 'start-0', 'w-100', 'h-100'],
+    'aria-hidden': 'true',
+  }) %}
+  {% if overlay_classes %}
+    {% set overlay_layer_attributes = overlay_layer_attributes.addClass(overlay_classes) %}
+  {% endif %}
+
+  {% set fallback_overlay_attributes = create_attribute({
+    class: ['position-absolute', 'top-0', 'start-0', 'w-100', 'h-100', 'bg-black'],
+    'aria-hidden': 'true',
+  }) %}
+
+  {% set split_fallback_attributes = create_attribute({
+    class: ['w-100', 'h-100', 'bg-black'],
+    'aria-hidden': 'true',
+  }) %}
+
+  {% set content_wrap_attributes = create_attribute({
+    class: [content_wrap_class, 'd-flex', justify_map[horizontal_align], align_map[vertical_align], 'hero-slider__content-wrap'],
+  }) %}
+
+  {% set content_inner_attributes = create_attribute({
+    class: ['w-100', pad_y],
+  }) %}
+
+  {% set caption_attributes = create_attribute({
+    class: ['hero-slider__caption', text_align_resolved, text_color_resolved],
+  }) %}
+
+  {% set title_attributes = create_attribute({
+    class: ['hero-slider__title', title_size, 'mb-3'],
+  }) %}
+
+  {% set text_attributes = create_attribute({
+    class: ['hero-slider__text', 'mb-4', 'fs-6'],
+  }) %}
+
+  {% set cta_wrap_attributes = create_attribute({
+    class: ['mt-3'],
+  }) %}
+
+  {% set split_row_attributes = create_attribute({
+    class: ['row', 'h-100', 'align-items-stretch', gap_map[gap]],
+  }) %}
+
+  {% set media_frame_attributes = create_attribute({
+    class: ['h-100', 'w-100', 'position-relative'],
+  }) %}
+
+  {% set split_text_wrap_attributes = create_attribute({
+    class: ['w-100', 'd-flex', justify_map[horizontal_align], align_map[vertical_align]],
+  }) %}
+
+  {% set content_col_classes = ['col-12', width_map[max_width]] %}
+  {% set split_text_col_classes = ['col-12', pad_x] %}
+  {% set img_col_classes = ['col-12', 'col-lg-6'] %}
+  {% set text_col_classes = ['col-12', 'col-lg-6', 'd-flex'] %}
+
+  {% set content_container_attributes = content_container_class != '' ? create_attribute({class: [content_container_class]}) : create_attribute() %}
+  {% set inner_row_attributes = create_attribute({class: ['row', 'g-0']}) %}
+  {% set overlay_content_col_attributes = create_attribute({class: content_col_classes}) %}
+  {% set split_content_col_attributes = create_attribute({class: split_text_col_classes}) %}
+  {% set split_wrap_attributes = create_attribute({class: ['h-100']}) %}
+  {% set split_container_attributes = create_attribute({class: ['container', 'h-100']}) %}
+  {% set img_col_attributes = create_attribute({class: img_col_classes}) %}
+  {% set text_col_attributes = create_attribute({class: text_col_classes}) %}
+
+  {% set caption_markup %}
+    <div{{ caption_attributes }}>
+      {% if title_final %}
+        <{{ title_tag }}{{ title_attributes }}>{{ title_final }}</{{ title_tag }}>
+      {% endif %}
+      {% if content %}
+        <div{{ text_attributes }}>{{ content|raw }}</div>
+      {% endif %}
+      {% if has_cta %}
+        <div{{ cta_wrap_attributes }}>
+          <a href="{{ button_url_final }}" class="btn {{ button_variant }}">{{ button_text_final }}</a>
+        </div>
+      {% endif %}
+    </div>
+  {% endset %}
+
+  {% set overlay_content_markup %}
+    <div{{ content_wrap_attributes }}>
+      <div{{ content_inner_attributes }}>
+        <div{{ content_container_attributes }}>
+          <div{{ inner_row_attributes }}>
+            <div{{ overlay_content_col_attributes }}>
+              {{ caption_markup }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  {% endset %}
+
+  {% set split_text_markup %}
+    <div{{ split_text_wrap_attributes }}>
+      <div{{ content_inner_attributes }}>
+        <div{{ content_container_attributes }}>
+          <div{{ inner_row_attributes }}>
+            <div{{ split_content_col_attributes }}>
+              {{ caption_markup }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  {% endset %}
+
+  {% set split_media_markup %}
+    <div{{ media_frame_attributes }}>
+      {% if has_media %}
+        {{ media_markup }}
+      {% else %}
+        <div{{ split_fallback_attributes }}></div>
+      {% endif %}
+    </div>
+  {% endset %}
+
+  <div{{ attributes }}>
+    <div{{ slide_item_attributes }}>
+      {% if resolved_media_position == 'overlay' or resolved_media_position == 'none' %}
+        {% if has_media %}
+          {{ media_markup }}
+        {% elseif resolved_media_position != 'none' %}
+          <div{{ fallback_overlay_attributes }}></div>
+        {% endif %}
+
+        {% if resolved_media_position != 'none' %}
+          <div{{ overlay_gradient_attributes }}></div>
+        {% endif %}
+
+        {% if overlay_classes %}
+          <div{{ overlay_layer_attributes }}></div>
+        {% endif %}
+
+        {{ overlay_content_markup }}
+      {% else %}
+        <div{{ split_wrap_attributes }}>
+          <div{{ split_container_attributes }}>
+            <div{{ split_row_attributes }}>
+              {% if resolved_media_position == 'start' %}
+                <div{{ img_col_attributes }}>{{ split_media_markup }}</div>
+                <div{{ text_col_attributes }}>{{ split_text_markup }}</div>
+              {% else %}
+                <div{{ text_col_attributes }}>{{ split_text_markup }}</div>
+                <div{{ img_col_attributes }}>{{ split_media_markup }}</div>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+{% endif %}

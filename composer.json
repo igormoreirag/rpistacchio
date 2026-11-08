@@ -22,6 +22,7 @@
         "drupal/block_library": "^1.0",
         "drupal/bootstrap": "^5.0",
         "drupal/bootstrap_layout_builder": "^2.2",
+        "drupal/canvas_full_html": "^1.0",
         "drupal/cgs": "^1.1",
         "drupal/chosen": "^5.0",
         "drupal/ckeditor5_paste_filter": "^1.1",
@@ -29,12 +30,13 @@
         "drupal/ckeditor_bs_grid": "^2.1",
         "drupal/ckeditor_html_embed": "^2.0",
         "drupal/ckeditor_iframe": "^3.1",
+        "drupal/ckeditor_insert_blocks": "^1.0",
         "drupal/ckeditor_link_styles": "^1.1",
         "drupal/ckeditor_media_resize": "^1.1",
-        "drupal/core-composer-scaffold": "11.4.10",
-        "drupal/core-project-message": "11.4.10",
+        "drupal/core-composer-scaffold": "11.4.12",
+        "drupal/core-project-message": "11.4.12",
         "drupal/core-recipe-unpack": "^11.3",
-        "drupal/core-recommended": "11.4.10",
+        "drupal/core-recommended": "11.4.12",
         "drupal/cva": "^1.0",
         "drupal/devel": "^5.5",
         "drupal/domain": "^3.0",
@@ -47,6 +49,7 @@
         "drupal/gin": "^5.0",
         "drupal/gin_toolbar": "^3.0",
         "drupal/google_tag": "^2.0",
+        "drupal/googlereviews": "^1.1",
         "drupal/group": "^3.3",
         "drupal/gsap": "^1.0",
         "drupal/honeypot": "^2.2",
@@ -131,6 +134,18 @@
 	"patches": {
 		"drupal/symfony_mailer": {
 			"CommentLinkBuilderInterface not found": "https://www.drupal.org/files/issues/2026-05-13/symfony_mailer-3589038-mailerpass-class-exists-guard.patch"
+		},
+		"drupal/ckeditor_insert_blocks": {
+			"Insert block filter never processes blocks (#3626871)": "patches/ckeditor_insert_blocks-live-render.patch"
+		},
+		"drupal/cgs": {
+			"Use the light image style for section background images": "patches/cgs-section-light-image-style.patch"
+		},
+		"drupal/animated_sdc": {
+			"Use Canvas native color props for FAQ Bubble": "patches/animated_sdc-faq-bubble-canvas-color.patch"
+		},
+		"drupal/googlereviews": {
+			"Use original review text instead of translated text": "patches/googlereviews-original-review-text.patch"
 		}
 	},
         "installer-paths": {

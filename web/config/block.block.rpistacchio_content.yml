@@ -11,7 +11,7 @@ _core:
 id: rpistacchio_content
 theme: rpistacchio
 region: content
-weight: -3
+weight: -2
 provider: null
 plugin: system_main_block
 settings:

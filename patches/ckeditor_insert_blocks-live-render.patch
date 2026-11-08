@@ -1,0 +1,207 @@
+--- a/src/Plugin/Filter/InsertBlockFilter.php
++++ b/src/Plugin/Filter/InsertBlockFilter.php
+@@ -2,7 +2,10 @@
+ 
+ namespace Drupal\ckeditor_insert_blocks\Plugin\Filter;
+ 
++use Drupal\Component\Render\MarkupInterface;
++use Drupal\Component\Utility\Html;
+ use Drupal\Core\Block\BlockManagerInterface;
++use Drupal\Core\Cache\CacheableMetadata;
+ use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
+ use Drupal\Core\Render\RendererInterface;
+ use Drupal\Core\Session\AccountProxyInterface;
+@@ -12,7 +15,6 @@
+ use Drupal\filter\Plugin\FilterBase;
+ use Drupal\filter\Plugin\FilterInterface;
+ use Symfony\Component\DependencyInjection\ContainerInterface;
+-use Symfony\Component\DomCrawler\Crawler;
+ 
+ /**
+  * Insert block filter.
+@@ -55,72 +57,60 @@
+ 
+   /**
+    * {@inheritdoc}
++   *
++   * Replaces the content of every <div class="insert-block" data-block-id>
++   * by the freshly rendered block, so that inserted blocks follow their
++   * source (block content, views…) instead of showing the copy saved by
++   * CKEditor at insertion time. Uses core's DOM helpers, so neither
++   * symfony/dom-crawler nor XML-safe block markup is required, and bubbles
++   * the blocks' cacheability metadata and attachments.
+    */
+   public function process($text, $langcode): FilterProcessResult {
+-    $response = new FilterProcessResult();
+-    if (!class_exists('Crawler')) {
+-      $render = [
+-        '#type' => 'inline_template',
+-        '#template' => $text,
+-      ];
+-      $text = $this->renderer->renderInIsolation($render);
+-      return $response->setProcessedText($text);
+-    }
+-    // Initialize the Crawler with the provided text.
+-    $crawler = new Crawler($text);
+-    $lib = [];
+-
+-    // Use XPath to find div elements with class "insert-block & data-block-id".
+-    $xPath = '//div[contains(@class, "insert-block") and @data-block-id]';
+-    $crawler->filterXpath($xPath)->each(function (Crawler $node) use (&$lib) {
+-      // Get the block ID.
+-      $blockId = $node->attr('data-block-id');
+-
+-      if (!empty($blockId)) {
+-        // Render the block content.
+-        $blockContent = $this->renderBlock($this->currentUser, $blockId);
+-
+-        // Get the DOM node and check if it exists.
+-        $domNode = $node->getNode(0);
+-        if ($domNode) {
+-          // Replace the content safely.
+-          while ($domNode->hasChildNodes()) {
+-            $domNode->removeChild($domNode->firstChild);
+-          }
++    $result = new FilterProcessResult($text);
++    if (stripos($text, 'data-block-id') === FALSE) {
++      return $result;
++    }
+ 
+-          // Create a new DOM fragment.
+-          $fragment = $domNode->ownerDocument->createDocumentFragment();
+-          $fragment->appendXML($blockContent);
+-          $domNode->appendChild($fragment);
++    $dom = Html::load($text);
++    $xpath = new \DOMXPath($dom);
++    $query = '//div[contains(concat(" ", normalize-space(@class), " "), " insert-block ") and @data-block-id]';
++    $libraries = [];
++
++    foreach (iterator_to_array($xpath->query($query)) as $node) {
++      $blockId = trim($node->getAttribute('data-block-id'));
++      if ($blockId !== '') {
++        $content = $this->renderBlock($this->currentUser, $blockId, $result);
++        while ($node->firstChild) {
++          $node->removeChild($node->firstChild);
++        }
++        if (is_string($content) || $content instanceof MarkupInterface) {
++          $fragment = Html::load((string) $content);
++          $body = $fragment->getElementsByTagName('body')->item(0);
++          if ($body) {
++            foreach (iterator_to_array($body->childNodes) as $child) {
++              $node->appendChild($dom->importNode($child, TRUE));
++            }
++          }
+         }
+       }
+ 
+-      // Process libraries if data-library attribute exists.
+-      $libraries = $node->attr('data-library');
+-      if (!empty($libraries)) {
+-        foreach (explode(',', $libraries) as $library) {
+-          $lib[] = trim($library);
++      // Libraries requested on the element (data-library or data-libraries).
++      foreach (['data-library', 'data-libraries'] as $attribute) {
++        $value = $node->getAttribute($attribute);
++        if ($value !== '') {
++          foreach (explode(',', $value) as $library) {
++            if (trim($library) !== '') {
++              $libraries[] = trim($library);
++            }
++          }
+         }
+       }
+-    });
+-
+-    // Prepare the render array with the updated HTML.
+-    $text = $crawler->html();
+-    // Attach libraries if any.
+-    if (!empty($lib)) {
+-      $render = [
+-        '#type' => 'inline_template',
+-        '#template' => $text,
+-      ];
+-      $render['#attached']['library'] = array_unique($lib);
+-      // Attach library to filter plugin.
+-      $response->addAttachments($render['#attached']);
++    }
+ 
+-      // Render the updated content in isolation.
+-      $text = $this->renderer->renderInIsolation($render);
++    if ($libraries) {
++      $result->addAttachments(['library' => array_values(array_unique($libraries))]);
+     }
+-    // Return the processed text.
+-    return $response->setProcessedText($text);
++    return $result->setProcessedText(Html::serialize($dom));
+   }
+ 
+   /**
+@@ -144,25 +134,53 @@
+   /**
+    * Render block with current user and block id.
+    *
+-   * @inheritDoc
++   * @param \Drupal\Core\Session\AccountProxyInterface $currentUser
++   *   The current user.
++   * @param string $delta
++   *   The block plugin ID.
++   * @param \Drupal\filter\FilterProcessResult|null $result
++   *   (optional) The filter result, to which the block's cacheability
++   *   metadata and attachments are added.
++   *
++   * @return \Drupal\Component\Render\MarkupInterface|string|false
++   *   The rendered block, or FALSE when there is nothing to show.
+    */
+-  public function renderBlock($currentUser, $delta) {
+-    $plugin_block = $this->pluginManagerBlock->createInstance($delta, []);
+-    $render = '';
+-    if ($plugin_block->access($currentUser)) {
+-      $render = $plugin_block->build();
+-      if (!empty($render["#view"]) && empty($render["#view"]->result)) {
+-        return FALSE;
+-      }
+-      if (empty($render)) {
+-        return FALSE;
++  public function renderBlock($currentUser, $delta, ?FilterProcessResult $result = NULL) {
++    try {
++      $plugin_block = $this->pluginManagerBlock->createInstance($delta, []);
++    }
++    catch (\Exception $e) {
++      return FALSE;
++    }
++    $access = $plugin_block->access($currentUser, TRUE);
++    if ($result) {
++      $result->addCacheableDependency($access);
++      $result->addCacheableDependency($plugin_block);
++    }
++    if (!$access->isAllowed()) {
++      return FALSE;
++    }
++    $render = $plugin_block->build();
++    if (!empty($render["#view"]) && empty($render["#view"]->result)) {
++      if ($result) {
++        $result->addCacheableDependency(CacheableMetadata::createFromRenderArray($render));
+       }
+-      if (is_array($render)) {
+-        return $this->renderer->renderInIsolation($render);
++      return FALSE;
++    }
++    if (empty($render)) {
++      return FALSE;
++    }
++    if (!is_array($render)) {
++      return (string) $render;
++    }
++    $markup = $this->renderer->renderInIsolation($render);
++    if ($result) {
++      $result->addCacheableDependency(CacheableMetadata::createFromRenderArray($render));
++      if (!empty($render['#attached'])) {
++        $result->addAttachments($render['#attached']);
+       }
+     }
+-
+-    return $render;
++    return $markup;
+   }
+ 
+ }

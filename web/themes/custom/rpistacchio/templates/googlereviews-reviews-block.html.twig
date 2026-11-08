@@ -1,0 +1,45 @@
+{#
+/**
+ * @file
+ * Google reviews list block.
+ *
+ * Available variables:
+ * - reviews: Array with all review fields.
+ *   - author_name: Reviewer name.
+ *   - author_url: URL to all reviews by the reviewer.
+ *   - profile_photo_url: URL to the reviewer profile photo.
+ *   - rating: Reviewer rating.
+ *   - relative_time_description: Relative review date.
+ *   - text: Review text.
+ * - place_id: Google Maps place ID.
+ */
+#}
+{{ attach_library('rpistacchio/google-reviews') }}
+
+{% import '@rpistacchio/macros.twig' as gr %}
+
+{% if reviews %}
+  <div class="google-reviews">
+    {% for review in reviews|slice(0, 3) %}
+      {% set name_parts = review.author_name|split(' ')|filter(part => part is not empty) %}
+      {% set initials = ((name_parts|first|default(''))|slice(0, 1) ~ (name_parts|length > 1 ? name_parts|last|slice(0, 1) : ''))|upper %}
+      <article class="google-reviews__card">
+        {{ gr.googleReviewsStars(review.rating) }}
+
+        <div class="google-reviews__text">{{ review.text }}</div>
+
+        <div class="google-reviews__author">
+          <span class="google-reviews__avatar google-reviews__avatar--{{ (loop.index0 % 5) + 1 }}" aria-hidden="true">{{ initials }}</span>
+          <div class="google-reviews__author-info">
+            {% if review.author_url %}
+              <a class="google-reviews__author-name" href="{{ review.author_url }}" target="_blank" rel="noopener noreferrer">{{ review.author_name }}</a>
+            {% else %}
+              <span class="google-reviews__author-name">{{ review.author_name }}</span>
+            {% endif %}
+            <span class="google-reviews__source">{{ 'Recensione su Google'|t }}</span>
+          </div>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+{% endif %}
