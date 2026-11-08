@@ -1,0 +1,15 @@
+{#
+/**
+ * @file
+ * Long text component.
+ *
+ * Props:
+ * - full_text: Rich text content with full HTML formatting.
+ */
+#}
+
+<div{{ attributes.addClass('long-text') }}>
+  <div class="long-text__content">
+    {{ full_text|raw }}
+  </div>
+</div>

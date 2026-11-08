@@ -1,0 +1,240 @@
+/**
+ * @file
+ * Light theme styling for the Google Reviews blocks.
+ */
+
+/* Reviews list */
+.google-reviews {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+
+.google-reviews__card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+  padding: 1.5rem;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 100% 0%, #dce8fa 0, #dce8fa 56px, transparent 57px),
+    radial-gradient(circle at 100% 0%, #eaf1fc 0, #eaf1fc 100px, transparent 101px),
+    radial-gradient(circle at 100% 0%, #f5f8fd 0, #f5f8fd 150px, transparent 151px),
+    radial-gradient(circle at 100% 0%, #f7f9fd 0, #f7f9fd 205px, transparent 206px),
+    radial-gradient(circle at 100% 0%, #fafcfe 0, #fafcfe 265px, transparent 266px),
+    #ffffff;
+  border: 1px solid #e3e3e3;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 6%);
+}
+
+.google-reviews__text {
+  color: #3c4043;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  white-space: pre-line;
+  font-style: italic;
+}
+
+.google-reviews__text::before {
+  content: "\201C";
+  display: inline-block;
+  margin-inline-end: 0.125rem;
+  color: #dadce0;
+  font-size: 2.5rem;
+  font-weight: 500;
+  line-height: 1;
+  vertical-align: -0.25rem;
+}
+
+.google-reviews__text::after {
+  content: "\201D";
+  display: inline-block;
+  margin-inline-start: 0.125rem;
+  color: #dadce0;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1;
+  vertical-align: -0.15rem;
+}
+
+.google-reviews__author {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: auto;
+}
+
+.google-reviews__avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  inline-size: 2.1rem;
+  block-size: 2.1rem;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.google-reviews__avatar--1 {
+  background-color: #1a73e8;
+}
+
+.google-reviews__avatar--2 {
+  background-color: #188038;
+}
+
+.google-reviews__avatar--3 {
+  background-color: #7b1fa2;
+}
+
+.google-reviews__author-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.google-reviews__author-name {
+  color: #202124;
+  font-weight: 600;
+  text-decoration: none !important;
+  border-bottom: 0;
+  font-size: 0.75rem;
+}
+
+a.google-reviews__author-name:hover {
+  text-decoration: underline !important;
+  text-underline-offset: 0.15em;
+  border-bottom: 0;
+}
+
+.google-reviews__source {
+  color: #5f6368;
+  font-size: 0.5rem;
+}
+
+/* Stars */
+.google-reviews__stars {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+
+.google-reviews__stars-bg,
+.google-reviews__stars-fg {
+  display: block;
+  font-size: 0;
+  white-space: nowrap;
+}
+
+.google-reviews__stars-fg {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  overflow: hidden;
+}
+
+.google-reviews__star {
+  display: inline-block;
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+  vertical-align: middle;
+}
+
+.google-reviews__star + .google-reviews__star {
+  margin-inline-start: 0.125rem;
+}
+
+.google-reviews__stars-bg .google-reviews__star path {
+  fill: #dadce0;
+}
+
+.google-reviews__stars-fg .google-reviews__star path {
+  fill: #fbbc04;
+}
+
+/* Rating summary */
+.google-reviews-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, #ffffff 0%, #e4eefb 100%);
+  border: 1px solid #e3e3e3;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 6%);
+}
+
+.google-reviews-summary__main {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.google-reviews-summary__logo {
+  display: inline-flex;
+  flex-shrink: 0;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+  color: #4285f4;
+}
+
+.google-reviews-summary__logo svg {
+  inline-size: 100%;
+  block-size: 100%;
+  fill: currentColor;
+}
+
+.google-reviews-summary__rating {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.google-reviews-summary__value-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.google-reviews-summary__value {
+  color: #202124;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.google-reviews-summary__count {
+  color: #5f6368;
+  font-size: 0.875rem;
+}
+
+.google-reviews-summary__link {
+  color: #1a73e8;
+  font-weight: 600;
+  text-decoration: none !important;
+  border-bottom: 0;
+  white-space: nowrap;
+}
+
+.google-reviews-summary__link:hover {
+  text-decoration: underline !important;
+  text-underline-offset: 0.15em;
+  border-bottom: 0;
+}
+
+@media (max-width: 767.98px) {
+  .google-reviews-summary {
+    align-items: flex-start;
+  }
+
+  .google-reviews-summary__link {
+    margin-inline-start: 2.5rem;
+  }
+}

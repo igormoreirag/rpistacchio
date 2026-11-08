@@ -53,3 +53,104 @@
 .btn-whatsapp {
   color: #fff !important;
 }
+
+/**
+ * Canvas pages: remove the theme's hardcoded #main child spacing.
+ * Spacing is handled by the Canvas editor instead.
+ * Specificity also overrides the responsive #main > * rules in main.css.
+ */
+.canvas-page #main > * {
+  padding: 0;
+  border-top: 0;
+  margin: 0;
+}
+
+.canvas-page #main > .post {
+  padding: 0;
+}
+
+/* Animated SDC heading spacing. */
+.heading {
+  margin-bottom: 0.5rem;
+}
+
+/* Match the Banner CTA title font and weight. */
+#main .heading {
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: bold;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.faq-bubble-item__question {
+  padding: 0 1.25rem !important;
+}
+
+.faq-bubble-item__question-text {
+  line-height: 1.8rem;
+}
+
+#faq-rpistacchio .cgs-section__container {
+  position: relative;
+  z-index: 2;
+}
+
+#faq-rpistacchio .cgs-section__background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(135deg, transparent 25%, #e4eefb 100%);
+  pointer-events: none;
+}
+
+@media screen and (max-width: 736px) {
+  #faq-rpistacchio .cgs-section__background::after {
+    background: linear-gradient(to top, #e4eefb 10%, transparent 100%);
+  }
+}
+
+.faq-bubble-item__answer {
+  color: #fff !important;
+  font-weight: bold;
+  background-color: color-mix(in sRGB, var(--faq-bubble-item-a-color) 65%, transparent) !important;
+}
+
+.faq-bubble-item__question {
+  color: #fff !important;
+  font-weight: bold;
+  background-color: color-mix(in sRGB, var(--faq-bubble-item-q-color) 65%, transparent) !important;
+}
+
+section#reviews h3 {
+  position: relative;
+  padding-top: 62px;
+}
+
+section#reviews h3::before {
+  content: "\201C";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  margin: 0;
+  padding-top: 16px;
+  border-radius: 50%;
+  background: #e3f1ec;
+  color: #1e8c8c;
+  font: 700 44px/1 Georgia, serif;
+  transform: translateX(-50%);
+}
+
+section#reviews h3,
+section#faq h3 {
+  text-decoration: underline;
+  text-decoration-color: #e3f1ec;
+  text-decoration-thickness: 10px;
+  text-underline-offset: -3px;
+  text-decoration-skip-ink: none;
+}

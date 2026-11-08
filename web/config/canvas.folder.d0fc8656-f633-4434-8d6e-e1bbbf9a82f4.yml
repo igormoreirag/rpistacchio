@@ -13,6 +13,7 @@ dependencies:
     - canvas.component.sdc.bootstrap.modal
     - canvas.component.sdc.bootstrap.teaser
     - canvas.component.sdc.bootstrap.toasts
+    - canvas.component.sdc.canvas_full_html.rich_text_block
     - canvas.component.sdc.navigation.message
     - canvas.component.sdc.navigation.title
 name: Other
@@ -29,5 +30,6 @@ items:
   - sdc.bootstrap.modal
   - sdc.bootstrap.teaser
   - sdc.bootstrap.toasts
+  - sdc.canvas_full_html.rich_text_block
   - sdc.navigation.message
   - sdc.navigation.title

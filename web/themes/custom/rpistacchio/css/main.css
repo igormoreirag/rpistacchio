@@ -171,7 +171,6 @@ input, select, textarea {
 
 	p {
 		text-align: justify;
-		margin: 0 0 2rem 0;
 	}
 
 	h1, h2, h3, h4, h5, h6 {
@@ -579,7 +578,7 @@ input, select, textarea {
 		margin: 0 0 2rem 2px;
 		padding: 0;
 	}
-/* 
+/*
 		.pagination a, .pagination span {
 			-moz-transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
 			-webkit-transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;

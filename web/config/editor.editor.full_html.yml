@@ -30,6 +30,7 @@ settings:
       - insertTable
       - horizontalLine
       - '|'
+      - InsertBlocks
       - heading
       - codeBlock
       - '|'
@@ -203,6 +204,48 @@ settings:
         - lg
         - xl
         - xxl
+    ckeditor_insert_blocks_blocks:
+      blocks:
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
+        - '0'
     ckeditor_link_styles_linkStyles:
       styles: {  }
     editor_advanced_image_image:

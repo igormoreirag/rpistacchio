@@ -1,0 +1,15 @@
+uuid: fd82d0f1-1ee7-4b3c-961c-e5cdd18d0171
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.rpistacchio.content-pane
+    - canvas.component.sdc.rpistacchio.fieldset-pane
+    - canvas.component.sdc.rpistacchio.long-text
+name: Content
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.rpistacchio.content-pane
+  - sdc.rpistacchio.fieldset-pane
+  - sdc.rpistacchio.long-text

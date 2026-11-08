@@ -1,0 +1,48 @@
+--- a/components/faq-bubble/faq-bubble.component.yml
++++ b/components/faq-bubble/faq-bubble.component.yml
+@@ -6,15 +6,19 @@
+   type: object
+   properties:
+     question_color:
++      $ref: json-schema-definitions://canvas.module/color
+       type: string
+       title: Right side color (Question)
+       description: Used as the border color (full opacity) and background tint (10% opacity) for every question bubble in this list.
++      x-canvas-color-picker: kit-and-free
+       examples:
+         - '#0d6efd'
+     answer_color:
++      $ref: json-schema-definitions://canvas.module/color
+       type: string
+       title: Left side color (Answer)
+       description: Used as the border color (full opacity) and background tint (10% opacity) for every answer bubble in this list.
++      x-canvas-color-picker: kit-and-free
+       examples:
+         - '#20c997'
+     show_avatars:
+--- a/components/faq-bubble/faq-bubble.twig
++++ b/components/faq-bubble/faq-bubble.twig
+@@ -2,11 +2,11 @@
+ 
+ {% set faq_bubble_style = '' %}
+ {% if question_color %}
+-  {% set faq_bubble_style = faq_bubble_style ~ '--faq-bubble-item-q-color: ' ~ question_color ~ ';' %}
++  {% set faq_bubble_style = faq_bubble_style ~ '--faq-bubble-item-q-color: ' ~ (question_color.cssColorValue ?? question_color) ~ ';' %}
+   {% set attributes = attributes.setAttribute('data-fbi-q-color', '') %}
+ {% endif %}
+ {% if answer_color %}
+-  {% set faq_bubble_style = faq_bubble_style ~ '--faq-bubble-item-a-color: ' ~ answer_color ~ ';' %}
++  {% set faq_bubble_style = faq_bubble_style ~ '--faq-bubble-item-a-color: ' ~ (answer_color.cssColorValue ?? answer_color) ~ ';' %}
+   {% set attributes = attributes.setAttribute('data-fbi-a-color', '') %}
+ {% endif %}
+ 
+--- a/src/Hook/AnimatedSdcHooks.php
++++ b/src/Hook/AnimatedSdcHooks.php
+@@ -142,6 +142,7 @@
+     foreach ($color_props as $prop_name) {
+       if (isset($props[$prop_name]['widget'][0]['value'])) {
+         $props[$prop_name]['widget'][0]['value']['#type'] = 'color';
++        $props[$prop_name]['widget'][0]['value']['#attributes']['data-canvas-color-picker'] = 'kit-and-free';
+       }
+     }
+   }

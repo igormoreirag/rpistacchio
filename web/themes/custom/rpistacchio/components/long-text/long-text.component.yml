@@ -1,0 +1,20 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+
+name: Long text
+description: A long-form rich text block with full HTML support.
+status: stable
+group: Content
+
+props:
+  type: object
+  required:
+    - full_text
+  properties:
+    full_text:
+      type: string
+      title: Full text
+      description: Rich text content with full HTML formatting.
+      contentMediaType: text/html
+      x-formatting-context: block
+      examples:
+        - '<p>Write your long text here.</p>'

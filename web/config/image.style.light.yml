@@ -1,0 +1,13 @@
+uuid: 10b5f936-8b3a-4c07-86a7-729c89245ef2
+langcode: en
+status: true
+dependencies: {  }
+name: light
+label: Light
+effects:
+  ea1f31d1-f035-4066-8b8b-54bb196c688e:
+    uuid: ea1f31d1-f035-4066-8b8b-54bb196c688e
+    id: image_convert_avif
+    weight: -10
+    data:
+      extension: webp

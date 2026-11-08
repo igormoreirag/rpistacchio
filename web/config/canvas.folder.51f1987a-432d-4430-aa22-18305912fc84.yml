@@ -3,9 +3,15 @@ langcode: en
 status: true
 dependencies:
   config:
+    - canvas.component.sdc.rpistacchio.banner_cta
     - canvas.component.sdc.rpistacchio.cta
+    - canvas.component.sdc.rpistacchio.hero-slide
+    - canvas.component.sdc.rpistacchio.hero-slider-container
 name: Hero
 configEntityTypeId: component
 weight: 0
 items:
+  - sdc.rpistacchio.banner_cta
   - sdc.rpistacchio.cta
+  - sdc.rpistacchio.hero-slide
+  - sdc.rpistacchio.hero-slider-container

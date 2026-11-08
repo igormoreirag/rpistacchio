@@ -1,0 +1,7 @@
+_core:
+  default_config_hash: '-bxxc8fPXLRDD7iT_1V8XnUTOF17jmo3-ExBGmZ0Z7o'
+google_places_api: 1
+google_api_url: 'https://places.googleapis.com/v1/places/'
+google_auth_key: AIzaSyCCIwZU29kwkbH3pYtWPDN6D3ZWxat-beA
+google_place_id: ChIJqXsczWAJOxMRaJtHLJ5AFB4
+cache_max_age: 86400

@@ -1,0 +1,197 @@
+// Hero Slider Container Component
+// ================================
+//
+// Bootstrap 5 carousel chrome for the Hero Slider block. Slide-level styles
+// live in the hero-slide component.
+
+@import "global";
+
+.hero-slider {
+  display: flex;
+  flex-direction: column;
+
+  // Edge-to-edge background.
+  &.hero-slider--edge2edge {
+    width: 100vw;
+    margin-inline-start: calc(50% - 50vw);
+  }
+
+  // Controller color drives the indicators and controls.
+  &.hero-slider--controller-primary {
+    --hero-controller-color: var(--beo-primary, var(--bs-primary, #0d6efd));
+  }
+
+  &.hero-slider--controller-light {
+    --hero-controller-color: var(--beo-light, var(--bs-light, #f8f9fa));
+  }
+
+  &.hero-slider--controller-dark {
+    --hero-controller-color: var(--beo-dark, var(--bs-dark, #212529));
+  }
+
+  &.hero-slider--controller-white {
+    --hero-controller-color: var(--beo-white, var(--bs-white, #fff));
+  }
+
+  // Height presets.
+  &.hero-slider--h-500 .hero-slider__item {
+    height: 500px;
+    min-height: 500px;
+  }
+
+  &.hero-slider--h-700 .hero-slider__item {
+    height: 700px;
+    min-height: 700px;
+  }
+
+  &.hero-slider--h-900 .hero-slider__item {
+    height: 900px;
+    min-height: 900px;
+  }
+
+  .carousel-inner {
+    order: 1;
+  }
+
+  // Navigation (indicators + controls) overlaid on the slider.
+  .hero-slider__nav {
+    order: 2;
+    position: absolute;
+    inset-inline: 0;
+    inset-block-end: 2.5rem;
+    z-index: 5;
+    pointer-events: none;
+
+    * {
+      pointer-events: auto;
+    }
+  }
+
+  .hero-slider__nav-inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+  }
+
+  .hero-slider__nav-col--offset {
+    @include media-breakpoint-up(lg) {
+      padding-inline-start: 1.8rem !important;
+    }
+  }
+
+  // Hide Bootstrap's default control bars; custom controls are used instead.
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: auto;
+    opacity: 1;
+    display: none;
+  }
+
+  .carousel-indicators {
+    position: static;
+    justify-content: flex-start;
+    margin: 0;
+    gap: 1rem;
+
+    [data-bs-target] {
+      inline-size: 8px;
+      block-size: 8px;
+      border-radius: 999px !important;
+      border: 0 !important;
+      background-color: rgb(255 255 255 / 45%) !important;
+      color: var(--hero-controller-color, #fff);
+      opacity: 1 !important;
+      margin: 0;
+      transition:
+        inline-size 0.3s ease,
+        background-color 0.3s ease;
+    }
+
+    .active {
+      inline-size: 1.75rem;
+      background-color: var(--hero-controller-color, var(--bs-primary, #0d6efd)) !important;
+      border-color: var(--hero-controller-color, var(--bs-primary, #0d6efd)) !important;
+      opacity: 1;
+    }
+  }
+
+  .hero-slider__controls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.5rem;
+  }
+
+  .hero-slider__control {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    border: 1.5px solid rgb(255 255 255 / 85%) !important;
+    border-radius: 0.5rem !important;
+    padding: 0;
+    text-decoration: none;
+    background: rgb(255 255 255 / 92%) !important;
+    box-shadow: none;
+    color: var(--beo-primary, var(--bs-primary, #0d6efd)) !important;
+    transition:
+      background 0.2s ease,
+      border-color 0.2s ease;
+
+    &:hover {
+      background: #fff !important;
+      border-color: #fff !important;
+      opacity: 1;
+    }
+
+    svg {
+      inline-size: 1rem;
+      block-size: 1rem;
+
+      path {
+        fill: none;
+        stroke: var(--beo-primary, var(--bs-primary, #0d6efd));
+        stroke-width: 2.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    }
+  }
+
+  img {
+    display: block;
+    max-inline-size: 100%;
+    block-size: auto;
+  }
+
+  // Responsive: navigation flows below the slider on small screens.
+  @include media-breakpoint-down(lg) {
+    &[data-hero-active-layout='start'] .hero-slider__nav,
+    &[data-hero-active-layout='end'] .hero-slider__nav,
+    &[data-hero-active-layout='none'] .hero-slider__nav {
+      position: relative;
+      inset: auto;
+      margin-block-start: 1rem;
+      pointer-events: auto;
+    }
+
+    &[data-hero-active-layout='start'] .hero-slider__nav-inner,
+    &[data-hero-active-layout='end'] .hero-slider__nav-inner,
+    &[data-hero-active-layout='none'] .hero-slider__nav-inner {
+      grid-template-columns: 1fr auto;
+    }
+
+    &[data-hero-active-layout='none'] .hero-slider__nav {
+      position: relative !important;
+      inset: auto !important;
+      margin-block-start: 1rem !important;
+      padding-block-start: 0.25rem;
+    }
+
+    &[data-hero-active-layout='none'] .hero-slider__nav-inner {
+      inline-size: 100%;
+    }
+  }
+}
