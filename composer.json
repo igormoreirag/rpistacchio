@@ -123,7 +123,10 @@
             "phpstan/extension-installer": true,
             "symfony/runtime": true
         },
-        "sort-packages": true
+        "sort-packages": true,
+        "platform": {
+            "php": "8.3.6"
+        }
     },
     "extra": {
         "drupal-scaffold": {
