@@ -22,6 +22,8 @@ settings:
       - '|'
       - link
       - '|'
+      - indent
+      - outdent
       - bulletedList
       - numberedList
       - '|'
