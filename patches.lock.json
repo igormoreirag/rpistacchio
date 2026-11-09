@@ -1,5 +1,5 @@
 {
-    "_hash": "49c3623b1d1d65322ffa18b0cd250fdbdd937b1d7877512f14c7d500be973449",
+    "_hash": "b646edd46275e6bd9965623c55d992d64d1153bbf0c2ca48d8a83b8b1addd5fd",
     "patches": {
         "drupal/symfony_mailer": [
             {
@@ -7,6 +7,54 @@
                 "description": "CommentLinkBuilderInterface not found",
                 "url": "https://www.drupal.org/files/issues/2026-05-13/symfony_mailer-3589038-mailerpass-class-exists-guard.patch",
                 "sha256": "1cd52a9fea8672fa52de797bf5797c710087ff787c1904542d4d4f3de21c8b68",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ],
+        "drupal/ckeditor_insert_blocks": [
+            {
+                "package": "drupal/ckeditor_insert_blocks",
+                "description": "Insert block filter never processes blocks (#3626871)",
+                "url": "patches/ckeditor_insert_blocks-live-render.patch",
+                "sha256": "cccd2d7a11e1a0230b569b1f743857451e2c82192859cf304edfea3f3ddedb26",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ],
+        "drupal/cgs": [
+            {
+                "package": "drupal/cgs",
+                "description": "Use the light image style for section background images",
+                "url": "patches/cgs-section-light-image-style.patch",
+                "sha256": "362fc25f5067f39028e0ba65a9a0b33ea762c112373a4ec7249b6bd6830c99e7",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ],
+        "drupal/animated_sdc": [
+            {
+                "package": "drupal/animated_sdc",
+                "description": "Use Canvas native color props for FAQ Bubble",
+                "url": "patches/animated_sdc-faq-bubble-canvas-color.patch",
+                "sha256": "b12eb607d38b5b09f2c85acf86d85a9d5b0954a41099f0541ece0731480d7ea9",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ],
+        "drupal/googlereviews": [
+            {
+                "package": "drupal/googlereviews",
+                "description": "Use original review text instead of translated text",
+                "url": "patches/googlereviews-original-review-text.patch",
+                "sha256": "77e8f26c6cf84319e59bc8b3656c0eb7a84246ef4acdd9b0cb4927fb6b50e67b",
                 "depth": 1,
                 "extra": {
                     "provenance": "root"
