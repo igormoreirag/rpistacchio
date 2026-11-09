@@ -9,7 +9,7 @@ consentModal:
     name: 'privacy policy'
     text: |
       To learn more, please read our {privacyPolicy}.
-    url: 'internal:/<front>'
+    url: 'internal:/privacy'
 consentNotice:
   title: 'Use of personal data and cookies'
   changeDescription: 'There were changes since your last visit, please update your consent.'
