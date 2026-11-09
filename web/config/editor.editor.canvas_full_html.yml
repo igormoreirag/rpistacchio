@@ -25,6 +25,8 @@ settings:
       - superscript
       - subscript
       - removeFormat
+      - indent
+      - outdent
       - '|'
       - link
       - bulletedList
