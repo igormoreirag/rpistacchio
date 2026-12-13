@@ -1,5 +1,5 @@
 uuid: f82b49ed-4111-4586-b556-591a1c2abf5b
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -11,5 +11,5 @@ _core:
   default_config_hash: OBW-wp-aiuOxYl17OVryB8GN81TpnKT-kKBU25pnito
 id: ixm_blocks_cta_icons
 label: 'CTA Icons'
-revision: 0
 description: 'A component for adding custom CTA Icons.'
+revision: 0

@@ -2,13 +2,35 @@ uuid: 65823ad8-5eca-4fbd-922a-8f3d629dc112
 langcode: en
 status: false
 dependencies: {  }
-active_version: 56154bd64a63c66a
+active_version: 1bc9c041d1ef1c6c
 versioned_properties:
   active:
     settings:
       default_settings:
         id: local_tasks_block
+        label: Schede
+        label_display: '0'
+        provider: core
+        primary: true
+        secondary: true
+    fallback_metadata:
+      slot_definitions: null
+  56154bd64a63c66a:
+    settings:
+      default_settings:
+        id: local_tasks_block
         label: Tabs
+        label_display: '0'
+        provider: core
+        primary: true
+        secondary: true
+    fallback_metadata:
+      slot_definitions: null
+  1bc9c041d1ef1c6c:
+    settings:
+      default_settings:
+        id: local_tasks_block
+        label: Schede
         label_display: '0'
         provider: core
         primary: true
@@ -26,7 +48,7 @@ versioned_properties:
         secondary: true
     fallback_metadata:
       slot_definitions: null
-label: Tabs
+label: Schede
 id: block.local_tasks_block
 provider: core
 source: block

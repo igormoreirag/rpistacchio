@@ -1,5 +1,5 @@
 uuid: e6ea496a-4a71-40b2-98bd-ad72fd1733a7
-langcode: en
+langcode: it
 status: true
 dependencies:
   enforced:
@@ -8,8 +8,8 @@ dependencies:
 _core:
   default_config_hash: RKkc6tf1VudvYiOtwPCf3Tp_EoA6fov6BFC34D7gMoQ
 id: size
-label: Size
-category: General
+label: Dimensione
+category: Generale
 likert: false
 options: |
   Extra Small: Extra Small

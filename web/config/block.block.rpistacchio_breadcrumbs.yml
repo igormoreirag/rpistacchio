@@ -1,5 +1,5 @@
 uuid: 51ce9c25-df1d-4ed8-887f-7bb5cc68991e
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -16,7 +16,7 @@ provider: null
 plugin: system_breadcrumb_block
 settings:
   id: system_breadcrumb_block
-  label: Breadcrumbs
+  label: Breadcrumb
   label_display: '0'
   provider: system
 visibility: {  }

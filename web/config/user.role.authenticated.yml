@@ -1,5 +1,5 @@
 uuid: 966d2525-f004-4d7e-a1f7-34083acbb269
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -15,7 +15,7 @@ dependencies:
 _core:
   default_config_hash: hcfESiA8tr3D1muRk2KF7tbcun16ZJlG1R5SzKGed6g
 id: authenticated
-label: 'Authenticated user'
+label: 'Utente autenticato'
 weight: 1
 is_admin: false
 permissions:

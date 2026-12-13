@@ -1,5 +1,5 @@
 uuid: f2070fc3-a1e6-47ae-b67d-ac38e8ea5ae1
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -10,7 +10,7 @@ dependencies:
 _core:
   default_config_hash: 6eiNWATGTd3lUEKuxNPNyDRDVMsUlM0HS90_R6JJLUI
 id: pathauto_update_alias_user
-label: 'Update URL alias'
+label: 'Aggiorna alias URL'
 type: user
 plugin: pathauto_update_alias
 configuration: {  }

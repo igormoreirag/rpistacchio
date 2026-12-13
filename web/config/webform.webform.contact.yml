@@ -1,5 +1,5 @@
 uuid: 9b8aea9d-223a-488e-9193-16a8404fe52c
-langcode: en
+langcode: it
 status: open
 dependencies:
   module:
@@ -19,7 +19,7 @@ uid: null
 template: false
 archive: false
 id: contact
-title: Contact
+title: Contatto
 description: '<p>Basic email contact webform.</p>'
 categories: {  }
 elements: |-
@@ -168,7 +168,7 @@ settings:
   confirmation_type: url_message
   confirmation_url: '<front>'
   confirmation_title: ''
-  confirmation_message: 'Your message has been sent.'
+  confirmation_message: 'Il messaggio è stato inviato.'
   confirmation_attributes: {  }
   confirmation_back: true
   confirmation_back_label: ''
@@ -286,7 +286,7 @@ handlers:
   email_notification:
     id: email
     handler_id: email_notification
-    label: 'Email notification'
+    label: 'Email di notifica'
     notes: ''
     status: true
     conditions: {  }

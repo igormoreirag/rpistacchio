@@ -1,0 +1,18 @@
+uuid: bc623c32-5604-4461-ba21-ca4e9bdc0295
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.ixm_blocks_accordion_item
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: paragraph.ixm_blocks_accordion_item
+target_entity_type_id: paragraph
+target_bundle: ixm_blocks_accordion_item
+default_langcode: site_default
+language_alterable: false

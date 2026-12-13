@@ -1,6 +1,6 @@
 _core:
   default_config_hash: FHr6psQnRtYvXa9wwVyQsT3ytUtv2w9OvbvbdMDq4a0
-langcode: en
+langcode: it
 consentModal:
   title: 'Use of personal data and cookies'
   description: |
@@ -15,11 +15,11 @@ consentNotice:
   changeDescription: 'There were changes since your last visit, please update your consent.'
   description: |
     We use cookies and process personal data for the following purposes: {purposes}.
-  learnMore: Customize
-ok: Accept
-save: Save
+  learnMore: Personalizza
+ok: Accetta
+save: Salva
 decline: Decline
-close: Close
+close: Chiudi
 acceptAll: 'Accept all'
 acceptSelected: 'Accept selected'
 service:
@@ -35,7 +35,7 @@ service:
   purposes: Purposes
   purpose: Purpose
 contextualConsent:
-  acceptAlways: Always
+  acceptAlways: Sempre
   acceptOnce: 'Yes (this time)'
   description: 'Load external content supplied by {title}?'
 poweredBy: 'Powered by Klaro!'

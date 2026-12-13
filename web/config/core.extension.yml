@@ -12,6 +12,7 @@ module:
   breakpoint: 0
   canvas: 0
   canvas_full_html: 0
+  canvas_translate: 0
   cgs: 0
   chosen_lib: 0
   ckeditor5: 0
@@ -31,6 +32,10 @@ module:
   datetime_range: 0
   dblog: 0
   domain: 0
+  domain_alias: 0
+  domain_config: 0
+  domain_config_ui: 0
+  domain_content: 0
   dynamic_page_cache: 0
   easy_breadcrumb: 0
   editor: 0
@@ -48,7 +53,6 @@ module:
   gin_toolbar: 0
   google_tag: 0
   googlereviews: 0
-  group: 0
   gsap: 0
   history: 0
   honeypot: 0
@@ -112,6 +116,7 @@ module:
   path: 0
   path_alias: 0
   responsive_image: 0
+  rpistacchio_site: 0
   search: 0
   search_node: 0
   section_library: 0
@@ -146,6 +151,8 @@ module:
   content_translation: 10
   views: 10
   paragraphs: 11
+  domain_access: 20
+  domain_source: 30
   standard: 1000
 theme:
   claro: 0

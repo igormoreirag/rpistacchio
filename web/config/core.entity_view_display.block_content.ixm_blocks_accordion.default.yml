@@ -1,5 +1,5 @@
 uuid: e0c25737-d78c-41cd-a141-59fe163eca19
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,20 +17,20 @@ bundle: ixm_blocks_accordion
 mode: default
 content:
   body:
-    label: hidden
     type: text_default
-    weight: 0
+    label: hidden
     settings: {  }
     third_party_settings: {  }
+    weight: 0
     region: content
   field_entity_reference_paragraph:
     type: entity_reference_revisions_entity_view
-    weight: 1
     label: above
     settings:
       view_mode: default
       link: ''
     third_party_settings: {  }
+    weight: 1
     region: content
 hidden:
   entity_print_view_epub: true

@@ -1,5 +1,5 @@
 uuid: ae0e61fb-9e0f-4590-8455-06933ca1790c
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -11,5 +11,5 @@ _core:
   default_config_hash: A6hGFTv69FBDjJNXqzIVH7m7M6b0RN6Gp_RXSDF-wo4
 id: ixm_blocks_cards
 label: Cards
-revision: 0
 description: 'A component for adding custom cards.'
+revision: 0

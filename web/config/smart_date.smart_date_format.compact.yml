@@ -1,11 +1,11 @@
 uuid: 7219af3b-a536-4f91-823a-a2f96738ae1b
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: 3k0ojgMLZae-f358WLWxfKYddQPSaQSnIdAKiYw2wnY
 id: compact
-label: Compact
+label: Compatto
 date_format: 'M j Y'
 time_format: 'g:ia'
 time_hour_format: ga

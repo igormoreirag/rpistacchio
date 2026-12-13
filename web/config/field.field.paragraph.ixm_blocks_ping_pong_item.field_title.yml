@@ -1,5 +1,5 @@
 uuid: f26ec70a-e5cd-4851-98d7-ee51480daad6
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -16,7 +16,7 @@ id: paragraph.ixm_blocks_ping_pong_item.field_title
 field_name: field_title
 entity_type: paragraph
 bundle: ixm_blocks_ping_pong_item
-label: Title
+label: Titolo
 description: ''
 required: false
 translatable: true

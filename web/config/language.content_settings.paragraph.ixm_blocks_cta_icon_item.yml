@@ -1,0 +1,18 @@
+uuid: 5e77649c-8b0d-4443-a552-380790918c07
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.ixm_blocks_cta_icon_item
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: paragraph.ixm_blocks_cta_icon_item
+target_entity_type_id: paragraph
+target_bundle: ixm_blocks_cta_icon_item
+default_langcode: site_default
+language_alterable: false

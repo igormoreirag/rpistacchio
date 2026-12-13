@@ -6,13 +6,37 @@ dependencies:
     - system.menu.main
   module:
     - system
-active_version: 76051e1b99aaef50
+active_version: 475fa626d8a1b30f
 versioned_properties:
   active:
     settings:
       default_settings:
         id: 'system_menu_block:main'
+        label: 'Navigazione principale'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+  76051e1b99aaef50:
+    settings:
+      default_settings:
+        id: 'system_menu_block:main'
         label: 'Main navigation'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+  475fa626d8a1b30f:
+    settings:
+      default_settings:
+        id: 'system_menu_block:main'
+        label: 'Navigazione principale'
         label_display: '0'
         provider: system
         level: 1
@@ -32,7 +56,7 @@ versioned_properties:
         expand_all_items: false
     fallback_metadata:
       slot_definitions: null
-label: 'Main navigation'
+label: 'Navigazione principale'
 id: block.system_menu_block.main
 provider: system
 source: block

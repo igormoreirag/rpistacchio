@@ -1,5 +1,5 @@
 uuid: 826ebd18-9ce8-4796-b697-b604e664b51c
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -13,7 +13,7 @@ dependencies:
 _core:
   default_config_hash: xLG41YbRo2NP-0SgRNTkMzLEuaeibanGXgUTbdIcIIg
 id: anonymous
-label: 'Anonymous user'
+label: 'Utente anonimo'
 weight: 0
 is_admin: false
 permissions:

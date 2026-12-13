@@ -1,5 +1,5 @@
 uuid: 89c3ca70-722d-4fac-b3ae-a1b6c4572be0
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,7 +17,7 @@ id: paragraph.ixm_blocks_ping_pong_item.field_ping_pong_options
 field_name: field_ping_pong_options
 entity_type: paragraph
 bundle: ixm_blocks_ping_pong_item
-label: Options
+label: Opzioni
 description: ''
 required: false
 translatable: false

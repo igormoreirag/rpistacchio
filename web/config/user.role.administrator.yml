@@ -1,11 +1,11 @@
 uuid: ff3f0096-4ae8-4a61-a38c-c2c3d32deae4
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: OeKGIkmZA_c-t6QLH81WNQx8gDCc1MRmxaTuQgxBByU
 id: administrator
-label: Administrator
+label: Amministratore
 weight: 3
 is_admin: true
 permissions: {  }

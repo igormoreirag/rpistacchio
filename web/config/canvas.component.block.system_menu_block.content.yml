@@ -6,13 +6,37 @@ dependencies:
     - system.menu.content
   module:
     - system
-active_version: 45df126492a2370e
+active_version: 349d9fb4305475aa
 versioned_properties:
   active:
     settings:
       default_settings:
         id: 'system_menu_block:content'
+        label: Contenuto
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+  45df126492a2370e:
+    settings:
+      default_settings:
+        id: 'system_menu_block:content'
         label: Content
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+  349d9fb4305475aa:
+    settings:
+      default_settings:
+        id: 'system_menu_block:content'
+        label: Contenuto
         label_display: '0'
         provider: system
         level: 1
@@ -32,7 +56,7 @@ versioned_properties:
         expand_all_items: false
     fallback_metadata:
       slot_definitions: null
-label: Content
+label: Contenuto
 id: block.system_menu_block.content
 provider: system
 source: block

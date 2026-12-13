@@ -1,0 +1,12 @@
+uuid: 536f5452-a904-4979-a026-bc0dfa898500
+langcode: en
+status: true
+dependencies: {  }
+id: raffaelapistacchio_it
+domain_id: 877059
+hostname: www.raffaelapistacchio.it
+name: raffaelapistacchio.it
+scheme: https
+weight: 1
+is_default: true
+path_prefix: ''

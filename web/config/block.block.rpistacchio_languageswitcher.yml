@@ -1,0 +1,20 @@
+uuid: 24d80a44-adc3-4c45-b946-6cc2c2e24e7f
+langcode: en
+status: true
+dependencies:
+  module:
+    - language
+  theme:
+    - rpistacchio
+id: rpistacchio_languageswitcher
+theme: rpistacchio
+region: header_form
+weight: 0
+provider: null
+plugin: 'language_block:language_interface'
+settings:
+  id: 'language_block:language_interface'
+  label: 'Language switcher'
+  label_display: '0'
+  provider: language
+visibility: {  }

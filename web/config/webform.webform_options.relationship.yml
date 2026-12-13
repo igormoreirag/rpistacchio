@@ -1,5 +1,5 @@
 uuid: 82e44056-3e7f-4f18-9926-0f5a7be25277
-langcode: en
+langcode: it
 status: true
 dependencies:
   enforced:
@@ -8,7 +8,7 @@ dependencies:
 _core:
   default_config_hash: 4J2RPG4JmsD4Fm1NlIQY0JHkrJ08UUl0qTF0_EjUxvw
 id: relationship
-label: Relationship
+label: Relazione
 category: Demographic
 likert: false
 options: |

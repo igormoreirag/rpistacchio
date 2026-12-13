@@ -1,0 +1,18 @@
+uuid: 38ec3056-c96d-43a2-8dcf-49870feb25e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_accordion
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: block_content.ixm_blocks_accordion
+target_entity_type_id: block_content
+target_bundle: ixm_blocks_accordion
+default_langcode: site_default
+language_alterable: false

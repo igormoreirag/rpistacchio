@@ -1,13 +1,15 @@
 uuid: 43e01168-67de-4e5a-8c8a-322a5c51ddb7
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
+    - field.field.user.user.field_domain_access
     - field.field.user.user.field_domain_admin
+    - field.field.user.user.field_domain_all_affiliates
     - field.field.user.user.user_picture
     - image.style.thumbnail
   module:
-    - image
+    - svg_image
     - user
 _core:
   default_config_hash: mZLyuWM9CQx2ZJVqFGSbzgFnHzudVbHBYmdU256A5Wk
@@ -31,5 +33,7 @@ content:
     weight: 0
     region: content
 hidden:
+  field_domain_access: true
   field_domain_admin: true
+  field_domain_all_affiliates: true
   langcode: true

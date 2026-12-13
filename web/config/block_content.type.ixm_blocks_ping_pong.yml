@@ -1,5 +1,5 @@
 uuid: b4680152-1f39-4014-9103-afe21ffadaf8
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -11,5 +11,5 @@ _core:
   default_config_hash: XTBAojdYF8sZVMyRnSVXaeTsh5jNhMLlNR7wamH8LOQ
 id: ixm_blocks_ping_pong
 label: Ping-Pong
-revision: 0
 description: 'A component for adding custom Ping-Pong blocks.'
+revision: 0

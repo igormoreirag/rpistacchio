@@ -1,0 +1,5 @@
+content:
+  field_entity_reference_paragraph:
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs

@@ -1,5 +1,5 @@
 uuid: 6a982e12-1789-49db-9ea3-cec7945ce37e
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,7 +17,7 @@ id: paragraph.ixm_blocks_carousel_item.field_media_element
 field_name: field_media_element
 entity_type: paragraph
 bundle: ixm_blocks_carousel_item
-label: Image
+label: Immagine
 description: ''
 required: false
 translatable: true

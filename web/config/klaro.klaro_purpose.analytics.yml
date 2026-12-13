@@ -1,10 +1,10 @@
 uuid: 140c2b91-0fe3-4719-8712-8a7b3c4591fc
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: DaAAmHlWMVahC2MmhRKQN8Lun9hBPT6LR6PCjkCEikI
 id: analytics
-label: Analytics
+label: Analisi
 description: ''
 weight: 1

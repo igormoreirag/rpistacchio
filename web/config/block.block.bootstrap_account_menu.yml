@@ -1,5 +1,5 @@
 uuid: bd85b3c7-a90d-4902-80d5-7c997418e8ac
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -18,7 +18,7 @@ provider: null
 plugin: 'system_menu_block:account'
 settings:
   id: 'system_menu_block:account'
-  label: 'User account menu'
+  label: 'Menu profilo utente'
   label_display: '0'
   provider: system
   level: 1

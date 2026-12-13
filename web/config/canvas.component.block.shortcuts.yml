@@ -4,13 +4,31 @@ status: false
 dependencies:
   module:
     - shortcut
-active_version: 3b7ac0f230e0e909
+active_version: 7818d7c33b0f6fad
 versioned_properties:
   active:
     settings:
       default_settings:
         id: shortcuts
+        label: Scorciatoie
+        label_display: '0'
+        provider: shortcut
+    fallback_metadata:
+      slot_definitions: null
+  3b7ac0f230e0e909:
+    settings:
+      default_settings:
+        id: shortcuts
         label: Shortcuts
+        label_display: '0'
+        provider: shortcut
+    fallback_metadata:
+      slot_definitions: null
+  7818d7c33b0f6fad:
+    settings:
+      default_settings:
+        id: shortcuts
+        label: Scorciatoie
         label_display: '0'
         provider: shortcut
     fallback_metadata:
@@ -24,7 +42,7 @@ versioned_properties:
         provider: shortcut
     fallback_metadata:
       slot_definitions: null
-label: Shortcuts
+label: Scorciatoie
 id: block.shortcuts
 provider: shortcut
 source: block

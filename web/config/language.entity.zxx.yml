@@ -1,5 +1,5 @@
 uuid: 57b523cf-3000-4e4d-b014-0ab036ff4708
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
@@ -7,5 +7,5 @@ _core:
 id: zxx
 label: 'Not applicable'
 direction: ltr
-weight: 3
+weight: 4
 locked: true

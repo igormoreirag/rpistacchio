@@ -1,5 +1,5 @@
 uuid: d3a74259-ecf8-4d0d-8b09-e8472c40c3c3
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,7 +17,7 @@ id: block_content.basic.body
 field_name: body
 entity_type: block_content
 bundle: basic
-label: Body
+label: Corpo
 description: ''
 required: false
 translatable: true

@@ -1,5 +1,5 @@
 uuid: e7933931-3b68-4127-876d-c043682a2d34
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -16,7 +16,7 @@ id: paragraph.ixm_blocks_accordion_item.field_title
 field_name: field_title
 entity_type: paragraph
 bundle: ixm_blocks_accordion_item
-label: Title
+label: Titolo
 description: ''
 required: true
 translatable: false

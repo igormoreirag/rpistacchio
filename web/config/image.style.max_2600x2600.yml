@@ -1,5 +1,5 @@
 uuid: 7cd097ef-3166-4a89-9b4a-80613bd4dea0
-langcode: en
+langcode: it
 status: true
 dependencies:
   enforced:
@@ -8,7 +8,7 @@ dependencies:
 _core:
   default_config_hash: dSe_F9sG58qVfOmRxHz8cmJcTWmuyqiIxWqyXll_wS4
 name: max_2600x2600
-label: 'Max 2600x2600'
+label: 'Massimo 2600x2600'
 effects:
   9b311dd1-0351-45a1-9500-cd069e4670cb:
     uuid: 9b311dd1-0351-45a1-9500-cd069e4670cb

@@ -2,13 +2,31 @@ uuid: 58ace1fe-84da-4eac-809a-269803b89549
 langcode: en
 status: false
 dependencies: {  }
-active_version: 5605369e3b7553a1
+active_version: 92e5fad26ae5af40
 versioned_properties:
   active:
     settings:
       default_settings:
         id: page_title_block
+        label: 'Titolo della pagina'
+        label_display: '0'
+        provider: core
+    fallback_metadata:
+      slot_definitions: null
+  5605369e3b7553a1:
+    settings:
+      default_settings:
+        id: page_title_block
         label: 'Page title'
+        label_display: '0'
+        provider: core
+    fallback_metadata:
+      slot_definitions: null
+  92e5fad26ae5af40:
+    settings:
+      default_settings:
+        id: page_title_block
+        label: 'Titolo della pagina'
         label_display: '0'
         provider: core
     fallback_metadata:
@@ -22,7 +40,7 @@ versioned_properties:
         provider: core
     fallback_metadata:
       slot_definitions: null
-label: 'Page title'
+label: 'Titolo della pagina'
 id: block.page_title_block
 provider: core
 source: block

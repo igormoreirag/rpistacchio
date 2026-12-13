@@ -1,5 +1,5 @@
 uuid: 58002d56-812a-43d8-8ef8-0dd98810744e
-langcode: en
+langcode: it
 status: true
 dependencies:
   enforced:
@@ -8,7 +8,7 @@ dependencies:
 _core:
   default_config_hash: 8rVcRXLnTAEoWs7zl8du-7RIUnayqUcGYnvb3JT21-o
 id: time_zones
-label: 'Time zones'
-category: 'Date and time'
+label: 'Fusi orari'
+category: 'Data e ora'
 likert: false
 options: ''

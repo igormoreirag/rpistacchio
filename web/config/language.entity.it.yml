@@ -1,0 +1,9 @@
+uuid: 2e11d34b-41a7-4b03-b988-12c263901a8f
+langcode: it
+status: true
+dependencies: {  }
+id: it
+label: Italian
+direction: ltr
+weight: -10
+locked: false

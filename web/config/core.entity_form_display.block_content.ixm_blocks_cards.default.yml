@@ -1,5 +1,5 @@
 uuid: a6a9d58e-b8c5-4506-8d66-8bd78a97d004
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -16,7 +16,9 @@ bundle: ixm_blocks_cards
 mode: default
 content:
   field_entity_reference_paragraph:
+    type: paragraphs
     weight: 26
+    region: content
     settings:
       title: Card
       title_plural: Cards
@@ -32,8 +34,6 @@ content:
         collapse_edit_all: collapse_edit_all
         duplicate: duplicate
     third_party_settings: {  }
-    type: paragraphs
-    region: content
   info:
     type: string_textfield
     weight: -5

@@ -1,5 +1,5 @@
 uuid: bf6c37da-5144-49ad-bd7d-558f2afecb5c
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -16,13 +16,13 @@ bundle: ixm_blocks_cards
 mode: default
 content:
   field_entity_reference_paragraph:
-    weight: 0
+    type: entity_reference_revisions_entity_view
     label: hidden
     settings:
       view_mode: default
       link: ''
     third_party_settings: {  }
-    type: entity_reference_revisions_entity_view
+    weight: 0
     region: content
 hidden:
   field_content_reference: true

@@ -1,5 +1,5 @@
 uuid: db4fe17a-79c4-4709-8757-12d0283e502f
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -8,7 +8,7 @@ dependencies:
     - obfuscate_email
 _core:
   default_config_hash: vpZysv3RHJjhYzq7O_q5q8mVlHdrSzKELmXyiX6RtV0
-name: 'Full HTML'
+name: 'HTML completo'
 format: full_html
 weight: -10
 filters:

@@ -1,5 +1,5 @@
 uuid: a3595fca-c9c4-41dc-a96a-ebf135890511
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -15,13 +15,13 @@ bundle: ixm_blocks_statistics
 mode: default
 content:
   field_entity_reference_paragraph:
-    weight: 0
+    type: entity_reference_revisions_entity_view
     label: above
     settings:
       view_mode: default
       link: ''
     third_party_settings: {  }
-    type: entity_reference_revisions_entity_view
+    weight: 0
     region: content
 hidden:
   langcode: true

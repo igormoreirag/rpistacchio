@@ -1,10 +1,10 @@
 uuid: 9030dfa5-cf17-411c-9a61-f90b9f5c1f90
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: viRP54gfVbiAJggsHB02B_iBsSqhc8KLC7lngFFBP5Q
 id: security
-label: Security
+label: Sicurezza
 description: ''
 weight: 4

@@ -1,5 +1,5 @@
 uuid: 04d00e6b-f933-4a08-8fed-bdafff979261
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: TtD7OuGskOsQfoGyxXkrdtllBpR37J19d5BMQDZWJgA
 id: user.compact
-label: Compact
+label: Compatto
 description: ''
 targetEntityType: user
 cache: true

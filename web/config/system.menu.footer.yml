@@ -1,10 +1,10 @@
 uuid: ad80ca9e-2c93-4a7e-8558-b8023c6f9f8c
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: 7yrlW5z9zdg2eBucB2GPqXKSMQfH9lSRSO4DbWF7AFc
 id: footer
-label: Footer
+label: 'Piè di pagina'
 description: 'Site information links'
 locked: true

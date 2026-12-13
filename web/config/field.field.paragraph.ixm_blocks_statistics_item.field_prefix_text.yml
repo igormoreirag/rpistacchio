@@ -1,5 +1,5 @@
 uuid: b0470751-ca4d-44e5-b08e-1c02dc4f050b
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -16,7 +16,7 @@ id: paragraph.ixm_blocks_statistics_item.field_prefix_text
 field_name: field_prefix_text
 entity_type: paragraph
 bundle: ixm_blocks_statistics_item
-label: Prefix
+label: Prefisso
 description: ''
 required: false
 translatable: false

@@ -1,10 +1,10 @@
 uuid: 06850655-6f46-45ab-b5ad-526f1ee491b4
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: QiKqQS_YGAT3Qr4vaAgZICJknm-MGCzt_xBAMqg-tRM
-name: 'Restricted HTML'
+name: 'HTML ristretto'
 format: restricted_html
 weight: -8
 filters:

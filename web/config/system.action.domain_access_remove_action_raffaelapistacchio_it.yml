@@ -1,0 +1,15 @@
+uuid: e657904c-9840-4dc3-b307-69b87d05e548
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.raffaelapistacchio_it
+  module:
+    - domain_access
+id: domain_access_remove_action_raffaelapistacchio_it
+label: 'Remove selected content from the raffaelapistacchio.it domain'
+type: node
+plugin: domain_access_remove_action
+configuration:
+  domain_id:
+    - raffaelapistacchio_it

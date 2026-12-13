@@ -1,0 +1,18 @@
+uuid: 2a529fa7-269f-4ae6-b506-2eb3ff15ca81
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_cards
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: block_content.ixm_blocks_cards
+target_entity_type_id: block_content
+target_bundle: ixm_blocks_cards
+default_langcode: site_default
+language_alterable: false

@@ -1,5 +1,5 @@
 uuid: 63db35eb-eb07-41a4-8d2a-57f9de456508
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -12,8 +12,8 @@ entity_type: paragraph
 type: string
 settings:
   max_length: 30
-  is_ascii: false
   case_sensitive: false
+  is_ascii: false
 module: core
 locked: false
 cardinality: 1

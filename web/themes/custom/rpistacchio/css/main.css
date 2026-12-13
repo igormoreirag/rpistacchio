@@ -931,8 +931,8 @@ input, select, textarea {
 		-webkit-user-select: none;
 		-ms-user-select: none;
 		user-select: none;
-		height: 20rem;
-		padding-bottom: 8rem;
+		height: 18rem;
+		padding-bottom: 6rem;
 		position: relative;
 		text-align: center;
 		z-index: 2;
@@ -1042,6 +1042,7 @@ input, select, textarea {
 		width: calc(100% - 4rem);
 		max-width: 72rem;
 		z-index: 2;
+    margin-top: 1rem;
 	}
 
 		#block-rpistacchio-main-menu ul.icons li a.icon:hover:before {
@@ -1951,3 +1952,35 @@ input, select, textarea {
 		}
 
 	}
+
+div.lang-switcher {
+  max-width: 72rem;
+  margin: 0 auto;
+  display: flex;
+  justify-content: flex-end;
+  text-decoration: none !important;
+
+  section {
+    border: 5px solid #ffffff;
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+  }
+
+  .language-switcher-language-url {
+    padding: 0;
+  }
+
+  .language-link {
+    font-family: "Source Sans Pro", Helvetica, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 900;
+    letter-spacing: 0.075em;
+    text-transform: uppercase;
+    color: #ffffff;
+    border-bottom: 0;
+  }
+
+  .nav-link.is-active {
+    background: rgba(255, 255, 255, 0.175);
+  }
+}

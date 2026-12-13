@@ -1,5 +1,5 @@
 uuid: 2b7a4b18-d3eb-4bfe-8c17-14584a4f5b06
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: N0RDBTqiK4dKoN4p4oW2j0SGWycdHyALUe9M-Ofp89U
 id: node_promote_action
-label: 'Promote content to front page'
+label: 'Promozione in prima pagina del contenuto'
 type: node
 plugin: node_promote_action
 configuration: {  }

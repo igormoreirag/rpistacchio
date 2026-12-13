@@ -1,5 +1,5 @@
 uuid: 37a7efd0-dcf1-4655-a290-7b8b65f8e00d
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,7 +17,7 @@ id: paragraph.ixm_blocks_ping_pong_item.field_links
 field_name: field_links
 entity_type: paragraph
 bundle: ixm_blocks_ping_pong_item
-label: Links
+label: Collegamenti
 description: ''
 required: false
 translatable: true

@@ -1,5 +1,5 @@
 uuid: b168a2b8-3299-4a5a-b954-9b9869f73240
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -18,7 +18,7 @@ base_field: id
 display:
   default:
     id: default
-    display_title: Master
+    display_title: Principale
     display_plugin: default
     position: 0
     display_options:
@@ -100,7 +100,7 @@ display:
           entity_type: section_library_template
           entity_field: image
           plugin_id: field
-          label: Image
+          label: Immagine
           exclude: false
           alter:
             alter_text: false
@@ -168,7 +168,7 @@ display:
           entity_type: null
           entity_field: label
           plugin_id: field
-          label: Label
+          label: Etichetta
           exclude: false
           alter:
             alter_text: false
@@ -232,7 +232,7 @@ display:
           entity_type: section_library_template
           entity_field: type
           plugin_id: field
-          label: Type
+          label: Tipo
           exclude: false
           alter:
             alter_text: false
@@ -361,7 +361,7 @@ display:
           entity_type: section_library_template
           entity_field: created
           plugin_id: field
-          label: Created
+          label: Creato
           exclude: false
           alter:
             alter_text: false
@@ -428,7 +428,7 @@ display:
           entity_type: section_library_template
           entity_field: changed
           plugin_id: field
-          label: Changed
+          label: Modificato
           exclude: false
           alter:
             alter_text: false
@@ -495,7 +495,7 @@ display:
           entity_type: section_library_template
           entity_field: user_id
           plugin_id: field
-          label: 'Authored by'
+          label: 'Creato da'
           exclude: false
           alter:
             alter_text: false
@@ -559,7 +559,7 @@ display:
           admin_label: ''
           entity_type: section_library_template
           plugin_id: entity_operations
-          label: 'Operations links'
+          label: 'Link operativi'
           exclude: false
           alter:
             alter_text: false
@@ -611,27 +611,27 @@ display:
           tags:
             next: ››
             previous: ‹‹
-            first: '« First'
-            last: 'Last »'
+            first: '« Prima'
+            last: 'Ultima »'
           expose:
             items_per_page: false
-            items_per_page_label: 'Items per page'
+            items_per_page_label: 'Voci per pagina'
             items_per_page_options: '5, 10, 25, 50'
             items_per_page_options_all: false
-            items_per_page_options_all_label: '- All -'
+            items_per_page_options_all_label: '- Tutto -'
             offset: false
-            offset_label: Offset
+            offset_label: Scostamento
           quantity: 9
       exposed_form:
         type: basic
         options:
-          submit_button: Filter
+          submit_button: Filtra
           reset_button: false
-          reset_button_label: Reset
-          exposed_sorts_label: 'Sort by'
+          reset_button_label: Ripristina
+          exposed_sorts_label: 'Ordina per'
           expose_sort_order: true
           sort_asc_label: Asc
-          sort_desc_label: Desc
+          sort_desc_label: Disc
       access:
         type: perm
         options:
@@ -685,7 +685,7 @@ display:
           exposed: true
           expose:
             operator_id: label_op
-            label: Label
+            label: Etichetta
             description: ''
             use_operator: false
             operator: label_op
@@ -726,7 +726,7 @@ display:
           exposed: true
           expose:
             operator_id: type_op
-            label: Type
+            label: Tipo
             description: null
             use_operator: false
             operator: type_op
@@ -741,7 +741,7 @@ display:
             placeholder: null
           is_grouped: true
           group_info:
-            label: Type
+            label: Tipo
             description: ''
             identifier: type
             optional: true
@@ -752,7 +752,7 @@ display:
             default_group_multiple: {  }
             group_items:
               1:
-                title: Section
+                title: Sezione
                 operator: '='
                 value: section
               2:
@@ -790,7 +790,7 @@ display:
       tags: {  }
   page_section_library:
     id: page_section_library
-    display_title: Page
+    display_title: Pagina
     display_plugin: page
     position: 1
     display_options:
