@@ -860,7 +860,7 @@ input, select, textarea {
 			opacity: 0;
 		}
 
-			body.is-preload #intro:not(.hidden) + #header + #block-rpistacchio-main-menu {
+			body.is-preload #intro:not(.hidden) + #header + .rpistacchio-menu-block {
 				-moz-transform: translateY(4rem);
 				-webkit-transform: translateY(4rem);
 				-ms-transform: translateY(4rem);
@@ -1022,7 +1022,7 @@ input, select, textarea {
 
 /* Nav */
 
-	#block-rpistacchio-main-menu {
+	.rpistacchio-menu-block {
 		color: #ffffff;
 		display: -moz-flex;
 		display: -webkit-flex;
@@ -1045,50 +1045,50 @@ input, select, textarea {
     margin-top: 1rem;
 	}
 
-		#block-rpistacchio-main-menu ul.icons li a.icon:hover:before {
+		.rpistacchio-menu-block ul.icons li a.icon:hover:before {
 			color: #199FD6;
 		}
 
-		#block-rpistacchio-main-menu ul.icons.alt li .icon:before {
+		.rpistacchio-menu-block ul.icons.alt li .icon:before {
 			box-shadow: inset 0 0 0 2px #ffffff;
 		}
 
-		#block-rpistacchio-main-menu ul.icons.alt li a.icon:hover:before {
+		.rpistacchio-menu-block ul.icons.alt li a.icon:hover:before {
 			box-shadow: inset 0 0 0 2px #199FD6;
 		}
 
-		#block-rpistacchio-main-menu a {
+		.rpistacchio-menu-block a {
 			color: #ffffff;
 			border-bottom-color: rgba(255, 255, 255, 0.5);
 		}
 
-			#block-rpistacchio-main-menu a:hover {
+			.rpistacchio-menu-block a:hover {
 				border-bottom-color: transparent;
 				color: #199FD6 !important;
 			}
 
-		#block-rpistacchio-main-menu strong, #block-rpistacchio-main-menu b {
+		.rpistacchio-menu-block strong, .rpistacchio-menu-block b {
 			color: #ffffff;
 		}
 
-		#block-rpistacchio-main-menu h1, #block-rpistacchio-main-menu h2, #block-rpistacchio-main-menu h3, #block-rpistacchio-main-menu h4, #block-rpistacchio-main-menu h5, #block-rpistacchio-main-menu h6 {
+		.rpistacchio-menu-block h1, .rpistacchio-menu-block h2, .rpistacchio-menu-block h3, .rpistacchio-menu-block h4, .rpistacchio-menu-block h5, .rpistacchio-menu-block h6 {
 			color: #ffffff;
 		}
 
-		#block-rpistacchio-main-menu blockquote {
+		.rpistacchio-menu-block blockquote {
 			border-left-color: #ffffff;
 		}
 
-		#block-rpistacchio-main-menu code {
+		.rpistacchio-menu-block code {
 			background: rgba(255, 255, 255, 0.075);
 			border-color: #ffffff;
 		}
 
-		#block-rpistacchio-main-menu hr {
+		.rpistacchio-menu-block hr {
 			border-bottom-color: #ffffff;
 		}
 
-		#block-rpistacchio-main-menu ul.links {
+		.rpistacchio-menu-block ul.links {
 			display: -moz-flex;
 			display: -webkit-flex;
 			display: -ms-flex;
@@ -1110,12 +1110,12 @@ input, select, textarea {
 			text-transform: uppercase;
 		}
 
-			#block-rpistacchio-main-menu ul.links li {
+			.rpistacchio-menu-block ul.links li {
 				display: block;
 				padding-left: 0;
 			}
 
-				#block-rpistacchio-main-menu ul.links li a {
+				.rpistacchio-menu-block ul.links li a {
 					-moz-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
 					-webkit-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
 					-ms-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
@@ -1126,24 +1126,24 @@ input, select, textarea {
 					padding: 0 2rem;
 				}
 
-					#block-rpistacchio-main-menu ul.links li a:hover {
+					.rpistacchio-menu-block ul.links li a:hover {
 						color: inherit !important;
 						background-color: rgba(255, 255, 255, 0.1);
 					}
 
-				#block-rpistacchio-main-menu ul.links li.active {
+				.rpistacchio-menu-block ul.links li.active {
 					background-color: #ffffff;
 				}
 
-					#block-rpistacchio-main-menu ul.links li.active a {
+					.rpistacchio-menu-block ul.links li.active a {
 						color: #1e252d;
 					}
 
-						#block-rpistacchio-main-menu ul.links li.active a:hover {
+						.rpistacchio-menu-block ul.links li.active a:hover {
 							color: #199FD6 !important;
 						}
 
-		#block-rpistacchio-main-menu ul.icons {
+		.rpistacchio-menu-block ul.icons {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
 			-ms-flex-grow: 0;
@@ -1157,7 +1157,7 @@ input, select, textarea {
 
 		@media screen and (max-width: 980px) {
 
-			#block-rpistacchio-main-menu {
+			.rpistacchio-menu-block {
 				display: none;
 			}
 
