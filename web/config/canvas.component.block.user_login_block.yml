@@ -4,13 +4,31 @@ status: false
 dependencies:
   module:
     - user
-active_version: d04497f93a2e2a15
+active_version: ab30f888a4d01a08
 versioned_properties:
   active:
     settings:
       default_settings:
         id: user_login_block
+        label: 'Accesso utente'
+        label_display: '0'
+        provider: user
+    fallback_metadata:
+      slot_definitions: null
+  d04497f93a2e2a15:
+    settings:
+      default_settings:
+        id: user_login_block
         label: 'User login'
+        label_display: '0'
+        provider: user
+    fallback_metadata:
+      slot_definitions: null
+  ab30f888a4d01a08:
+    settings:
+      default_settings:
+        id: user_login_block
+        label: 'Accesso utente'
         label_display: '0'
         provider: user
     fallback_metadata:
@@ -24,7 +42,7 @@ versioned_properties:
         provider: user
     fallback_metadata:
       slot_definitions: null
-label: 'User login'
+label: 'Accesso utente'
 id: block.user_login_block
 provider: user
 source: block

@@ -1,5 +1,5 @@
 uuid: 63f81577-9a82-41ae-b1d9-8d1e98f12837
-langcode: en
+langcode: it
 status: true
 dependencies:
   enforced:
@@ -8,7 +8,7 @@ dependencies:
 _core:
   default_config_hash: yxhG0JmQs2HT-Ro6ZeDQboDc9ZWR4GglflTtyoqxK4A
 id: gender
-label: Gender
+label: Sesso
 category: Demographic
 likert: false
 options: |

@@ -1,5 +1,5 @@
 uuid: ea0f035a-ae38-40c3-8ea8-3219203ff837
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -16,7 +16,7 @@ provider: null
 plugin: system_branding_block
 settings:
   id: system_branding_block
-  label: 'Site branding'
+  label: 'Branding del sito'
   label_display: '0'
   provider: system
   use_site_logo: true

@@ -1,5 +1,5 @@
 uuid: af382550-4250-4bc5-864c-ccc22121501e
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,7 +17,7 @@ id: block_content.ixm_blocks_accordion.body
 field_name: body
 entity_type: block_content
 bundle: ixm_blocks_accordion
-label: Body
+label: Corpo
 description: ''
 required: false
 translatable: true

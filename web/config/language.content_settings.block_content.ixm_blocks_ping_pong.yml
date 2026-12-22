@@ -1,0 +1,18 @@
+uuid: fb87f3cb-a98a-4e78-ab3a-1e042b5d437d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_ping_pong
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: block_content.ixm_blocks_ping_pong
+target_entity_type_id: block_content
+target_bundle: ixm_blocks_ping_pong
+default_langcode: site_default
+language_alterable: true

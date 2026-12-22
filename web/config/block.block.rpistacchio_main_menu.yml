@@ -1,5 +1,5 @@
 uuid: 714f0fa8-c4aa-4593-94a5-fe9e6f6f9dfc
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -18,7 +18,7 @@ provider: null
 plugin: 'system_menu_block:main'
 settings:
   id: 'system_menu_block:main'
-  label: 'Main navigation'
+  label: 'Navigazione principale'
   label_display: '0'
   provider: system
   level: 1

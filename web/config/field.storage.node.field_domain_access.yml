@@ -1,0 +1,25 @@
+uuid: 414c21b8-5b84-4604-9f4c-795ce8ebcb6c
+langcode: it
+status: true
+dependencies:
+  module:
+    - domain
+    - node
+  enforced:
+    module:
+      - domain_access
+_core:
+  default_config_hash: NMaXfffaoOhBnZCIYpQB0A08AFvuTV2TpqblBmCkLb4
+id: node.field_domain_access
+field_name: field_domain_access
+entity_type: node
+type: entity_reference
+settings:
+  target_type: domain
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

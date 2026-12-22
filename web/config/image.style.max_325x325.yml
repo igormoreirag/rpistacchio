@@ -1,5 +1,5 @@
 uuid: f913ed60-3c6c-4272-916d-571403b7ec6f
-langcode: en
+langcode: it
 status: true
 dependencies:
   enforced:
@@ -8,7 +8,7 @@ dependencies:
 _core:
   default_config_hash: NYdXGSUuntOsqPu-O1T_eMJudt12c2QecMq-URGl5TM
 name: max_325x325
-label: 'Max 325x325'
+label: 'Massimo 325x325'
 effects:
   cb842cc8-682f-42a6-bd05-5a1ac726f0d8:
     uuid: cb842cc8-682f-42a6-bd05-5a1ac726f0d8

@@ -5,7 +5,11 @@ session:
 url:
   source: path_prefix
   prefixes:
-    en: ''
+    en: en
+    it: ''
+    pt-br: pt
   domains:
     en: ''
+    it: ''
+    pt-br: ''
 selected_langcode: site_default

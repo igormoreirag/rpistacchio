@@ -1,0 +1,9 @@
+name: 'R Pistacchio site'
+type: module
+description: 'Site-specific hooks and one-time data fixes for raffaelapistacchio.it.'
+package: Custom
+core_version_requirement: ^11
+dependencies:
+  - drupal:canvas
+  - drupal:content_translation
+  - drupal:language

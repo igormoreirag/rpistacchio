@@ -1,5 +1,5 @@
 uuid: 8f29ecc4-0d21-4019-9ee2-77a8f39970ec
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -11,5 +11,5 @@ _core:
   default_config_hash: 2DRbP9J5-l1mtee6DspyUxft9gcnShq2UdPvqlezJDs
 id: ixm_blocks_carousel
 label: Carousel
-revision: 0
 description: 'A component for adding custom carousels.'
+revision: 0

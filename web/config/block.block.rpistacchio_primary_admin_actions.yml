@@ -1,5 +1,5 @@
 uuid: f7d4111f-b614-4cdb-b066-27035cc30020
-langcode: en
+langcode: it
 status: true
 dependencies:
   theme:
@@ -14,7 +14,7 @@ provider: null
 plugin: local_actions_block
 settings:
   id: local_actions_block
-  label: 'Primary admin actions'
+  label: 'Azioni di amministrazione principali'
   label_display: '0'
   provider: core
 visibility: {  }

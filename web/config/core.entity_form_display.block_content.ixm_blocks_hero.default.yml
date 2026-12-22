@@ -1,5 +1,5 @@
 uuid: 7c5cc867-2b8a-486f-bc65-0f8414d3379d
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -19,8 +19,8 @@ content:
     weight: 26
     region: content
     settings:
-      title: Paragraph
-      title_plural: Paragraphs
+      title: Paragrafo
+      title_plural: Paragrafi
       edit_mode: open
       closed_mode: summary
       autocollapse: none

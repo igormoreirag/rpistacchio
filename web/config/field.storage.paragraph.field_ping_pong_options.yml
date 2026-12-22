@@ -1,5 +1,5 @@
 uuid: 32404824-d973-45e9-9c28-90aedb2bb675
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -15,7 +15,7 @@ settings:
   allowed_values:
     -
       value: Reversed
-      label: Reversed
+      label: Invertito
   allowed_values_function: ''
 module: options
 locked: false

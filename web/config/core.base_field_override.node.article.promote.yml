@@ -13,10 +13,10 @@ bundle: article
 label: 'Promoted to front page'
 description: ''
 required: false
-translatable: false
+translatable: true
 default_value:
   -
-    value: 1
+    value: true
 default_value_callback: ''
 settings:
   on_label: 'On'

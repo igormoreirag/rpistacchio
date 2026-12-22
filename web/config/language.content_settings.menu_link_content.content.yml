@@ -1,0 +1,18 @@
+uuid: b92b1f89-3460-407e-8619-6de8a3572278
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.content
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: menu_link_content.content
+target_entity_type_id: menu_link_content
+target_bundle: content
+default_langcode: site_default
+language_alterable: false

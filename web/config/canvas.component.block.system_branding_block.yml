@@ -4,13 +4,37 @@ status: true
 dependencies:
   module:
     - system
-active_version: 32f795df10dee64e
+active_version: d369a22a31804aff
 versioned_properties:
   active:
     settings:
       default_settings:
         id: system_branding_block
+        label: 'Branding del sito'
+        label_display: '0'
+        provider: system
+        use_site_logo: true
+        use_site_name: true
+        use_site_slogan: true
+    fallback_metadata:
+      slot_definitions: null
+  32f795df10dee64e:
+    settings:
+      default_settings:
+        id: system_branding_block
         label: 'Site branding'
+        label_display: '0'
+        provider: system
+        use_site_logo: true
+        use_site_name: true
+        use_site_slogan: true
+    fallback_metadata:
+      slot_definitions: null
+  d369a22a31804aff:
+    settings:
+      default_settings:
+        id: system_branding_block
+        label: 'Branding del sito'
         label_display: '0'
         provider: system
         use_site_logo: true
@@ -30,7 +54,7 @@ versioned_properties:
         use_site_slogan: true
     fallback_metadata:
       slot_definitions: null
-label: 'Site branding'
+label: 'Branding del sito'
 id: block.system_branding_block
 provider: system
 source: block

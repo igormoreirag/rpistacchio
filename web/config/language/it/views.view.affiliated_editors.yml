@@ -1,0 +1,97 @@
+display:
+  default:
+    display_title: Principale
+    display_options:
+      exposed_form:
+        options:
+          submit_button: Filtra
+          reset_button_label: Ripristina
+          exposed_sorts_label: 'Ordina per'
+          sort_asc_label: Asc
+          sort_desc_label: Disc
+      pager:
+        options:
+          tags:
+            previous: '‹ Precedente'
+            next: 'Seguente ›'
+            first: '« Prima'
+            last: 'Ultima »'
+          expose:
+            items_per_page_label: 'Voci per pagina'
+            items_per_page_options_all_label: '- Tutto -'
+            offset_label: Scostamento
+      fields:
+        user_bulk_form:
+          label: 'Aggiornamento di massa'
+        name:
+          label: 'Nome utente'
+        status:
+          label: Stato
+          settings:
+            format_custom_true: Attivo
+            format_custom_false: Bloccato
+        roles_target_id:
+          label: Ruoli
+        field_domain_access:
+          separator: ', '
+        field_domain_all_affiliates:
+          separator: ', '
+        created:
+          label: 'Iscritto da'
+        access:
+          label: 'Ultimo accesso'
+        operations:
+          label: Operazioni
+        mail:
+          separator: ', '
+      filters:
+        roles_target_id:
+          expose:
+            label: Ruolo
+        permission:
+          expose:
+            label: Permesso
+        status:
+          group_info:
+            label: Stato
+            group_items:
+              1:
+                title: Attivo
+              2:
+                title: Bloccato
+      title: Persone
+      empty:
+        area_text_custom:
+          content: 'Nessuna persona disponibile.'
+      use_more_text: altro
+  page_1:
+    display_options:
+      menu:
+        title: Elenco
+      tab_options:
+        title: Persone
+        description: 'Gestisci profili utente, ruoli e permessi.'
+      arguments:
+        field_domain_access_target_id:
+          exception:
+            title: Tutti
+  page_2:
+    display_options:
+      filters:
+        roles_target_id:
+          expose:
+            label: Ruolo
+        permission:
+          expose:
+            label: Permesso
+        status:
+          group_info:
+            label: Stato
+            group_items:
+              1:
+                title: Attivo
+              2:
+                title: Bloccato
+        field_domain_access_target_id:
+          expose:
+            label: Dominio

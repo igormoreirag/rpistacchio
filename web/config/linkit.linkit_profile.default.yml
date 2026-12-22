@@ -1,12 +1,12 @@
 uuid: 2dfa18ef-9c06-4983-8ebd-7866649272f3
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
     - node
 _core:
   default_config_hash: 0Jw_BFJCCtWk187tIYvME58VFpYwPaAdrc4eRtAyHH0
-label: Default
+label: Predefinito
 id: default
 description: 'A default Linkit profile'
 matchers:
@@ -17,7 +17,7 @@ matchers:
       metadata: '[node:content-type:name] #[node:nid] | [node:created:medium] by [node:author]'
       bundles: {  }
       group_by_bundle: false
-      include_unpublished: false
       substitution_type: canonical
       limit: 100
+      include_unpublished: false
     weight: 0

@@ -1,10 +1,10 @@
 uuid: 06d204d6-cd20-4439-bd74-b4dd2b04d7c2
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: JLMwODO0epnA_H-jFlH9ezVfa5YBJniRv3MmLqYNl_Q
-name: 'Plain text'
+name: 'Testo semplice'
 format: plain_text
 weight: -7
 filters:

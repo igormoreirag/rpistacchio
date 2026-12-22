@@ -1,10 +1,10 @@
 uuid: d6020a41-66a4-4049-95a2-cc334728f86a
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: M7yqicYkU36hRy5p9drAaGBBihhUD1OyujFrAaQ93ZE
 id: html_time
-label: 'HTML Time'
+label: 'Ora HTML'
 locked: true
 pattern: 'H:i:s'

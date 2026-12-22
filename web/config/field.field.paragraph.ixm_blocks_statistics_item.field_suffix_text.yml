@@ -1,5 +1,5 @@
 uuid: 4d284a82-0706-4d84-ac7f-96606d291f44
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -16,7 +16,7 @@ id: paragraph.ixm_blocks_statistics_item.field_suffix_text
 field_name: field_suffix_text
 entity_type: paragraph
 bundle: ixm_blocks_statistics_item
-label: Suffix
+label: Suffisso
 description: ''
 required: false
 translatable: false

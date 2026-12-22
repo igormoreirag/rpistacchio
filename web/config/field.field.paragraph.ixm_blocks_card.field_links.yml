@@ -1,5 +1,5 @@
 uuid: 9cbc38ed-ef1f-4ba8-813c-f40b1195cc2d
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,7 +17,7 @@ id: paragraph.ixm_blocks_card.field_links
 field_name: field_links
 entity_type: paragraph
 bundle: ixm_blocks_card
-label: Links
+label: Collegamenti
 description: ''
 required: false
 translatable: true

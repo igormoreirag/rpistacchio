@@ -1,5 +1,5 @@
 uuid: db5f2164-fe73-46cb-b4c5-99e556e8dd7c
-langcode: en
+langcode: it
 status: true
 dependencies:
   theme:
@@ -14,7 +14,7 @@ provider: null
 plugin: local_tasks_block
 settings:
   id: local_tasks_block
-  label: 'Secondary tabs'
+  label: 'Schede secondarie'
   label_display: '0'
   provider: core
   primary: false

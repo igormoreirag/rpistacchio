@@ -1,0 +1,14 @@
+uuid: 1b4649a5-513f-4050-90d6-b82412dc83cf
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.raffaelapistacchio_it
+  module:
+    - domain_source
+id: domain_source_set_action.raffaelapistacchio_it
+label: 'Set content domain source value to the raffaelapistacchio.it domain'
+type: node
+plugin: domain_source_set_action
+configuration:
+  domain_id: raffaelapistacchio_it

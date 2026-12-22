@@ -1,0 +1,18 @@
+uuid: 5141046a-2c6f-4f39-bc0e-e6cc2b5933d9
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.ixm_blocks_carousel
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: block_content.ixm_blocks_carousel
+target_entity_type_id: block_content
+target_bundle: ixm_blocks_carousel
+default_langcode: site_default
+language_alterable: false

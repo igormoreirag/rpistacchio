@@ -1,0 +1,15 @@
+uuid: 64245ca9-e655-4209-a92f-30196c945857
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.raffaelapistacchio_it
+  module:
+    - domain_access
+id: domain_access_remove_editor_action_raffaelapistacchio_it
+label: 'Remove editors from the raffaelapistacchio.it domain'
+type: user
+plugin: domain_access_remove_editor_action
+configuration:
+  domain_id:
+    - raffaelapistacchio_it

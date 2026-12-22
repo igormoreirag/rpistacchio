@@ -1,5 +1,5 @@
 uuid: 01db340f-d6f6-4016-a06b-28a4bbe31e40
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -16,7 +16,7 @@ id: paragraph.ixm_blocks_carousel_item.field_title
 field_name: field_title
 entity_type: paragraph
 bundle: ixm_blocks_carousel_item
-label: Title
+label: Titolo
 description: ''
 required: false
 translatable: true

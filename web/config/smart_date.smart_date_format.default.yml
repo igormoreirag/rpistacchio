@@ -1,11 +1,11 @@
 uuid: 1265cb5b-30de-4cb6-8d0f-7271c14a3faa
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: QOzaA8j2871_aWBJyVZm_LqREilQnXZqRuk3HNANrEo
 id: default
-label: default
+label: predefinito
 date_format: 'D, M j Y'
 time_format: 'g:ia'
 time_hour_format: ga

@@ -1,11 +1,11 @@
 uuid: 7d17c354-5fbf-4c4a-b46a-399b5ea7cfb1
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: VWUWqwszm5ZaqT3frIPWjyyVmvmWnWMFRphkVXCl8t0
 id: image
-label: Image
+label: Immagine
 description: 'A locally hosted image file.'
 source: image
 queue_thumbnail_downloads: false

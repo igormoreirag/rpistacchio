@@ -1,0 +1,15 @@
+uuid: 485cdee6-d182-4d7e-8e1c-7c2faf4f0b99
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.raffaelapistacchio_it
+  module:
+    - domain_access
+id: domain_access_add_editor_action_raffaelapistacchio_it
+label: 'Add editors to the raffaelapistacchio.it domain'
+type: user
+plugin: domain_access_add_editor_action
+configuration:
+  domain_id:
+    - raffaelapistacchio_it

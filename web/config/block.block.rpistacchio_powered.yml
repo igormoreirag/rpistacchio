@@ -1,5 +1,5 @@
 uuid: 3ce3c4fd-8c0c-4b0d-8f7a-7778f188a884
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -16,7 +16,7 @@ provider: null
 plugin: system_powered_by_block
 settings:
   id: system_powered_by_block
-  label: 'Powered by Drupal'
+  label: 'Realizzato con Drupal'
   label_display: '0'
   provider: system
 visibility: {  }

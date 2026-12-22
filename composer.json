@@ -25,6 +25,7 @@
         "drupal/bootstrap_styles": "^1.2",
         "drupal/canvas": "^1.14",
         "drupal/canvas_full_html": "^1.0",
+        "drupal/canvas_translate": "^1.0@beta",
         "drupal/cgs": "^1.1",
         "drupal/chosen": "^5.0",
         "drupal/ckeditor5_paste_filter": "^1.1",
@@ -146,9 +147,6 @@
 		},
 		"drupal/ckeditor_insert_blocks": {
 			"Insert block filter never processes blocks (#3626871)": "patches/ckeditor_insert_blocks-live-render.patch"
-		},
-		"drupal/cgs": {
-			"Use the light image style for section background images": "patches/cgs-section-light-image-style.patch"
 		},
 		"drupal/animated_sdc": {
 			"Use Canvas native color props for FAQ Bubble": "patches/animated_sdc-faq-bubble-canvas-color.patch"

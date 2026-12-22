@@ -1,5 +1,5 @@
 uuid: d62737d4-f4de-4647-8554-df56762cb91a
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -16,7 +16,7 @@ provider: null
 plugin: system_main_block
 settings:
   id: system_main_block
-  label: 'Main page content'
+  label: 'Contenuto della pagina principale'
   label_display: '0'
   provider: system
 visibility: {  }

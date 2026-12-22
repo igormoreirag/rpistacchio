@@ -1,0 +1,14 @@
+uuid: 54dde2e3-8bf2-40de-8f70-aad2c5260a38
+langcode: it
+status: true
+dependencies:
+  module:
+    - domain_source
+_core:
+  default_config_hash: cAUk1GKbk_DG2grdpqFRgUxq4k1WxGPHT-svudYYHtk
+id: domain_source_unset_action
+label: 'Unset domain source value'
+type: node
+plugin: domain_source_unset_action
+configuration:
+  domain_id: ''

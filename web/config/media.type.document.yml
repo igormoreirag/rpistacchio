@@ -1,11 +1,11 @@
 uuid: a228254d-517e-4c50-987d-f59a9886ddc9
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: QgF3JDg2h0tf2gaqzc4mNvlHttNkUpmxk1LZefP82hE
 id: document
-label: Document
+label: Documento
 description: 'A locally hosted document, such as a PDF file.'
 source: file
 queue_thumbnail_downloads: false

@@ -4,13 +4,31 @@ status: false
 dependencies:
   module:
     - navigation
-active_version: 5d4be6131e6fe4a6
+active_version: a5e2a8a38ec4bfd4
 versioned_properties:
   active:
     settings:
       default_settings:
         id: navigation_user
+        label: Utente
+        label_display: '0'
+        provider: navigation
+    fallback_metadata:
+      slot_definitions: null
+  5d4be6131e6fe4a6:
+    settings:
+      default_settings:
+        id: navigation_user
         label: User
+        label_display: '0'
+        provider: navigation
+    fallback_metadata:
+      slot_definitions: null
+  a5e2a8a38ec4bfd4:
+    settings:
+      default_settings:
+        id: navigation_user
+        label: Utente
         label_display: '0'
         provider: navigation
     fallback_metadata:
@@ -24,7 +42,7 @@ versioned_properties:
         provider: navigation
     fallback_metadata:
       slot_definitions: null
-label: User
+label: Utente
 id: block.navigation_user
 provider: navigation
 source: block

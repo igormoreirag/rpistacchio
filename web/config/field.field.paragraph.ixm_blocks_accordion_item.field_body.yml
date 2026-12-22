@@ -1,5 +1,5 @@
 uuid: f49afa6c-a5d2-4ba4-86ed-e233a17e0c5d
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,7 +17,7 @@ id: paragraph.ixm_blocks_accordion_item.field_body
 field_name: field_body
 entity_type: paragraph
 bundle: ixm_blocks_accordion_item
-label: Body
+label: Corpo
 description: ''
 required: true
 translatable: false

@@ -1,10 +1,10 @@
 uuid: a2ca9bb7-e1c9-4ef3-8b28-aaaa06884ac2
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: Q2Ra3jfoIVk0f3SjxJX61byRQFVBAbpzYDQOiY-kno8
 id: main
-label: 'Main navigation'
+label: 'Navigazione principale'
 description: 'Site section links'
 locked: true

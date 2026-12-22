@@ -1,5 +1,5 @@
 uuid: 6fc5852f-d07e-49c1-9860-0779ee8ee8ab
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,7 +17,7 @@ id: paragraph.ixm_blocks_card.field_body
 field_name: field_body
 entity_type: paragraph
 bundle: ixm_blocks_card
-label: Body
+label: Corpo
 description: ''
 required: false
 translatable: true

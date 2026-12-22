@@ -1,5 +1,5 @@
 uuid: 762c0e40-9f86-444f-8dda-3fd3b89ac1f7
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,7 +17,7 @@ id: paragraph.ixm_blocks_ping_pong_item.field_body
 field_name: field_body
 entity_type: paragraph
 bundle: ixm_blocks_ping_pong_item
-label: Body
+label: Corpo
 description: ''
 required: false
 translatable: true

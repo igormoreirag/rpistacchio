@@ -1,12 +1,12 @@
 uuid: 0d3644ca-a1c0-4d7d-ae31-fff433873223
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
     - editor
 _core:
   default_config_hash: mclCbTlJwWJORez4Y1eX2MqA0aGjSMAoJb3TaBABcK8
-name: 'Basic HTML'
+name: 'HTML di base'
 format: basic_html
 weight: -9
 filters:

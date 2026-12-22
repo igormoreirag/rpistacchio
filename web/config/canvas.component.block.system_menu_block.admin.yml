@@ -6,13 +6,37 @@ dependencies:
     - system.menu.admin
   module:
     - system
-active_version: 3405615e4b6a8ad1
+active_version: 31da7fae924a0449
 versioned_properties:
   active:
     settings:
       default_settings:
         id: 'system_menu_block:admin'
+        label: Amministrazione
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+  3405615e4b6a8ad1:
+    settings:
+      default_settings:
+        id: 'system_menu_block:admin'
         label: Administration
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+  31da7fae924a0449:
+    settings:
+      default_settings:
+        id: 'system_menu_block:admin'
+        label: Amministrazione
         label_display: '0'
         provider: system
         level: 1
@@ -32,7 +56,7 @@ versioned_properties:
         expand_all_items: false
     fallback_metadata:
       slot_definitions: null
-label: Administration
+label: Amministrazione
 id: block.system_menu_block.admin
 provider: system
 source: block

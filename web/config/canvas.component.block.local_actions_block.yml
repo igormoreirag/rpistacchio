@@ -2,13 +2,31 @@ uuid: f8bc7a41-5db9-4ff1-ad94-9b235cac5e47
 langcode: en
 status: false
 dependencies: {  }
-active_version: 7ce7ad8e227e5892
+active_version: b486d1fdcc11ab68
 versioned_properties:
   active:
     settings:
       default_settings:
         id: local_actions_block
+        label: 'Azioni di amministrazione principali'
+        label_display: '0'
+        provider: core
+    fallback_metadata:
+      slot_definitions: null
+  7ce7ad8e227e5892:
+    settings:
+      default_settings:
+        id: local_actions_block
         label: 'Primary admin actions'
+        label_display: '0'
+        provider: core
+    fallback_metadata:
+      slot_definitions: null
+  b486d1fdcc11ab68:
+    settings:
+      default_settings:
+        id: local_actions_block
+        label: 'Azioni di amministrazione principali'
         label_display: '0'
         provider: core
     fallback_metadata:
@@ -22,7 +40,7 @@ versioned_properties:
         provider: core
     fallback_metadata:
       slot_definitions: null
-label: 'Primary admin actions'
+label: 'Azioni di amministrazione principali'
 id: block.local_actions_block
 provider: core
 source: block

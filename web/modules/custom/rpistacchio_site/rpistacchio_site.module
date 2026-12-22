@@ -1,0 +1,112 @@
+<?php
+
+/**
+ * @file
+ * Site-specific helpers for the R Pistacchio site.
+ */
+
+/**
+ * Makes Italian the default translation of the legacy Canvas home page.
+ *
+ * Canvas page 1 was authored while English was the site default. Both the
+ * English default translation and the Italian translation exist and contain
+ * content, so changing the default requires swapping the translation flags
+ * directly: the entity API refuses to change an entity's default language to a
+ * language for which a translation already exists.
+ *
+ * @return string
+ *   A status message describing the outcome.
+ */
+function _rpistacchio_site_make_italian_default_translation(): string {
+  $entity_type = 'canvas_page';
+  $storage = \Drupal::entityTypeManager()->getStorage($entity_type);
+
+  // Resolve by UUID first so this also works when the entity ID differs
+  // between environments.
+  $entities = $storage->loadByProperties([
+    'uuid' => '220ec7fd-0ad7-4f17-8d0f-456e40f223e5',
+  ]);
+  $entity = reset($entities) ?: $storage->load(1);
+
+  if (!$entity) {
+    return 'Legacy Canvas home page not found; nothing to do.';
+  }
+
+  $id = (int) $entity->id();
+  if ($entity->language()->getId() === 'it') {
+    return sprintf('Canvas page %d already defaults to Italian; nothing to do.', $id);
+  }
+  if (!$entity->hasTranslation('en') || !$entity->hasTranslation('it')) {
+    return sprintf('Canvas page %d is missing an English or Italian translation; nothing to do.', $id);
+  }
+
+  $revision_id = (int) $entity->getRevisionId();
+  $database = \Drupal::database();
+  $transaction = $database->startTransaction();
+
+  try {
+    // The entity's default language.
+    $database->update($entity_type)
+      ->fields(['langcode' => 'it'])
+      ->condition('id', $id)
+      ->execute();
+
+    // Current translation data: swap the default flag and source language.
+    $database->update($entity_type . '_field_data')
+      ->fields([
+        'default_langcode' => 0,
+        'content_translation_source' => 'it',
+      ])
+      ->condition('id', $id)
+      ->condition('langcode', 'en')
+      ->execute();
+
+    $database->update($entity_type . '_field_data')
+      ->fields([
+        'default_langcode' => 1,
+        'content_translation_source' => 'und',
+      ])
+      ->condition('id', $id)
+      ->condition('langcode', 'it')
+      ->execute();
+
+    // Current revision data.
+    $database->update($entity_type . '_field_revision')
+      ->fields([
+        'default_langcode' => 0,
+        'content_translation_source' => 'it',
+      ])
+      ->condition('id', $id)
+      ->condition('revision_id', $revision_id)
+      ->condition('langcode', 'en')
+      ->execute();
+
+    $database->update($entity_type . '_field_revision')
+      ->fields([
+        'default_langcode' => 1,
+        'content_translation_source' => 'und',
+      ])
+      ->condition('id', $id)
+      ->condition('revision_id', $revision_id)
+      ->condition('langcode', 'it')
+      ->execute();
+
+    // Default language recorded on the current revision.
+    $database->update($entity_type . '_revision')
+      ->fields(['langcode' => 'it'])
+      ->condition('id', $id)
+      ->condition('revision_id', $revision_id)
+      ->execute();
+  }
+  catch (\Throwable $e) {
+    $transaction->rollBack();
+    throw $e;
+  }
+
+  $storage->resetCache([$id]);
+  \Drupal::service('cache_tags.invalidator')->invalidateTags([
+    $entity_type . ':' . $id,
+  ]);
+
+  return sprintf('Canvas page %d now defaults to Italian (revision %d).', $id, $revision_id);
+}

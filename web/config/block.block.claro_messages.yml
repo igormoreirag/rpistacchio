@@ -1,5 +1,5 @@
 uuid: e2261662-981b-48da-90db-20776f72d836
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -16,7 +16,7 @@ provider: null
 plugin: system_messages_block
 settings:
   id: system_messages_block
-  label: 'Status messages'
+  label: 'Messaggi di stato'
   label_display: '0'
   provider: system
 visibility: {  }

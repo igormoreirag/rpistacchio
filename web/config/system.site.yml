@@ -1,6 +1,6 @@
 _core:
   default_config_hash: ijfbzDTN4CbE7Sr-6ubWzy_t1vH4OtU1doNCLssVz-4
-langcode: en
+langcode: it
 uuid: bafd5aad-b7d6-4e1d-a92e-c7e4105cd14c
 name: 'Dott ssa. Raffaela Pistacchio - raffaelapistacchio.it'
 mail: igormoreirag@gmail.com
@@ -11,5 +11,5 @@ page:
   front: /benvenuti
 admin_compact_mode: false
 weight_select_max: 100
-default_langcode: en
+default_langcode: it
 mail_notification: null

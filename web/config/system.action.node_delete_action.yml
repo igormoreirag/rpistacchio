@@ -1,5 +1,5 @@
 uuid: 08e955bd-d853-402b-9864-7dc69b0dd909
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: t43OqwzP3CTbcAagSsWKNy6KwMm_zShXo3c4-So6rQg
 id: node_delete_action
-label: 'Delete content'
+label: 'Cancella il contenuto'
 type: node
 plugin: 'entity:delete_action:node'
 configuration: {  }

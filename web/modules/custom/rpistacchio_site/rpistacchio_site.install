@@ -1,0 +1,14 @@
+<?php
+
+/**
+ * @file
+ * Install hooks for the R Pistacchio site module.
+ */
+
+/**
+ * Implements hook_install().
+ */
+function rpistacchio_site_install(): void {
+  $message = _rpistacchio_site_make_italian_default_translation();
+  \Drupal::logger('rpistacchio_site')->notice($message);
+}

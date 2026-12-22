@@ -1,5 +1,5 @@
 uuid: 21953769-56ad-425a-9cbe-900967ec2578
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,7 +17,7 @@ id: paragraph.ixm_blocks_carousel_item.field_body
 field_name: field_body
 entity_type: paragraph
 bundle: ixm_blocks_carousel_item
-label: Body
+label: Corpo
 description: ''
 required: false
 translatable: true

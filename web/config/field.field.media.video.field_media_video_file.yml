@@ -1,23 +1,29 @@
 uuid: 8d77f01d-d9db-4cd8-a243-f85ea0bdfc16
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
     - field.storage.media.field_media_video_file
     - media.type.video
   module:
+    - content_translation
     - field_config_cardinality
     - file
 third_party_settings:
   field_config_cardinality:
     display_all_field_instances: false
+  content_translation:
+    translation_sync:
+      target_id: target_id
+      display: display
+      description: description
 _core:
   default_config_hash: 6kMMjmk2r_csGQ52qI9BUaO8r_oAzNLbxlclaj-JlDQ
 id: media.video.field_media_video_file
 field_name: field_media_video_file
 entity_type: media
 bundle: video
-label: 'Video file'
+label: 'File video'
 description: ''
 required: true
 translatable: true

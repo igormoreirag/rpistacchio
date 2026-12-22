@@ -1,10 +1,10 @@
 uuid: 370b29b9-b189-4dbf-9078-f1ec1e974e1a
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: Z7KuCUwM_WdTNvLcoltuX3_8d-s-8FZkTN6KgNwF0eM
 id: html_month
-label: 'HTML Month'
+label: 'Mese HTML'
 locked: true
 pattern: Y-m

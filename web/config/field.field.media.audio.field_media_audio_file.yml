@@ -1,23 +1,29 @@
 uuid: b40e8247-19b1-4840-990a-a101570db6c4
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
     - field.storage.media.field_media_audio_file
     - media.type.audio
   module:
+    - content_translation
     - field_config_cardinality
     - file
 third_party_settings:
   field_config_cardinality:
     display_all_field_instances: false
+  content_translation:
+    translation_sync:
+      target_id: target_id
+      display: display
+      description: description
 _core:
   default_config_hash: UlZPIbHcLyNqGY5bvydCTijGcKDmwn4Fo8oYZT85wlk
 id: media.audio.field_media_audio_file
 field_name: field_media_audio_file
 entity_type: media
 bundle: audio
-label: 'Audio file'
+label: 'File audio'
 description: ''
 required: true
 translatable: true

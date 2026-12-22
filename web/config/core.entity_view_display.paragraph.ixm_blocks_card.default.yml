@@ -1,5 +1,5 @@
 uuid: 6cab8fd6-4b85-4794-bb03-06f1d1d53b66
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -19,14 +19,14 @@ bundle: ixm_blocks_card
 mode: default
 content:
   field_body:
-    weight: 2
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    type: text_default
+    weight: 2
     region: content
   field_links:
-    weight: 3
+    type: link
     label: hidden
     settings:
       trim_length: 80
@@ -35,23 +35,23 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    type: link
+    weight: 3
     region: content
   field_media_element:
-    weight: 1
+    type: entity_reference_label
     label: hidden
     settings:
       link: true
     third_party_settings: {  }
-    type: entity_reference_label
+    weight: 1
     region: content
   field_title:
-    weight: 0
+    type: string
     label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    type: string
+    weight: 0
     region: content
 hidden:
   search_api_excerpt: true

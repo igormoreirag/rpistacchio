@@ -1,5 +1,5 @@
 uuid: 509f5220-5e6b-4054-99c8-f14c573ca7ff
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: FrZy1tmuXJcOxhXlBoI1Hsnen5TT-9OCC1iolWH84go
 id: media_delete_action
-label: 'Delete media'
+label: 'Elimina media'
 type: media
 plugin: 'entity:delete_action:media'
 configuration: {  }

@@ -1,5 +1,5 @@
 uuid: 12f02bb5-8d02-4e07-880a-0c0f2a9cff8b
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
@@ -8,9 +8,9 @@ id: blb_col_2_75_25
 layout_id: blb_col_2
 label: '75% 25%'
 structure: '9 3'
-default_breakpoints: null
 breakpoints:
   desktop: desktop
   tablet: tablet
   mobile: mobile
+default_breakpoints: null
 weight: -8

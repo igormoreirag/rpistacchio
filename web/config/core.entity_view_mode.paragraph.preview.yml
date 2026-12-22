@@ -1,5 +1,5 @@
 uuid: 96c7fdf5-81f5-4265-9f6c-0003403d0ff7
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: h3BeHVei4Lnyqbkao3YiF4KqoY-DhRvUNfEgKG8Rgjg
 id: paragraph.preview
-label: Preview
+label: Anteprima
 description: null
 targetEntityType: paragraph
 cache: true

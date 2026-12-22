@@ -1,0 +1,11 @@
+uuid: 032a5604-2eda-4d95-b38f-1a47f8fa1e9e
+langcode: en
+status: true
+dependencies:
+  module:
+    - section_library
+id: section_library_template.section_library_template
+target_entity_type_id: section_library_template
+target_bundle: section_library_template
+default_langcode: site_default
+language_alterable: false

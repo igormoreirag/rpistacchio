@@ -1,10 +1,10 @@
 uuid: 6b7dd9b0-c404-4d90-a776-e4b6fa4ec708
-langcode: en
+langcode: it
 status: true
 dependencies: {  }
 _core:
   default_config_hash: q7pDV2d9qFh1IVqvymOxUUYGSziZDeg961wURC0cSLs
 id: medium
-label: 'Default medium date'
+label: 'Formato predefinito data media'
 locked: false
 pattern: 'D, j M Y - H:i'

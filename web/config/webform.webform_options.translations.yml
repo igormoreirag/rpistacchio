@@ -1,5 +1,5 @@
 uuid: ed33f70b-4418-4fa9-969d-552d1626a76b
-langcode: en
+langcode: it
 status: true
 dependencies:
   enforced:
@@ -8,7 +8,7 @@ dependencies:
 _core:
   default_config_hash: Mb_L3vE-0IBZH5s2rjpk2LNn0QHClQP9AARQdCmVLt4
 id: translations
-label: Translations
-category: Language
+label: Traduzioni
+category: Lingua
 likert: false
 options: ''

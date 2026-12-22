@@ -1,0 +1,9 @@
+uuid: c8f966f3-1e03-4d28-8689-c546ba8348de
+langcode: it
+status: true
+dependencies: {  }
+id: pt-br
+label: 'Portuguese, Brazil'
+direction: ltr
+weight: -8
+locked: false

@@ -1,5 +1,5 @@
 uuid: fe9f7c99-4d62-4f9a-bf2e-981dea2bda02
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -16,19 +16,19 @@ bundle: ixm_blocks_accordion_item
 mode: default
 content:
   field_body:
-    weight: 0
+    type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    type: text_default
+    weight: 0
     region: content
   field_title:
-    weight: 1
+    type: string
     label: above
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    type: string
+    weight: 1
     region: content
 hidden:
   search_api_excerpt: true

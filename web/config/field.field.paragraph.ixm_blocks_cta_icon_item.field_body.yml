@@ -1,5 +1,5 @@
 uuid: e29ebddd-0fb7-40cb-b771-c7e3098b75d6
-langcode: en
+langcode: it
 status: true
 dependencies:
   config:
@@ -17,7 +17,7 @@ id: paragraph.ixm_blocks_cta_icon_item.field_body
 field_name: field_body
 entity_type: paragraph
 bundle: ixm_blocks_cta_icon_item
-label: Body
+label: Corpo
 description: ''
 required: false
 translatable: true

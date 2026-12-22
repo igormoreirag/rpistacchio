@@ -1,0 +1,64 @@
+display:
+  default:
+    display_title: Principale
+    display_options:
+      fields:
+        id:
+          label: ID
+          separator: ', '
+        image__target_id:
+          label: Immagine
+          separator: ', '
+        label:
+          label: Etichetta
+          separator: ', '
+        type:
+          label: Tipo
+          separator: ', '
+        entity_id:
+          separator: ', '
+        created:
+          label: Creato
+          separator: ', '
+        changed:
+          label: Modificato
+          separator: ', '
+        user_id:
+          label: 'Creato da'
+          separator: ', '
+        operations:
+          label: 'Link operativi'
+      pager:
+        options:
+          tags:
+            next: ››
+            previous: ‹‹
+            first: '« Prima'
+            last: 'Ultima »'
+          expose:
+            items_per_page_label: 'Voci per pagina'
+            items_per_page_options_all_label: '- Tutto -'
+            offset_label: Scostamento
+      exposed_form:
+        options:
+          submit_button: Filtra
+          reset_button_label: Ripristina
+          exposed_sorts_label: 'Ordina per'
+          sort_asc_label: Asc
+          sort_desc_label: Disc
+      filters:
+        label:
+          expose:
+            label: Etichetta
+        type:
+          expose:
+            label: Tipo
+          group_info:
+            label: Tipo
+            group_items:
+              1:
+                title: Sezione
+              2:
+                title: Template
+  page_section_library:
+    display_title: Pagina

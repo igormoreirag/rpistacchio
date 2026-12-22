@@ -1,5 +1,5 @@
 uuid: ee25ef5f-7c7f-4993-94a7-5edbaa8114b8
-langcode: en
+langcode: it
 status: true
 dependencies:
   module:
@@ -11,5 +11,5 @@ _core:
   default_config_hash: ndywoBvczHsnH0RlG9nPxWvXdTPci3wx9gWKPSoIVkE
 id: ixm_blocks_statistics
 label: Statistics
-revision: 0
 description: 'A component for adding custom Statistics.'
+revision: 0
