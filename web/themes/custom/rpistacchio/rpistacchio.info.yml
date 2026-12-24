@@ -6,6 +6,7 @@ base theme: bootstrap
 
 libraries:
   - rpistacchio/global-styling
+  - custom_base_theme_config/theme_css_variables
 
 libraries-extend:
   core/drupal.dialog:

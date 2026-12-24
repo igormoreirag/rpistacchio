@@ -1,0 +1,46 @@
+_core:
+  default_config_hash: g0a6LBuzcRJPyB_8xwmpsm_5b7JM3_WR8J98XJFV7og
+allow_custom_color_selection: true
+color_palette:
+  default:
+    black: '#000000'
+    white: '#ffffff'
+    gray-100: '#f7f7f7'
+    gray-200: '#eeeeee'
+    gray-300: '#dddddd'
+    gray-400: '#bbbbbb'
+    gray-500: '#999999'
+    gray-700: '#444444'
+    gray-900: '#111111'
+  primary_color: {  }
+  background_color: {  }
+  text_color: {  }
+  link_color: {  }
+  link_hover_color: {  }
+  heading_color: {  }
+  secondary_background_color: {  }
+  secondary_background_text_color: {  }
+  secondary_background_link_color: {  }
+  secondary_background_link_hover_color: {  }
+  secondary_background_heading_color: {  }
+  input_background_color: {  }
+  section_content_color: {  }
+  header_color: {  }
+  navigation_link_color: {  }
+  navigation_link_hover_color: {  }
+  navigation_dropdown_link_color: {  }
+  navigation_dropdown_link_hover_color: {  }
+  navigation_dropdown_background_color: {  }
+  card_background_color: {  }
+  card_text_color:
+    black: '#000000'
+    white: '#ffffff'
+    gray-100: '#f7f7f7'
+  legacy_card_background_color: {  }
+  legacy_card_text_color: {  }
+  footer_color: {  }
+  footer_section_color: {  }
+  footer_text_color: {  }
+  footer_link_color: {  }
+  footer_link_hover_color: {  }
+  footer_heading_color: {  }
