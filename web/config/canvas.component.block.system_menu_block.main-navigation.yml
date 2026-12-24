@@ -1,0 +1,27 @@
+uuid: 7940f129-6811-4c96-8659-a31fe0ac964e
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.main-navigation
+  module:
+    - system
+active_version: 1a84f9069f094c0b
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:main-navigation'
+        label: 'Main navigation'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: 'Main navigation'
+id: block.system_menu_block.main-navigation
+provider: system
+source: block
+source_local_id: 'system_menu_block:main-navigation'

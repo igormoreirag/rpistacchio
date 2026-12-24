@@ -7,13 +7,11 @@ display:
       fields:
         filename:
           label: Nome
-          separator: ', '
         filemime:
           label: 'Tipo MIME'
         filesize:
           label: Tamanho
         status:
-          label: Status
           settings:
             format_custom_false: Temporário
             format_custom_true: Permanente
@@ -46,9 +44,6 @@ display:
         filemime:
           expose:
             label: 'Tipo MIME'
-        status:
-          expose:
-            label: Status
   page_1:
     display_options:
       menu:

@@ -1,3 +1,6 @@
+consentModal:
+  privacyPolicy:
+    url: 'internal:/privacy'
 consentNotice:
   learnMore: Personalizar
 ok: Aceitar

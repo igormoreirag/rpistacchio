@@ -1,0 +1,413 @@
+uuid: a9fe2147-b3b9-4b17-89bd-bc0d099d1886
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.animated_sdc.faq-bubble
+    - canvas.component.sdc.animated_sdc.faq-bubble-item
+    - canvas.component.sdc.animated_sdc.heading
+    - canvas.component.sdc.bootstrap.container
+    - canvas.component.sdc.cgs.column
+    - canvas.component.sdc.cgs.section
+    - canvas.component.sdc.rpistacchio.banner_cta
+    - canvas.component.sdc.rpistacchio.long-text
+    - canvas.component.sdc.rpistacchio.split-text
+    - field.field.media.image.field_media_image
+    - filter.format.canvas_full_html
+    - image.style.canvas_parametrized_width
+    - media.type.image
+  content:
+    - 'file:file:7ddd820e-938e-4ad7-b375-7a771d33e09d'
+    - 'file:file:b2cb0708-6da9-4bbb-91e5-5fae93e1c640'
+    - 'media:image:44792fd8-6594-46f4-881b-4f1eaa03e086'
+    - 'media:image:d3b36e17-554c-41ea-af7a-ff4ac3212369'
+  module:
+    - file
+    - media
+    - options
+    - text
+id: homepattern
+label: 'Home pattern'
+component_tree:
+  '0:293ec240-65f9-4aa3-a4c0-81a07fdc43f6':
+    uuid: 293ec240-65f9-4aa3-a4c0-81a07fdc43f6
+    component_id: sdc.bootstrap.container
+    component_version: 623fb6b398ae496c
+    inputs: {  }
+  '0:content:0:2879576e-debc-42a8-8ca3-ca5f31d23aac':
+    parent_uuid: 293ec240-65f9-4aa3-a4c0-81a07fdc43f6
+    slot: content
+    uuid: 2879576e-debc-42a8-8ca3-ca5f31d23aac
+    component_id: sdc.cgs.section
+    component_version: 1519d8d50ae92ff2
+    inputs:
+      type: boxed
+      html_tag: section
+      show_grid: false
+      remove_gutter: false
+      gap: 3
+      margin_top: 0
+      margin_bottom: 2
+      padding_top: 0
+      padding_bottom: 3
+  '0:content:0:columns:0:238fb321-52ff-4cfa-9e73-5e7fca66fead':
+    parent_uuid: 2879576e-debc-42a8-8ca3-ca5f31d23aac
+    slot: columns
+    uuid: 238fb321-52ff-4cfa-9e73-5e7fca66fead
+    component_id: sdc.cgs.column
+    component_version: ede2bf4eb770e442
+    inputs:
+      start_mobile: 1
+      span_mobile: 12
+      start_tablet: 1
+      span_tablet: 12
+      start_desktop: 2
+      span_desktop: 10
+      start_large_desktop: 2
+      span_large_desktop: 10
+  '0:content:0:columns:0:content:0:03ea85ea-39a0-4bc0-8687-e62f9650c087':
+    parent_uuid: 238fb321-52ff-4cfa-9e73-5e7fca66fead
+    slot: content
+    uuid: 03ea85ea-39a0-4bc0-8687-e62f9650c087
+    component_id: sdc.rpistacchio.split-text
+    component_version: 1a8ee7782ae390d3
+    inputs:
+      text: 'Dalla prevenzione ai trattamenti specialistici, offriamo soluzioni odontoiatriche moderne e sicure, mettendo sempre al centro il benessere e le esigenze di ogni paziente.'
+      tag: p
+      text_color: default
+      align: center
+  '0:content:1:columns:0:a2f34ba9-8434-42c1-98d6-3eb64113027d':
+    parent_uuid: eb55bcff-938d-41e0-ab94-ddac1771ff78
+    slot: columns
+    uuid: a2f34ba9-8434-42c1-98d6-3eb64113027d
+    component_id: sdc.cgs.column
+    component_version: ede2bf4eb770e442
+    inputs:
+      start_mobile: 1
+      span_mobile: 12
+      start_tablet: 1
+      span_tablet: 12
+      start_desktop: 1
+      span_desktop: 12
+      start_large_desktop: 1
+      span_large_desktop: 12
+  '0:content:1:columns:0:content:0:6641d5af-fbce-418d-b9b6-8aa2556f5ffb':
+    parent_uuid: a2f34ba9-8434-42c1-98d6-3eb64113027d
+    slot: content
+    uuid: 6641d5af-fbce-418d-b9b6-8aa2556f5ffb
+    component_id: sdc.rpistacchio.banner_cta
+    component_version: 244aab8d5c431d4b
+    inputs:
+      top_title: 'Benvenuti nel nostro studio'
+      title: 'Il tuo sorriso in mani attente'
+      long_text:
+        value: '<p>Il nostro studio è a tua disposizione per accompagnarti nella cura del tuo sorriso. Per appuntamenti o urgenze odontoiatriche, contattaci: una semplice chiamata è il primo passo per ricevere assistenza professionale e immediata.</p>'
+        format: canvas_full_html
+      benefits:
+        - 'Spiegazioni chiare a ogni passaggio'
+        - 'Attenzione e tempo per ogni paziente'
+        - 'Studio in Corso Vittorio Emanuele, 481'
+      image:
+        target_id: '24'
+      button_text: 'Prenota una visita'
+      button_url: 'https://wa.me/393522566610'
+      link_text: 'Scopri lo studio'
+      link_url: /studio
+      rating: 5
+  '0:content:1:eb55bcff-938d-41e0-ab94-ddac1771ff78':
+    parent_uuid: 293ec240-65f9-4aa3-a4c0-81a07fdc43f6
+    slot: content
+    uuid: eb55bcff-938d-41e0-ab94-ddac1771ff78
+    component_id: sdc.cgs.section
+    component_version: 1519d8d50ae92ff2
+    inputs:
+      type: boxed
+      html_tag: section
+      show_grid: false
+      remove_gutter: true
+      gap: 3
+      margin_top: 1
+      margin_bottom: 1
+      padding_top: 1
+      padding_bottom: 1
+  '0:content:2:6dc59ee3-fcec-42b7-843a-6537ce35302b':
+    parent_uuid: 293ec240-65f9-4aa3-a4c0-81a07fdc43f6
+    slot: content
+    uuid: 6dc59ee3-fcec-42b7-843a-6537ce35302b
+    component_id: sdc.cgs.section
+    component_version: 1519d8d50ae92ff2
+    inputs:
+      type: edge_to_edge
+      html_tag: section
+      section_id: faq-rpistacchio
+      show_grid: false
+      remove_gutter: true
+      gap: 3
+      margin_top: 3
+      margin_bottom: 3
+      padding_top: 3
+      padding_bottom: 3
+      background_color: '#ffffffff'
+      background_media:
+        target_id: '25'
+  '0:content:2:columns:0:content:0:6604465c-9b23-4081-905c-a5cf5a726e2f':
+    parent_uuid: de147712-cea9-4ab5-9965-38c5ec69a4e1
+    slot: content
+    uuid: 6604465c-9b23-4081-905c-a5cf5a726e2f
+    component_id: sdc.cgs.section
+    component_version: 1519d8d50ae92ff2
+    inputs:
+      type: boxed
+      html_tag: section
+      section_id: faq
+      show_grid: false
+      remove_gutter: false
+      gap: 0
+      margin_top: 0
+      margin_bottom: 1
+      padding_top: 0
+      padding_bottom: 3
+  '0:content:2:columns:0:content:0:columns:0:9338edbd-4cd6-4bd3-b8bb-ff66d7a36865':
+    parent_uuid: 6604465c-9b23-4081-905c-a5cf5a726e2f
+    slot: columns
+    uuid: 9338edbd-4cd6-4bd3-b8bb-ff66d7a36865
+    component_id: sdc.cgs.column
+    component_version: ede2bf4eb770e442
+    inputs:
+      start_mobile: 1
+      span_mobile: 12
+      start_tablet: 6
+      span_tablet: 6
+      start_desktop: 1
+      span_desktop: 12
+      start_large_desktop: 1
+      span_large_desktop: 12
+  '0:content:2:columns:0:content:0:columns:0:content:0:068c9c40-e523-463f-bf1b-4b722e3cfefd':
+    parent_uuid: 9338edbd-4cd6-4bd3-b8bb-ff66d7a36865
+    slot: content
+    uuid: 068c9c40-e523-463f-bf1b-4b722e3cfefd
+    component_id: sdc.animated_sdc.heading
+    component_version: 2a36d0440abded45
+    inputs:
+      heading_text: 'Domande frequenti'
+      level: 3
+      text_size: display-6
+      align: center
+      animation_type: lines
+      text_color: default
+  '0:content:2:columns:0:content:1:cae5ea58-02a5-48b3-871c-91a16af14489':
+    parent_uuid: de147712-cea9-4ab5-9965-38c5ec69a4e1
+    slot: content
+    uuid: cae5ea58-02a5-48b3-871c-91a16af14489
+    component_id: sdc.bootstrap.container
+    component_version: 623fb6b398ae496c
+    inputs:
+      full_width: false
+      container: true
+  '0:content:2:columns:0:content:1:content:0:b2257410-e144-442e-8d7a-9ec97be0b503':
+    parent_uuid: cae5ea58-02a5-48b3-871c-91a16af14489
+    slot: content
+    uuid: b2257410-e144-442e-8d7a-9ec97be0b503
+    component_id: sdc.animated_sdc.faq-bubble
+    component_version: b2859bb6e3933bef
+    inputs:
+      question_color: '#07367cff'
+      answer_color: '#046e4eff'
+      show_avatars: true
+  '0:content:2:columns:0:content:1:content:0:bubbles:0:d1e9c745-8db4-4a7f-9ca1-40c88f6ee98c':
+    parent_uuid: b2257410-e144-442e-8d7a-9ec97be0b503
+    slot: bubbles
+    uuid: d1e9c745-8db4-4a7f-9ca1-40c88f6ee98c
+    component_id: sdc.animated_sdc.faq-bubble-item
+    component_version: dd877aec8bf69b02
+    inputs:
+      question: 'Dove posso trovare un dentista vicino a me a Napoli?'
+      answer: |-
+        Se cerchi uno studio dentistico in centro a Napoli, puoi rivolgerti alla Dott.ssa Raffaela Pistacchio, in Corso Vittorio Emanuele, 481, 80135 Napoli (NA).
+        Lo studio è facile da raggiungere dal centro e dalle zone collinari come il Vomero e Chiaia.
+  '0:content:2:columns:0:content:1:content:0:bubbles:1:aa263c1a-00e5-43e3-8c62-2466235a59b6':
+    parent_uuid: b2257410-e144-442e-8d7a-9ec97be0b503
+    slot: bubbles
+    uuid: aa263c1a-00e5-43e3-8c62-2466235a59b6
+    component_id: sdc.animated_sdc.faq-bubble-item
+    component_version: dd877aec8bf69b02
+    inputs:
+      question: 'Come posso prenotare un appuntamento?'
+      answer: "Prenotare un appuntamento è semplice. Chiama il nostro studio, richiedi un appuntamento online oppure contatta direttamente il nostro team. Ti aiuteremo a trovare l'orario più comodo e risponderemo a ogni tua domanda prima della visita."
+  '0:content:2:columns:0:content:1:content:0:bubbles:2:2b1b15c0-41d5-4559-88b5-fbea5655226d':
+    parent_uuid: b2257410-e144-442e-8d7a-9ec97be0b503
+    slot: bubbles
+    uuid: 2b1b15c0-41d5-4559-88b5-fbea5655226d
+    component_id: sdc.animated_sdc.faq-bubble-item
+    component_version: dd877aec8bf69b02
+    inputs:
+      question: 'Che lingue parla il vostro team?'
+      answer: 'La Dott.ssa Pistacchio e il suo team parlano inglese, portoghese e persiano, consentendo ai pazienti provenienti dalle diverse comunità di Napoli di essere compresi chiaramente durante ogni visita.'
+  '0:content:2:columns:0:de147712-cea9-4ab5-9965-38c5ec69a4e1':
+    parent_uuid: 6dc59ee3-fcec-42b7-843a-6537ce35302b
+    slot: columns
+    uuid: de147712-cea9-4ab5-9965-38c5ec69a4e1
+    component_id: sdc.cgs.column
+    component_version: ede2bf4eb770e442
+    inputs:
+      start_mobile: 1
+      span_mobile: 12
+      start_tablet: 1
+      span_tablet: 12
+      start_desktop: 6
+      span_desktop: 8
+      start_large_desktop: 6
+      span_large_desktop: 8
+  '0:content:3:a4c9a9b4-c3f1-4498-9e71-9dfd4a03a3a3':
+    parent_uuid: 293ec240-65f9-4aa3-a4c0-81a07fdc43f6
+    slot: content
+    uuid: a4c9a9b4-c3f1-4498-9e71-9dfd4a03a3a3
+    component_id: sdc.cgs.section
+    component_version: 1519d8d50ae92ff2
+    inputs:
+      type: boxed
+      html_tag: section
+      section_id: reviews
+      show_grid: false
+      remove_gutter: false
+      gap: 0
+      margin_top: 2
+      margin_bottom: 0
+      padding_top: 1
+      padding_bottom: 0
+  '0:content:3:columns:0:704e5279-077b-4928-a630-dd257a908ffc':
+    parent_uuid: a4c9a9b4-c3f1-4498-9e71-9dfd4a03a3a3
+    slot: columns
+    uuid: 704e5279-077b-4928-a630-dd257a908ffc
+    component_id: sdc.cgs.column
+    component_version: ede2bf4eb770e442
+    inputs:
+      start_mobile: 1
+      span_mobile: 12
+      start_tablet: 4
+      span_tablet: 6
+      start_desktop: 3
+      span_desktop: 8
+      start_large_desktop: 3
+      span_large_desktop: 8
+  '0:content:3:columns:0:content:0:6ca6bcbb-ebcf-453e-850e-5e8ddfc1564b':
+    parent_uuid: 704e5279-077b-4928-a630-dd257a908ffc
+    slot: content
+    uuid: 6ca6bcbb-ebcf-453e-850e-5e8ddfc1564b
+    component_id: sdc.animated_sdc.heading
+    component_version: 2a36d0440abded45
+    inputs:
+      heading_text: 'Le voci dei nostri pazienti'
+      level: 3
+      text_size: display-6
+      align: center
+      animation_type: lines
+      text_color: default
+  '0:content:4:266501ac-c162-4554-8002-006fbe5df965':
+    parent_uuid: 293ec240-65f9-4aa3-a4c0-81a07fdc43f6
+    slot: content
+    uuid: 266501ac-c162-4554-8002-006fbe5df965
+    component_id: sdc.cgs.column
+    component_version: ede2bf4eb770e442
+    inputs:
+      start_mobile: 1
+      span_mobile: 12
+      start_tablet: 1
+      span_tablet: 12
+      start_desktop: 2
+      span_desktop: 10
+      start_large_desktop: 2
+      span_large_desktop: 10
+  '0:content:4:content:0:f77a521c-21f1-4934-9825-11935a313454':
+    parent_uuid: 266501ac-c162-4554-8002-006fbe5df965
+    slot: content
+    uuid: f77a521c-21f1-4934-9825-11935a313454
+    component_id: sdc.rpistacchio.split-text
+    component_version: 1a8ee7782ae390d3
+    inputs:
+      text: 'Ogni sorriso racconta la fiducia che ci viene data ogni giorno.'
+      tag: p
+      text_color: default
+      align: center
+  '0:content:5:columns:0:08b5488b-f65a-48fc-a8cb-9a1493359fe7':
+    parent_uuid: ea8e7e3c-090f-4e8b-a524-a9407b22f0cd
+    slot: columns
+    uuid: 08b5488b-f65a-48fc-a8cb-9a1493359fe7
+    component_id: sdc.cgs.column
+    component_version: ede2bf4eb770e442
+    inputs:
+      start_mobile: 1
+      span_mobile: 12
+      start_tablet: 1
+      span_tablet: 12
+      start_desktop: 2
+      span_desktop: 10
+      start_large_desktop: 2
+      span_large_desktop: 10
+  '0:content:5:columns:0:content:0:c6d5482f-2fc2-4ec0-90f9-028e123fef82':
+    parent_uuid: 08b5488b-f65a-48fc-a8cb-9a1493359fe7
+    slot: content
+    uuid: c6d5482f-2fc2-4ec0-90f9-028e123fef82
+    component_id: sdc.rpistacchio.long-text
+    component_version: 1aa1a431c90b749c
+    inputs:
+      full_text:
+        value: '<p><div class="insert-block" data-block-id="googlereviews_reviews"><div class="google-reviews"><article class="google-reviews__card"><span class="google-reviews__stars google-reviews__stars-bg" role="img" aria-label="5 su 5 stelle"><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg></span><span class="google-reviews__stars google-reviews__stars-fg" style="width:100%;" role="img" aria-label="5 su 5 stelle"><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg></span><div class="google-reviews__text">Very satisfied with the service.</div><div class="google-reviews__author"><p><span class="google-reviews__avatar google-reviews__avatar--1" aria-hidden="true">MC</span></p><div class="google-reviews__author-info"><a class="google-reviews__author-name" href="https://www.google.com/maps/contrib/102457397750744866588/reviews" target="_blank" rel="noopener noreferrer">MARILZA CARDOSO</a> <span class="google-reviews__source">Recensione su Google</span></div></div></article><article class="google-reviews__card"><span class="google-reviews__stars google-reviews__stars-bg" role="img" aria-label="5 su 5 stelle"><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg></span><span class="google-reviews__stars google-reviews__stars-fg" style="width:100%;" role="img" aria-label="5 su 5 stelle"><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg></span><div class="google-reviews__text">Dr. Raffaela is wonderful! She''s very caring and attentive, always taking the time to talk to me and explain everything in detail! Thanks to her, I''ve overcome my fear of the dentist! I highly recommend her!</div><div class="google-reviews__author"><p><span class="google-reviews__avatar google-reviews__avatar--2" aria-hidden="true">GR</span></p><div class="google-reviews__author-info"><a class="google-reviews__author-name" href="https://www.google.com/maps/contrib/112091090234365503914/reviews" target="_blank" rel="noopener noreferrer">Gabi Rick</a> <span class="google-reviews__source">Recensione su Google</span></div></div></article></div></div></p>'
+        format: canvas_full_html
+  '0:content:5:columns:0:content:1:4896db1e-50a5-4498-b03d-ac564354688d':
+    parent_uuid: 08b5488b-f65a-48fc-a8cb-9a1493359fe7
+    slot: content
+    uuid: 4896db1e-50a5-4498-b03d-ac564354688d
+    component_id: sdc.cgs.section
+    component_version: 1519d8d50ae92ff2
+    inputs:
+      type: boxed
+      html_tag: section
+      show_grid: false
+      remove_gutter: true
+      gap: 3
+      margin_top: 0
+      margin_bottom: 2
+      padding_top: 0
+      padding_bottom: 4
+  '0:content:5:columns:0:content:1:columns:0:content:0:ced4bca0-f4ea-48d5-b395-e4b1bfdaf151':
+    parent_uuid: d17e4c97-f742-4fe4-9fe7-2e0edc27a133
+    slot: content
+    uuid: ced4bca0-f4ea-48d5-b395-e4b1bfdaf151
+    component_id: sdc.rpistacchio.long-text
+    component_version: 1aa1a431c90b749c
+    inputs:
+      full_text:
+        value: '<p><div class="insert-block" data-block-id="googlereviews_rating"><div class="google-reviews-summary"><div class="google-reviews-summary__main"><span class="google-reviews-summary__logo" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" focusable="false"><path d="M12.004 2.037a9.581 9.581 0 0 1 6.67 2.593l-2.846 2.846-.197-.179a5.419 5.419 0 0 0-3.627-1.315c-2.601 0-4.81 1.754-5.597 4.117a5.971 5.971 0 0 0 0 3.817c.794 2.359 3 4.113 5.6 4.113 1.345 0 2.498-.344 3.392-.952l-.004.002a4.621 4.621 0 0 0 1.942-2.786l.051-.245h-5.384v-3.84h9.403c.117.667.172 1.349.172 2.026 0 3.033-1.084 5.598-2.97 7.334v-.002c-1.577 1.46-3.72 2.33-6.257 2.403l-.348.005a9.97 9.97 0 0 1-8.909-5.49l-.146-.304a9.977 9.977 0 0 1 .146-8.649l.145-.278a9.967 9.967 0 0 1 8.764-5.216Z"></path></svg></span><div class="google-reviews-summary__rating"><div class="google-reviews-summary__value-row"><span class="google-reviews-summary__value">5.0</span>&nbsp;<span class="google-reviews__stars google-reviews__stars-bg" role="img" aria-label="5 su 5 stelle"><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg></span><span class="google-reviews__stars google-reviews__stars-fg" style="width:100%;" role="img" aria-label="5 su 5 stelle"><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg><svg class="google-reviews__star" viewbox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 0L16.7289 7.8676L25.3637 8.98278L19.0335 14.9604L20.6412 23.5172L13 19.344L5.35879 23.5172L6.9665 14.9604L0.636266 8.98278L9.27109 7.8676L13 0Z"></path></svg></span></div><p><span class="google-reviews-summary__count">Basato su 2 recensioni Google</span></p></div></div><p><a class="google-reviews-summary__link" href="https://www.google.com/maps/place//data=!4m4!3m3!1s0x133b0960cd1c7ba9:0x1e14409e2c479b68!9m1!1b1?g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener noreferrer">Leggi tutte le recensioni <span aria-hidden="true">→</span>&nbsp;</a></p></div></div></p>'
+        format: canvas_full_html
+  '0:content:5:columns:0:content:1:columns:0:d17e4c97-f742-4fe4-9fe7-2e0edc27a133':
+    parent_uuid: 4896db1e-50a5-4498-b03d-ac564354688d
+    slot: columns
+    uuid: d17e4c97-f742-4fe4-9fe7-2e0edc27a133
+    component_id: sdc.cgs.column
+    component_version: ede2bf4eb770e442
+    inputs:
+      start_mobile: 1
+      span_mobile: 12
+      start_tablet: 1
+      span_tablet: 12
+      start_desktop: 1
+      span_desktop: 12
+      start_large_desktop: 1
+      span_large_desktop: 12
+  '0:content:5:ea8e7e3c-090f-4e8b-a524-a9407b22f0cd':
+    parent_uuid: 293ec240-65f9-4aa3-a4c0-81a07fdc43f6
+    slot: content
+    uuid: ea8e7e3c-090f-4e8b-a524-a9407b22f0cd
+    component_id: sdc.cgs.section
+    component_version: 1519d8d50ae92ff2
+    inputs:
+      type: boxed
+      html_tag: section
+      show_grid: false
+      remove_gutter: false
+      gap: 3
+      margin_top: 0
+      margin_bottom: 0
+      padding_top: 0
+      padding_bottom: 0

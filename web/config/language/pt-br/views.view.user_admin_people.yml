@@ -10,7 +10,6 @@ display:
         name:
           label: 'Nome de usuário'
         status:
-          label: Status
           settings:
             format_custom_false: Bloqueado
             format_custom_true: Ativo
@@ -22,8 +21,6 @@ display:
           label: 'Último acesso'
         operations:
           label: Operações
-        mail:
-          separator: ', '
       pager:
         options:
           tags:
@@ -48,7 +45,6 @@ display:
       filters:
         status:
           group_info:
-            label: Status
             group_items:
               1:
                 title: Ativo

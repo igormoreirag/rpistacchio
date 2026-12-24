@@ -26,24 +26,17 @@ display:
         name:
           label: 'Nome de usuário'
         status:
-          label: Status
           settings:
             format_custom_true: Ativo
             format_custom_false: Bloqueado
         roles_target_id:
           label: Papéis
-        field_domain_access:
-          separator: ', '
-        field_domain_all_affiliates:
-          separator: ', '
         created:
           label: 'Membro há'
         access:
           label: 'Último acesso'
         operations:
           label: Operações
-        mail:
-          separator: ', '
       filters:
         roles_target_id:
           expose:
@@ -53,7 +46,6 @@ display:
             label: Permissão
         status:
           group_info:
-            label: Status
             group_items:
               1:
                 title: Ativo
@@ -86,7 +78,6 @@ display:
             label: Permissão
         status:
           group_info:
-            label: Status
             group_items:
               1:
                 title: Ativo

@@ -13,8 +13,6 @@ display:
       pager:
         options:
           tags:
-            previous: ‹‹
-            next: ››
             first: '« Primeiro'
             last: 'Último »'
           expose:
@@ -22,18 +20,12 @@ display:
             items_per_page_options_all_label: '- Todos -'
             offset_label: Deslocamento
       fields:
-        sid:
-          label: '#'
-          separator: ', '
         in_draft:
           label: Rascunho
-          separator: ', '
         created:
           label: Criado
-          separator: ', '
         remote_addr:
           label: 'Endereço IP'
-          separator: ', '
         view_webform_submission:
           label: Operações
           text: ver
@@ -51,27 +43,18 @@ display:
         webform_submission_bulk_form:
           label: 'Formulário de operações em massa de submissões de webform'
           action_title: Ação
-        sid:
-          label: '#'
-          separator: ', '
         in_draft:
           label: Rascunho
-          separator: ', '
         sticky:
           label: Destacado
-          separator: ', '
         locked:
           label: Bloqueado
-          separator: ', '
         created:
           label: Criado
-          separator: ', '
         completed:
           label: Concluído
-          separator: ', '
         remote_addr:
           label: 'Endereço IP'
-          separator: ', '
         operations:
           label: Operações
       filters:
@@ -90,27 +73,18 @@ display:
         webform_submission_bulk_form:
           label: 'Formulário de operações em massa de submissões de webform'
           action_title: Ação
-        sid:
-          label: '#'
-          separator: ', '
         in_draft:
           label: Rascunho
-          separator: ', '
         sticky:
           label: Destacado
-          separator: ', '
         locked:
           label: Bloqueado
-          separator: ', '
         created:
           label: Criado
-          separator: ', '
         completed:
           label: Concluído
-          separator: ', '
         remote_addr:
           label: 'Endereço IP'
-          separator: ', '
         view_webform_submission:
           label: Operações
           text: ver
@@ -130,27 +104,18 @@ display:
   embed_review:
     display_options:
       fields:
-        sid:
-          label: '#'
-          separator: ', '
         in_draft:
           label: Rascunho
-          separator: ', '
         sticky:
           label: Destacado
-          separator: ', '
         locked:
           label: Bloqueado
-          separator: ', '
         created:
           label: Criado
-          separator: ', '
         completed:
           label: Concluído
-          separator: ', '
         remote_addr:
           label: 'Endereço IP'
-          separator: ', '
         view_webform_submission:
           label: Operações
           text: ver

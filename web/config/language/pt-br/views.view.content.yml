@@ -10,11 +10,9 @@ display:
           label: Título
         type:
           label: 'Tipo de conteúdo'
-          separator: ', '
         name:
           label: Autor
         status:
-          label: Status
           settings:
             format_custom_false: 'Não publicado'
             format_custom_true: Publicado
@@ -22,7 +20,6 @@ display:
           label: Atualizado
         langcode:
           label: Idioma
-          separator: ', '
         operations:
           label: Operações
       pager:
@@ -47,8 +44,6 @@ display:
           expose:
             label: 'Tipo de conteúdo'
         status:
-          expose:
-            label: Status
           group_info:
             label: Status
             group_items:

@@ -3,36 +3,23 @@ display:
     display_title: Principal
     display_options:
       fields:
-        id:
-          label: ID
-          separator: ', '
         image__target_id:
           label: Imagem
-          separator: ', '
         label:
           label: Rótulo
-          separator: ', '
         type:
           label: Tipo
-          separator: ', '
-        entity_id:
-          separator: ', '
         created:
           label: Criado
-          separator: ', '
         changed:
           label: Alterado
-          separator: ', '
         user_id:
           label: 'Escrito por'
-          separator: ', '
         operations:
           label: 'Links de operações'
       pager:
         options:
           tags:
-            next: ››
-            previous: ‹‹
             first: '« Primeiro'
             last: 'Último »'
           expose:

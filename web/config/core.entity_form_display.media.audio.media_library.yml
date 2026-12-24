@@ -13,6 +13,12 @@ targetEntityType: media
 bundle: audio
 mode: media_library
 content:
+  field_folders_folder:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   langcode:
     type: language_select
     weight: 2
@@ -25,5 +31,6 @@ hidden:
   field_media_audio_file: true
   name: true
   path: true
+  replace_file: true
   status: true
   uid: true

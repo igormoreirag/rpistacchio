@@ -1,0 +1,28 @@
+uuid: 485b86f8-40b4-4d57-bf0a-7c738d897806
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:google_map:5d691dc4-0870-426e-8acd-0b816e7e8a9d'
+  module:
+    - block_content
+    - system
+  theme:
+    - rpistacchio
+id: rpistacchio_location
+theme: rpistacchio
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:5d691dc4-0870-426e-8acd-0b816e7e8a9d'
+settings:
+  id: 'block_content:5d691dc4-0870-426e-8acd-0b816e7e8a9d'
+  label: Location
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /contatti

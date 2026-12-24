@@ -1,0 +1,25 @@
+uuid: 71ad2203-1c7b-40a3-9513-4171be56eba9
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:google_map:5d691dc4-0870-426e-8acd-0b816e7e8a9d'
+  module:
+    - block_content
+active_version: 000ad5cf3b9fe7ad
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'block_content:5d691dc4-0870-426e-8acd-0b816e7e8a9d'
+        label: Location
+        label_display: '0'
+        provider: block_content
+        view_mode: full
+    fallback_metadata:
+      slot_definitions: null
+label: Location
+id: block.block_content.5d691dc4-0870-426e-8acd-0b816e7e8a9d
+provider: block_content
+source: block
+source_local_id: 'block_content:5d691dc4-0870-426e-8acd-0b816e7e8a9d'
