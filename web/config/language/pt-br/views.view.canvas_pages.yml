@@ -10,19 +10,14 @@ display:
           text: editar
         title:
           label: Título
-          separator: ', '
         status:
-          label: Status
           settings:
             format_custom_false: 'Não publicado'
             format_custom_true: Publicado
-          separator: ', '
         owner:
           label: Autor
-          separator: ', '
         changed:
           label: Atualizado
-          separator: ', '
       exposed_form:
         options:
           submit_button: Aplicar
@@ -50,19 +45,14 @@ display:
       fields:
         title:
           label: Título
-          separator: ', '
         status:
-          label: Status
           settings:
             format_custom_false: 'Não publicado'
             format_custom_true: Publicado
-          separator: ', '
         owner:
           label: Autor
-          separator: ', '
         changed:
           label: Atualizado
-          separator: ', '
         operations:
           label: Operações
       pager:

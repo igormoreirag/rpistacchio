@@ -22,6 +22,12 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_folders_folder:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_media_image:
     type: image_image
     weight: 0
@@ -62,3 +68,4 @@ content:
     third_party_settings: {  }
 hidden:
   name: true
+  replace_file: true

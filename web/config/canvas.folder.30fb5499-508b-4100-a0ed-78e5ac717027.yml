@@ -1,0 +1,11 @@
+uuid: 30fb5499-508b-4100-a0ed-78e5ac717027
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.block_content.5d691dc4-0870-426e-8acd-0b816e7e8a9d
+name: 'Content block'
+configEntityTypeId: component
+weight: 0
+items:
+  - block.block_content.5d691dc4-0870-426e-8acd-0b816e7e8a9d

@@ -34,6 +34,8 @@ module:
   domain: 0
   domain_alias: 0
   domain_config: 0
+  domain_config_language: 0
+  domain_config_language_ui: 0
   domain_config_ui: 0
   domain_content: 0
   dynamic_page_cache: 0
@@ -49,7 +51,6 @@ module:
   field_ui: 0
   file: 0
   filter: 0
-  flexible_permissions: 0
   gin_toolbar: 0
   google_tag: 0
   googlereviews: 0

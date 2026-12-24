@@ -1,3 +1,7 @@
 attributes:
+  container_class:
+    description: 'CSS class for the menu list item (&lt;li&gt;). Separate multiple classes by space.'
+  class:
+    description: 'CSS class for the link (&lt;a href&gt;). Separate multiple classes by space.'
   target:
     label: 'Destino do link'

@@ -21,6 +21,12 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_folders_folder:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_media_oembed_video:
     type: oembed_textfield
     weight: 0

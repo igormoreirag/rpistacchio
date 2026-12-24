@@ -19,16 +19,9 @@ display:
       fields:
         title:
           label: Título
-        type:
-          separator: ', '
-        field_domain_access:
-          separator: ', '
-        field_domain_all_affiliates:
-          separator: ', '
         name:
           label: Autor
         status:
-          label: Status
           settings:
             format_custom_true: Publicado
             format_custom_false: 'Não publicado'
@@ -38,8 +31,6 @@ display:
           label: Operações
       filters:
         status:
-          expose:
-            label: Status
           group_info:
             label: Status
             group_items:
@@ -69,8 +60,6 @@ display:
         title: Conteúdo
       filters:
         status:
-          expose:
-            label: Status
           group_info:
             label: Status
             group_items:
@@ -92,8 +81,6 @@ display:
     display_options:
       filters:
         status:
-          expose:
-            label: Status
           group_info:
             label: Status
             group_items:

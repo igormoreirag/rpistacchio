@@ -20,11 +20,11 @@ versioned_properties:
         expand_all_items: false
     fallback_metadata:
       slot_definitions: null
-  76051e1b99aaef50:
+  882e0885c045ab22:
     settings:
       default_settings:
         id: 'system_menu_block:main'
-        label: 'Main navigation'
+        label: '[EN] Navigazione principale'
         label_display: '0'
         provider: system
         level: 1
@@ -37,6 +37,18 @@ versioned_properties:
       default_settings:
         id: 'system_menu_block:main'
         label: 'Navigazione principale'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+  76051e1b99aaef50:
+    settings:
+      default_settings:
+        id: 'system_menu_block:main'
+        label: 'Main navigation'
         label_display: '0'
         provider: system
         level: 1

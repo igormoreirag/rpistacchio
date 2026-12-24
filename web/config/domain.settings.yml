@@ -7,3 +7,4 @@ css_classes: ''
 path_prefix: false
 language_negotiation: true
 allow_destination_domain: false
+drush_negotiation: false

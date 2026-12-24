@@ -4,19 +4,9 @@ status: false
 dependencies:
   module:
     - search
-active_version: 53b187f742775180
+active_version: 67e777891e0d3abf
 versioned_properties:
   active:
-    settings:
-      default_settings:
-        id: search_form_block
-        label: 'Form di ricerca'
-        label_display: '0'
-        provider: search
-        page_id: null
-    fallback_metadata:
-      slot_definitions: null
-  67e777891e0d3abf:
     settings:
       default_settings:
         id: search_form_block
@@ -36,6 +26,16 @@ versioned_properties:
         page_id: null
     fallback_metadata:
       slot_definitions: null
+  67e777891e0d3abf:
+    settings:
+      default_settings:
+        id: search_form_block
+        label: 'Search form'
+        label_display: '0'
+        provider: search
+        page_id: null
+    fallback_metadata:
+      slot_definitions: null
   69c3ad62145a85d9:
     settings:
       default_settings:
@@ -46,7 +46,7 @@ versioned_properties:
         page_id: null
     fallback_metadata:
       slot_definitions: null
-label: 'Form di ricerca'
+label: 'Search form'
 id: block.search_form_block
 provider: search
 source: block
