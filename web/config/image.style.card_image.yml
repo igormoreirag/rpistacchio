@@ -1,0 +1,23 @@
+uuid: dab3fc8f-0f7d-4ffd-965c-9792bb21abc8
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: card_image
+label: 'Card Image'
+effects:
+  2cb9a0fa-d98b-4f2a-ab04-008eea15f9e3:
+    uuid: 2cb9a0fa-d98b-4f2a-ab04-008eea15f9e3
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 720
+      height: 540
+      crop_type: focal_point
+  604f0ba0-8a2a-48a6-b79b-5f9134c2ea58:
+    uuid: 604f0ba0-8a2a-48a6-b79b-5f9134c2ea58
+    id: image_convert_avif
+    weight: 2
+    data:
+      extension: webp

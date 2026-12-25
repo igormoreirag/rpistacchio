@@ -1,0 +1,14 @@
+uuid: 722062b1-8788-4c97-aaa5-6ba5c057c107
+langcode: en
+status: true
+dependencies: {  }
+id: icon_png
+label: 'Icon (PNG)'
+description: 'Upload and select an icon in PNG format.'
+source: image
+queue_thumbnail_downloads: false
+new_revision: false
+source_configuration:
+  source_field: field_media_image
+field_map:
+  name: name

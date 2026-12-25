@@ -1,0 +1,33 @@
+uuid: 12d2bf50-248c-4663-9645-fb2e060436f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.card_image
+    - field.field.media.icon_png.field_media_image
+    - image.style.card_icon
+    - media.type.icon_png
+  module:
+    - image
+id: media.icon_png.card_image
+targetEntityType: media
+bundle: icon_png
+mode: card_image
+content:
+  field_media_image:
+    type: image
+    label: visually_hidden
+    settings:
+      image_link: ''
+      image_style: card_icon
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  langcode: true
+  name: true
+  thumbnail: true
+  uid: true

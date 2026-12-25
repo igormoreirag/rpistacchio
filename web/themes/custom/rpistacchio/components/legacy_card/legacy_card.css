@@ -1,0 +1,96 @@
+/* Scoped to the two variations so other .card elements are not affected. */
+.card--vertical,
+.card--horizontal {
+  --rpistacchio-legacy-card-accent: var(--rpistacchio-primary-color, var(--bs-primary));
+  --bs-card-bg: var(--rpistacchio-legacy-card-background-color, var(--bs-body-bg));
+  --bs-card-bg-rgb: var(--rpistacchio-legacy-card-background-color-rgb, var(--bs-body-bg-rgb));
+  --bs-card-color: var(--rpistacchio-legacy-card-text-color, var(--rpistacchio-text-color, var(--bs-body-color)));
+  /* Not a real RGB triplet on purpose: it makes links inherit the text color. */
+  --bs-link-color-rgb: var(--bs-card-color);
+  --bs-card-title-color: var(--rpistacchio-legacy-card-accent);
+  --bs-card-title-color-hover: var(--rpistacchio-link-hover-color, var(--bs-link-hover-color));
+  --bs-heading-color: var(--rpistacchio-legacy-card-accent);
+}
+
+/* Accent line that grows on hover. */
+.card--vertical:not(.border-top-0)::before,
+.card--horizontal:not(.border-top-0)::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0.2rem;
+  background-color: var(--bs-primary);
+  transition: width 0.125s ease-in-out;
+}
+
+.card--vertical:hover::before,
+.card--horizontal:hover::before {
+  width: var(--rpistacchio-legacy-card-body-border-width, 100%);
+}
+
+.card--vertical .card-title,
+.card--horizontal .card-title {
+  z-index: 1;
+  color: var(--bs-card-title-color);
+  transition: color 0.25s ease-in-out, text-decoration 0.25s ease-in-out;
+}
+
+.card--vertical .card-img img,
+.card--horizontal .card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
+  transition: transform 0.3s ease-in-out;
+}
+
+.card--vertical .card-link,
+.card--horizontal .card-link {
+  opacity: 0;
+  background-color: var(--bs-card-bg);
+  transition: opacity 0.25s ease-in-out;
+}
+
+.card--vertical .card-body,
+.card--horizontal .card-body {
+  z-index: 1;
+}
+
+.card.has-link.card--vertical .card-title,
+.card.has-link.card--vertical .card-body,
+.card.has-link.card--horizontal .card-title,
+.card.has-link.card--horizontal .card-body {
+  pointer-events: none;
+}
+
+.card.hover-scale-image:hover .card-img img {
+  transform: scale(1.05);
+}
+
+.card.hover-underline-title:hover .card-title,
+.card.hover-underline-title:hover .card-cta a {
+  color: var(--bs-card-title-color-hover);
+  text-decoration: underline !important;
+}
+
+@media (min-width: 768px) {
+  .card.card--horizontal .card-body {
+    flex: 1 1 70%;
+  }
+
+  .card.card--horizontal .card-img {
+    flex: 1 1 30%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card--vertical::before,
+  .card--horizontal::before,
+  .card--vertical .card-img img,
+  .card--horizontal .card-img img {
+    transition: none !important;
+  }
+}

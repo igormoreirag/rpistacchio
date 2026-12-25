@@ -1,0 +1,11 @@
+uuid: 3c58169c-e712-432a-badc-326203490d9a
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.card_image
+label: Card
+description: 'This is the default cover image view mode when rendering content as card.'
+targetEntityType: media
+cache: true

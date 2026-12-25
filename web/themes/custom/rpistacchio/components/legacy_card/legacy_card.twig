@@ -1,0 +1,114 @@
+{#
+/**
+ * Legacy card component.
+ *
+ * Available variables:
+ * - variation: 'vertical' (default) or 'horizontal'.
+ * - title: Card title.
+ * - image: Canvas image object { src, alt, width, height }.
+ * - image_html: Rendered image HTML (paragraph usage).
+ * - icon: Canvas icon image object { src, alt, width, height }.
+ * - icon_html: Rendered icon HTML (paragraph usage).
+ * - url: Link destination (optional).
+ * - cta_label: Link text. Default: "Learn More".
+ * - link_variation: 'link' (default) or 'button'.
+ * - content block: Card body.
+ */
+#}
+{% set variation = variation|default('vertical') %}
+{% set horizontal = variation == 'horizontal' %}
+{% set title_tag = horizontal ? 'h3' : 'h6' %}
+{% set link_tag = link_variation|default('link') == 'button' ? 'button' : 'a' %}
+
+{% set card_classes = [
+  'card',
+  'card--' ~ variation,
+  'h-100',
+  'border-top',
+  'border-primary',
+  'position-relative',
+  url ? 'has-link',
+  'hover-underline-title',
+  'hover-scale-image',
+] %}
+{% set image_classes = ['card-img-top', 'card-img', 'img-fluid', 'overflow-hidden'] %}
+
+{% if horizontal %}
+  {% set card_classes = card_classes|merge(['horizontal', 'flex-column', 'flex-lg-row-reverse', 'justify-content-lg-between', 'pe-lg-0']) %}
+  {% set image_classes = image_classes|merge(['d-none', 'd-lg-flex', 'col-lg-auto']) %}
+{% endif %}
+
+{% set image_src = '' %}
+{% set image_alt = '' %}
+{% set image_width = null %}
+{% set image_height = null %}
+{% if image is defined and image is iterable and image.src is defined and image.src %}
+  {% set image_src = image.src %}
+  {% set image_alt = image.alt is defined ? image.alt : '' %}
+  {% set image_width = image.width is defined ? image.width : null %}
+  {% set image_height = image.height is defined ? image.height : null %}
+{% endif %}
+
+{% set icon_src = '' %}
+{% set icon_alt = '' %}
+{% set icon_width = null %}
+{% set icon_height = null %}
+{% if icon is defined and icon is iterable and icon.src is defined and icon.src %}
+  {% set icon_src = icon.src %}
+  {% set icon_alt = icon.alt is defined ? icon.alt : '' %}
+  {% set icon_width = icon.width is defined and icon.width > 0 and icon.width < 40 ? icon.width : 40 %}
+  {% set icon_height = icon.height is defined and icon.height > 0 and icon.height < 40 ? icon.height : 40 %}
+{% endif %}
+
+<div{{ create_attribute({ class: card_classes }) }}>
+
+  {# Overlay link for the whole card #}
+  {% if url %}
+    <a href="{{ url }}" class="card-link stretched-link position-absolute top-0 bottom-0 end-0 start-0 z-1"
+      aria-label="{{- title|render|striptags|trim -}}"></a>
+  {% endif %}
+
+  {% if image_src %}
+    <div{{ create_attribute({ class: image_classes }) }}>
+      <img src="{{ image_src }}" alt="{{ image_alt }}" loading="lazy" decoding="async"{% if image_width is not empty %} width="{{ image_width }}"{% endif %}{% if image_height is not empty %} height="{{ image_height }}"{% endif %}>
+    </div>
+  {% elseif image_html is defined and image_html %}
+    <div{{ create_attribute({ class: image_classes }) }}>
+      {{- image_html -}}
+    </div>
+  {% endif %}
+
+  <div class="card-body d-flex flex-column row-gap-3">
+    {% if title %}
+      <{{ title_tag }} class="card-title fw-semibold mb-0">
+        {{- title -}}
+      </{{ title_tag }}>
+    {% endif %}
+
+    {% if icon_src or (icon_html is defined and icon_html) %}
+      <div class="card-icon">
+        {% if icon_src %}
+          <img src="{{ icon_src }}" alt="{{ icon_alt }}" loading="lazy" decoding="async"{% if icon_width is not empty %} width="{{ icon_width }}"{% endif %}{% if icon_height is not empty %} height="{{ icon_height }}"{% endif %}>
+        {% else %}
+          {{- icon_html -}}
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if block('content') is defined and not block('content') is empty %}
+      <div>
+        {%- block content -%}{%- endblock content -%}
+      </div>
+    {% endif %}
+
+    {% if url %}
+      <div class="{{ cta_label ? 'd-flex' : 'd-none' }} card-cta my-2">
+        {% include 'rpistacchio:link' with {
+          'href': url|render,
+          'label': cta_label|default('Learn More'|t),
+          'tag': link_tag,
+        } only %}
+      </div>
+    {% endif %}
+  </div>
+</div>

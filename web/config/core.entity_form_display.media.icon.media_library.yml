@@ -1,0 +1,28 @@
+uuid: 33b2efba-2d1a-467a-be9c-9f990b97c3bf
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_form_mode.media.media_library
+    - field.field.media.icon.field_media_svg
+    - media.type.icon
+id: media.icon.media_library
+targetEntityType: media
+bundle: icon
+mode: media_library
+content:
+  field_folders_folder:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_media_svg: true
+  langcode: true
+  name: true
+  path: true
+  replace_file: true
+  status: true
+  uid: true

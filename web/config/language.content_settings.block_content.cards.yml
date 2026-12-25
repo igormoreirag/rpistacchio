@@ -1,0 +1,11 @@
+uuid: e9c1e343-a079-4791-9f81-d3f93a761fda
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.cards
+id: block_content.cards
+target_entity_type_id: block_content
+target_bundle: cards
+default_langcode: site_default
+language_alterable: false

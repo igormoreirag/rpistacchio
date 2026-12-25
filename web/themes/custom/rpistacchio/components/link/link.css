@@ -1,0 +1,23 @@
+.link-component {
+  font-weight: bold;
+  text-decoration: none !important;
+  transition: color 0.25s ease-in-out;
+}
+
+.link-component:hover {
+  text-decoration: underline !important;
+}
+
+.link-component > .icon {
+  display: flex;
+  flex-shrink: 0;
+  width: 1em;
+  height: 1em;
+  fill: currentcolor;
+  transition: transform 0.2s ease-in-out;
+}
+
+.link-component > .icon svg {
+  width: 100%;
+  height: 100%;
+}

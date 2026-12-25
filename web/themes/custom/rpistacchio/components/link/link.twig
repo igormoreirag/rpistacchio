@@ -1,0 +1,39 @@
+{#
+/**
+ * Link component.
+ *
+ * Available variables:
+ * - href: URL. Without it a <button> is printed.
+ * - label: Link text.
+ * - tag: Optional element override ('a' or 'button').
+ * - target, rel: Optional link attributes.
+ * - custom_classes: Additional classes.
+ */
+#}
+{% set tag = tag is defined and tag in ['a', 'button'] ? tag : (href ? 'a' : 'button') %}
+{% set classes = [
+  'link-component',
+  'link-decoration-hover',
+  'icon-link',
+  'd-inline-flex',
+  'justify-content-between',
+]|merge(custom_classes|default([])) %}
+
+{% set link_attributes = create_attribute({ class: classes }) %}
+{% if href and tag == 'a' %}
+  {% set link_attributes = link_attributes.setAttribute('href', href).setAttribute('target', target|default('_self')) %}
+  {% if rel %}
+    {% set link_attributes = link_attributes.setAttribute('rel', rel) %}
+  {% endif %}
+{% elseif tag == 'button' %}
+  {% set link_attributes = link_attributes.setAttribute('type', 'button') %}
+{% endif %}
+
+<{{ tag }}{{ link_attributes }}>
+  <span class="label">{{- label -}}</span>
+  <i class="icon icon-arrow-right" aria-hidden="true">
+    <svg fill="currentColor" viewBox="0 0 17 17" focusable="false">
+      <path d="M16.5 8.5a8 8 0 1 0-16 0 8 8 0 0 0 16 0m-4.756 0L7.373 13l-.717-.7 3.694-3.8-3.694-3.8.717-.7z"/>
+    </svg>
+  </i>
+</{{ tag }}>
