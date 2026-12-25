@@ -14,9 +14,6 @@ props:
     target:
       type: string
       title: Target
-    rel:
-      type: string
-      title: Rel
     custom_classes:
       type: array
       title: Custom Classes

@@ -6,7 +6,7 @@
  * - href: URL. Without it a <button> is printed.
  * - label: Link text.
  * - tag: Optional element override ('a' or 'button').
- * - target, rel: Optional link attributes.
+ * - target: Optional link target attribute.
  * - custom_classes: Additional classes.
  */
 #}
@@ -22,9 +22,6 @@
 {% set link_attributes = create_attribute({ class: classes }) %}
 {% if href and tag == 'a' %}
   {% set link_attributes = link_attributes.setAttribute('href', href).setAttribute('target', target|default('_self')) %}
-  {% if rel %}
-    {% set link_attributes = link_attributes.setAttribute('rel', rel) %}
-  {% endif %}
 {% elseif tag == 'button' %}
   {% set link_attributes = link_attributes.setAttribute('type', 'button') %}
 {% endif %}
