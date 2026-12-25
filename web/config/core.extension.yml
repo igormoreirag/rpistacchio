@@ -26,6 +26,7 @@ module:
   config: 0
   config_translation: 0
   contextual: 0
+  crop: 0
   ctools: 0
   custom_base_theme_config: 0
   cva: 0
@@ -52,6 +53,7 @@ module:
   field_ui: 0
   file: 0
   filter: 0
+  focal_point: 0
   gin_toolbar: 0
   google_tag: 0
   googlereviews: 0
@@ -130,6 +132,7 @@ module:
   smart_date: 0
   smart_trim: 0
   svg_image: 0
+  svg_image_field: 0
   symfony_mailer: 0
   system: 0
   tagify: 0
