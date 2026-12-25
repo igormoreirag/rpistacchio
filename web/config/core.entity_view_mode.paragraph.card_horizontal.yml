@@ -1,0 +1,11 @@
+uuid: fbe394db-4cce-45f4-b7ac-326acda930d6
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.card_horizontal
+label: 'Card: Horizontal'
+description: 'Use this view mode to render cards carrying the horizontal variant.'
+targetEntityType: paragraph
+cache: true

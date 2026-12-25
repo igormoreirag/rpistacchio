@@ -1,0 +1,29 @@
+uuid: 9e13c2c9-73a5-4345-bce9-43d4d4bf2ea0
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.cards
+    - field.storage.block_content.field_card_layout
+  module:
+    - options
+id: block_content.cards.field_card_layout
+field_name: field_card_layout
+entity_type: block_content
+bundle: cards
+label: 'Cards Layout'
+description: |-
+  <p><strong>Horizontal Card - One Column</strong><br />
+  <img src="/themes/custom/rpistacchio/assets/card-layouts/horizontal_card_one_column.svg" alt="Horizontal Card - One Column layout diagram" width="400" /></p>
+  <p><strong>Horizontal Card - Two Columns</strong><br />
+  <img src="/themes/custom/rpistacchio/assets/card-layouts/horizontal_card_two_columns.svg" alt="Horizontal Card - Two Columns layout diagram" width="400" /></p>
+  <p><strong>Vertical Card - One Column</strong><br />
+  <img src="/themes/custom/rpistacchio/assets/card-layouts/vertical_card_one_column.svg" alt="Vertical Card - One Column layout diagram" width="256" /></p>
+  <p><strong>Vertical Card - Two Columns</strong><br />
+  <img src="/themes/custom/rpistacchio/assets/card-layouts/vertical_card_two_columns.svg" alt="Vertical Card - Two Columns layout diagram" width="400" /></p>
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

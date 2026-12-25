@@ -1,0 +1,21 @@
+uuid: e563cfe8-2096-49a1-9ae5-0350c1081c0a
+langcode: en
+status: true
+dependencies: {  }
+name: card_icon
+label: 'Card Icon (90x90)'
+effects:
+  a2d93845-fbf6-42cd-94e2-572693c82eb5:
+    uuid: a2d93845-fbf6-42cd-94e2-572693c82eb5
+    id: image_convert_avif
+    weight: -9
+    data:
+      extension: webp
+  59f8cb7a-e59d-4a15-946c-0c89ff8ab782:
+    uuid: 59f8cb7a-e59d-4a15-946c-0c89ff8ab782
+    id: image_scale
+    weight: -10
+    data:
+      width: 90
+      height: 90
+      upscale: false

@@ -3,12 +3,20 @@ langcode: it
 status: true
 dependencies:
   config:
+    - block_content.type.cards
+    - filter.format.basic_html
+    - media.type.icon
+    - media.type.icon_png
+    - media.type.image
     - node.type.article
     - node.type.page
     - taxonomy.vocabulary.tags
   module:
+    - block_content
     - contextual
     - file
+    - filter
+    - media
     - node
     - path
     - system
@@ -28,18 +36,35 @@ permissions:
   - 'access toolbar'
   - 'administer url aliases'
   - 'create article content'
+  - 'create cards block content'
+  - 'create icon media'
+  - 'create icon_png media'
+  - 'create image media'
   - 'create page content'
   - 'create terms in tags'
   - 'create url aliases'
+  - 'delete any cards block content'
+  - 'delete any cards block content revisions'
+  - 'delete any icon media'
+  - 'delete any icon_png media'
+  - 'delete any image media'
   - 'delete article revisions'
   - 'delete own article content'
   - 'delete own files'
   - 'delete own page content'
   - 'delete page revisions'
+  - 'edit any cards block content'
+  - 'edit any icon media'
+  - 'edit any icon_png media'
+  - 'edit any image media'
   - 'edit own article content'
   - 'edit own page content'
   - 'edit terms in tags'
   - 'revert all revisions'
+  - 'revert any cards block content revisions'
+  - 'use text format basic_html'
   - 'view all revisions'
+  - 'view any cards block content history'
+  - 'view media'
   - 'view own unpublished content'
   - 'view the administration theme'

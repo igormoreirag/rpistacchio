@@ -1,0 +1,37 @@
+{#
+/**
+ * @file
+ * Base template for the card paragraph.
+ *
+ * View modes "card" (vertical) and "card_horizontal" (horizontal).
+ */
+#}
+{% import '@rpistacchio/macros/card.macros.twig' as card %}
+
+{% set variations = {
+  'card': 'vertical',
+  'card_horizontal': 'horizontal',
+} %}
+
+{% block paragraph %}
+  {% block content %}
+    {% set body_is_empty = content.field_body|render|striptags|trim is empty %}
+    {% set body = (not body_is_empty) ? content.field_body : 'false' %}
+    {% set url = url|default(content.field_link[0]['#url'].toString() ?? 'false') %}
+    {% set image = image|default(content.field_image|render) %}
+    {% set icon = icon|default(content.field_icon.0 is defined ? content.field_icon : 'false') %}
+    {% set cta_label = content.field_link[0]['#title']|default(false) %}
+
+    {{
+      card.render_card(
+        content.field_title,
+        variations[view_mode]|default('vertical'),
+        url,
+        image,
+        icon,
+        body,
+        cta_label,
+      )
+    }}
+  {% endblock %}
+{% endblock paragraph %}

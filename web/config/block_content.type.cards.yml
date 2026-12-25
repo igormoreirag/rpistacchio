@@ -1,0 +1,8 @@
+uuid: 66d9a89c-d3d4-4243-9c3d-b8bcc53c5df6
+langcode: en
+status: true
+dependencies: {  }
+id: cards
+label: Cards
+revision: true
+description: "Display a flexible set of content cards with customizable layout options.\r\nAdd as many cards as needed and choose the layout that best fits your content."

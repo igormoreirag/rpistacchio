@@ -5,7 +5,7 @@ dependencies: {  }
 _core:
   default_config_hash: 6XzIGelH5MKSjpS6Nj6CTGYu02AI7j5VZzOa6hkgFsA
 id: ixm_blocks_card
-label: Card
+label: 'Simple Card'
 icon_uuid: null
 icon_default: null
 description: 'Subcomponent for the Cards block.'

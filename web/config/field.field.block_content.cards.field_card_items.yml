@@ -1,0 +1,31 @@
+uuid: 8568351f-98f8-4252-958a-d567e9162cce
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.cards
+    - field.storage.block_content.field_card_items
+    - paragraphs.paragraphs_type.card
+  module:
+    - entity_reference_revisions
+id: block_content.cards.field_card_items
+field_name: field_card_items
+entity_type: block_content
+bundle: cards
+label: 'Card Items'
+description: 'Add as many cards as needed and choose the layout that best fits your content.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      card: card
+    negate: 0
+    target_bundles_drag_drop:
+      card:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

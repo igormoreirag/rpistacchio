@@ -1,0 +1,16 @@
+{% extends '@rpistacchio/block/base/base__block.html.twig' %}
+
+{% set columns = columns|default('col-12') %}
+{% set variant = variant|default('card_horizontal') %}
+
+{% block content %}
+  <{{ content_tag }}{{ content_attributes.addClass('row', 'row-gap-4') }}>
+  {% for key, item in content.field_card_items|filter((value, key) => key|first != '#') %}
+    {% if key matches '/^\\d+$/' %}
+      <div class="{{ columns }} {{ variant }}-item">
+        {{ item['#paragraph']|view(variant) }}
+      </div>
+    {% endif %}
+  {% endfor %}
+  </{{ content_tag }}>
+{% endblock %}

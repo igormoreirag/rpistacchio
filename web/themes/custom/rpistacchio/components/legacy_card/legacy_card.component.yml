@@ -1,0 +1,37 @@
+'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Legacy Card
+description: A Bootstrap card with optional image, icon, body and link.
+status: stable
+props:
+  type: object
+  properties:
+    variation:
+      type: string
+      title: Variation
+      enum:
+        - vertical
+        - horizontal
+    image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Image
+    icon:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Icon
+    url:
+      type: [string, 'null']
+      title: Card Link URL
+    cta_label:
+      type: [string, 'null']
+      title: CTA label
+    link_variation:
+      type: string
+      title: Link variation
+      enum:
+        - link
+        - button
+      default: link
+slots:
+  content:
+    title: Content

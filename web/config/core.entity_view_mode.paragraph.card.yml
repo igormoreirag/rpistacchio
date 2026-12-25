@@ -1,0 +1,11 @@
+uuid: dc397163-51a4-4093-8726-a39d7827839b
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.card
+label: 'Card: Vertical'
+description: 'Use this view mode to render cards carrying the vertical variant.'
+targetEntityType: paragraph
+cache: true

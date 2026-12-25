@@ -1,0 +1,15 @@
+{% macro render_card(title, variation, url, image, icon, content_block, cta_label) %}
+  {% embed 'rpistacchio:legacy_card' with {
+    title: not title is empty and title != 'false' ? title : null,
+    variation: variation,
+    url: not url is empty and url != 'false' ? url : null,
+    image_html: not image is empty and image != 'false' ? image : null,
+    icon_html: not icon is empty and icon != 'false' ? icon : null,
+    content_block: not content_block is empty and content_block != 'false' ? content_block : null,
+    cta_label: cta_label ?: null,
+  } only %}
+    {% block content %}
+      {{- content_block -}}
+    {% endblock %}
+  {% endembed %}
+{% endmacro %}
